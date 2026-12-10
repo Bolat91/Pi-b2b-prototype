@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Сравнение позиций — Пирамида B2B</title>
+<link rel="icon" type="image/svg+xml" href="assets/logo-piramida.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css?v=27" />
+</head>
+<body>
+<div id="chrome-header"></div>
+
+<div class="wrap">
+  <div class="breadcrumb"><a href="index.html">Главная</a><span>/</span><span>Сравнение</span></div>
+</div>
+
+<section style="padding:22px 0 0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h1 class="serif" style="font-size:34px;margin:0">Сравнение позиций</h1>
+        <div style="color:var(--muted);font-size:13.5px;margin-top:6px" id="cmp-sub"></div>
+      </div>
+      <a class="btn btn-ghost" href="catalog.html">Добавить ещё позиции</a>
+    </div>
+    <div id="cmp-body" style="margin-top:24px"></div>
+  </div>
+</section>
+
+<div id="chrome-footer"></div>
+
+<script src="data.js"></script>
+<script src="app.js?v=27"></script>
+<script>
+(function(){
+  var Y = window.PYRA;
+  Y.chrome({page:'compare'});
+
+  var items = Y.state.compare.map(Y.byId).filter(Boolean);
+
+  function render(){
+    document.getElementById('cmp-sub').textContent = items.length
+      ? 'В сравнении ' + items.length + ' из 4 позиций'
+      : '';
+
+    if (!items.length){
+      document.getElementById('cmp-body').innerHTML =
+        '<div class="empty"><h3>Нечего сравнивать</h3>' +
+        '<p>Отметьте позиции кнопкой со значком «Сравнить» в каталоге или в карточке товара — до четырёх позиций одновременно.</p>' +
+        '<a class="btn btn-primary" href="catalog.html">Открыть каталог</a></div>';
+      return;
+    }
+
+    var rows = [
+      {label:'Фото', cells: items.map(function(p){
+        return '<a href="product.html?id='+p.id+'"><img src="'+p.imgs[0]+'" alt=""></a>';
+      })},
+      {label:'Цена от 1 упаковки', cells: items.map(function(p){ return '<b style="font-size:16px">'+Y.money(p.p1)+'</b>'; })},
+      {label:'Цена от 10 упаковок', cells: items.map(function(p){ return '<b style="font-size:16px;color:var(--ok)">'+Y.money(p.p10)+'</b><br><span style="font-size:11.5px;color:var(--muted)">−'+p.d10+'%</span>'; })},
+      {label:'Цена от 50 упаковок', cells: items.map(function(p){ return '<b style="font-size:16px;color:var(--accent)">'+Y.money(p.p50)+'</b><br><span style="font-size:11.5px;color:var(--muted)">−'+p.d50+'%</span>'; })},
+      {label:'Цена за единицу', cells: items.map(function(p){ return Math.round(p.p50/p.perUnitCount)+' ₸ / '+p.perUnitLabel; })},
+      {label:'Единица поставки', cells: items.map(function(p){ return Y.esc(p.unit); })},
+      {label:'Наличие в '+Y.esc(Y.cityName(Y.currentCity())), cells: items.map(function(p){
+        var st = Y.stockLabel(p);
+        return '<span class="dot '+st.cls+'"></span> '+st.text;
+      })},
+      {label:'Артикул', cells: items.map(function(p){ return '<span class="mono">'+Y.esc(p.sku)+'</span>'; })},
+      {label:'EAN-13', cells: items.map(function(p){ return p.ean ? '<span class="mono">'+p.ean+'</span>' : '<span style="color:var(--err)">не предоставлен</span>'; })},
+      {label:'ТН ВД', cells: items.map(function(p){ return p.tnved ? '<span class="mono">'+p.tnved+'</span>' : '<span style="color:var(--warn)">не задан</span>'; })},
+      {label:'Бренд', cells: items.map(function(p){ return Y.esc(p.brand); })},
+      {label:'Категория', cells: items.map(function(p){ return Y.esc(p.l1Name)+'<br><span style="font-size:12px;color:var(--muted)">'+Y.esc(p.l2Name)+'</span>'; })},
+      {label:'Материал', cells: items.map(function(p){ return Y.esc(p.specs['Материал']); })},
+      {label:'Размер / габарит', cells: items.map(function(p){ return Y.esc(p.specs['Размер / габарит']); })},
+      {label:'Фото + EAN-13', cells: items.map(function(p){
+        return (p.hasPhoto && p.ean) ? '<span class="tag ok">да</span>' : '<span class="tag err">нет</span>';
+      })},
+      {label:'', cells: items.map(function(p){
+        return '<div style="display:flex;gap:6px">' +
+          '<button class="btn btn-sm" data-add="'+p.id+'">В заказ</button>' +
+          '<button class="btn btn-ghost btn-sm" data-rm="'+p.id+'">Убрать</button></div>';
+      })}
+    ];
+
+    var head = '<tr><th></th>' + items.map(function(p){
+      return '<th style="min-width:210px"><a href="product.html?id='+p.id+'" style="font-family:\'DM Serif Display\',serif;font-size:16px;font-weight:400;text-transform:none;letter-spacing:0">'+Y.esc(p.name)+'</a></th>';
+    }).join('') + '</tr>';
+
+    var body = rows.map(function(r){
+      return '<tr><td>'+Y.esc(r.label)+'</td>' + r.cells.map(function(c){ return '<td>'+c+'</td>'; }).join('') + '</tr>';
+    }).join('');
+
+    document.getElementById('cmp-body').innerHTML =
+      '<div style="overflow:auto"><table class="ctable"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div>';
+
+    Y.$$('[data-rm]').forEach(function(b){
+      b.addEventListener('click', function(){
+        var i = Y.state.compare.indexOf(b.dataset.rm);
+        if (i>=0) Y.state.compare.splice(i,1);
+        Y.save(); Y.renderBadges(); render();
+      });
+    });
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>

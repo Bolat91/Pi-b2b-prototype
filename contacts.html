@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Контакты и склады отгрузки Пирамида B2B в Казахстане: Алматы, Астана, Шымкент, Караганда, Актобе, Атырау. Реквизиты ТОО и обратная связь." />
+<title>Контакты и склады — Пирамида B2B</title>
+<link rel="icon" type="image/svg+xml" href="assets/logo-piramida.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css?v=27" />
+</head>
+<body>
+<div id="chrome-header"></div>
+
+<div class="wrap">
+  <div class="breadcrumb"><a href="index.html">Главная</a><span>/</span><span>Контакты</span></div>
+</div>
+
+<section style="padding:10px 0 0">
+  <div class="wrap">
+    <h1 class="cat-h1">Контакты и склады</h1>
+    <div class="cat-sub">Отдел оптовых продаж, тендерное сопровождение, бухгалтерия ЭСФ и адреса региональных складов по Казахстану.</div>
+
+    <div class="ct-cards">
+      <div class="ct-card">
+        <small>Оптовые продажи</small>
+        <b><a href="tel:+78005550707">8 800 555-07-07</a></b>
+        <a href="mailto:b2b@piramida.kz" class="mono" style="font-size:13px">b2b@piramida.kz</a>
+        <span>Бесплатно по РК · Пн–Сб 09:00–19:00</span>
+      </div>
+      <div class="ct-card">
+        <small>Тендеры и КП</small>
+        <b>Госзакупки и сети</b>
+        <a href="mailto:tenders@piramida.kz" class="mono" style="font-size:13px">tenders@piramida.kz</a>
+        <span>Расчёт спецификации и КП по прайсу за 2 часа</span>
+      </div>
+      <div class="ct-card">
+        <small>Логистика и склад</small>
+        <b>Отгрузки по РК</b>
+        <a href="mailto:logistics@piramida.kz" class="mono" style="font-size:13px">logistics@piramida.kz</a>
+        <span>Самовывоз и доставка от 100 000 ₸ бесплатно</span>
+      </div>
+      <div class="ct-card">
+        <small>Бухгалтерия и ЭСФ</small>
+        <b>Закрывающие документы</b>
+        <a href="mailto:docs@piramida.kz" class="mono" style="font-size:13px">docs@piramida.kz</a>
+        <span>ЭСФ, накладные и подключение отсрочки до 30 дней</span>
+      </div>
+    </div>
+
+    <div class="sec-head" style="margin-bottom:14px">
+      <h2>Региональные склады отгрузки</h2>
+      <span style="font-size:13.5px;color:var(--muted)">Выберите город, чтобы видеть актуальные остатки в каталоге</span>
+    </div>
+    <div class="ct-wh" id="ct-warehouses"></div>
+
+    <div class="ct-split">
+      <div class="ct-box">
+        <h2>Реквизиты компании</h2>
+        <div class="ct-req">
+          <div><span>Юридическое лицо</span><b>ТОО «Пирамида Трейдинг»</b></div>
+          <div><span>БИН</span><b class="mono">120 480 011 921</b></div>
+          <div><span>Банк</span><b>АО «Народный Банк Казахстана»</b></div>
+          <div><span>ИИК (KZT)</span><b class="mono">KZ84 6017 1310 0004 2819</b></div>
+          <div><span>БИК / КБе</span><b class="mono">HSBKKZKX · 17</b></div>
+          <div><span>Юридический адрес</span><b>050014, г. Алматы, пр. Рыскова 12</b></div>
+          <div><span>Режим работы</span><b>Пн–Сб 09:00–19:00</b></div>
+        </div>
+        <button type="button" class="btn btn-ghost btn-sm" id="copy-req">Скопировать реквизиты</button>
+      </div>
+
+      <div class="ct-box">
+        <h2>Запрос в отдел продаж</h2>
+        <form class="ct-form" id="ct-form">
+          <div class="ct-form-row">
+            <label>Компания или ИП *<input type="text" id="cf-company" placeholder="ТОО / ИП" required></label>
+            <label>БИН / ИИН<input type="text" id="cf-bin" placeholder="12 цифр" maxlength="12"></label>
+          </div>
+          <div class="ct-form-row">
+            <label>Телефон или Email *<input type="text" id="cf-contact" placeholder="+7 (7__) ___-__-__" required></label>
+            <label>Тема обращения
+              <select id="cf-topic">
+                <option>Оптовый заказ / прайс-лист</option>
+                <option>Отсрочка платежа до 30 дней</option>
+                <option>Тендер / коммерческое предложение</option>
+                <option>Логистика и доставка по РК</option>
+              </select>
+            </label>
+          </div>
+          <label>Комментарий или список SKU<textarea id="cf-msg" rows="3" placeholder="Укажите интересующие позиции или город отгрузки..."></textarea></label>
+          <div><button type="submit" class="btn btn-primary">Отправить запрос</button></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="chrome-footer"></div>
+
+<script src="data.js"></script>
+<script src="app.js?v=27"></script>
+<script>
+(function(){
+  var Y = window.PYRA;
+  Y.chrome({page:'contacts'});
+
+  var WAREHOUSES = {
+    almaty:    { addr: 'пр. Рыскова 12, корпус Б', hours: 'Пн–Сб 09:00–19:00', note: 'Главный распределительный склад · самовывоз в день заказа' },
+    astana:    { addr: 'ул. Индустриальная 18, терминал 3', hours: 'Пн–Сб 09:00–18:30', note: 'Отгрузка по городу и Акмолинской области · 1–2 дня' },
+    shymkent:  { addr: 'Тамерлановское шоссе 42', hours: 'Пн–Сб 09:00–18:00', note: 'Южный хаб · самовывоз и доставка по региону' },
+    karaganda: { addr: 'ул. Складская 9', hours: 'Пн–Пт 09:00–18:00', note: 'Центральный регион · отгрузка со склада и под заказ' },
+    aktobe:    { addr: 'ул. 41 разъезд 15А', hours: 'Пн–Пт 09:00–18:00', note: 'Западный регион · сборные оптовые партии' },
+    atyrau:    { addr: 'ул. С. Бейбарыса 24', hours: 'Пн–Пт 09:00–18:00', note: 'Прикаспийский хаб · поставки для HoReCa и предприятий' }
+  };
+
+  function renderWarehouses(){
+    var cur = Y.currentCity();
+    document.getElementById('ct-warehouses').innerHTML = Y.D.cities.map(function(c){
+      var info = WAREHOUSES[c.id] || { addr: 'Региональный склад', hours: 'Пн–Пт 09:00–18:00', note: '' };
+      var active = c.id === cur;
+      return '<div class="ct-wh-card' + (active ? ' is-active' : '') + '">' +
+        '<div class="ct-wh-head"><b>' + Y.esc(c.name) + '</b>' +
+          (active ? '<span class="tag ok">Выбран</span>' : '') +
+        '</div>' +
+        '<div style="font-size:13.5px">' + Y.esc(info.addr) + '</div>' +
+        '<div class="mono" style="font-size:12px;color:var(--muted)">' + Y.esc(info.hours) + '</div>' +
+        '<div style="font-size:12.5px;color:var(--ink2);margin-bottom:6px">' + Y.esc(info.note) + '</div>' +
+        '<div style="margin-top:auto">' +
+          (active
+            ? '<a class="btn btn-ghost btn-sm" href="catalog.html">Смотреть остатки →</a>'
+            : '<button type="button" class="btn btn-ghost btn-sm" data-city="' + c.id + '">Выбрать склад</button>') +
+        '</div>' +
+      '</div>';
+    }).join('');
+
+    Y.$$('#ct-warehouses [data-city]').forEach(function(b){
+      b.addEventListener('click', function(){
+        var cs = document.getElementById('city-select');
+        if (cs) {
+          cs.value = b.dataset.city;
+          cs.dispatchEvent(new Event('change'));
+          var tb = cs.parentElement && cs.parentElement.querySelector('b');
+          if (tb) tb.textContent = Y.cityName(b.dataset.city);
+        } else {
+          Y.state.city = b.dataset.city;
+          Y.save();
+          Y.toast('Город отгрузки: ' + Y.cityName(b.dataset.city), 'ok');
+        }
+        renderWarehouses();
+      });
+    });
+  }
+
+  document.getElementById('copy-req').addEventListener('click', function(){
+    var txt = 'ТОО «Пирамида Трейдинг», БИН 120 480 011 921, ИИК KZ84 6017 1310 0004 2819 в АО «Народный Банк Казахстана», БИК HSBKKZKX, КБе 17, 050014 г. Алматы, пр. Рыскова 12';
+    if (navigator.clipboard) navigator.clipboard.writeText(txt).then(function(){ Y.toast('Реквизиты скопированы', 'ok'); }, function(){ Y.toast('Реквизиты готовы к копированию'); });
+    else Y.toast('ТОО «Пирамида Трейдинг» · БИН 120 480 011 921');
+  });
+
+  document.getElementById('ct-form').addEventListener('submit', function(e){
+    e.preventDefault();
+    Y.toast('Запрос отправлен менеджеру. Ответим в рабочее время.', 'ok');
+    e.target.reset();
+  });
+
+  renderWarehouses();
+})();
+</script>
+</body>
+</html>

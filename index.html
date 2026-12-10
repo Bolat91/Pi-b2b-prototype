@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Пирамида B2B — оптовый поставщик: упаковка, трикотаж, новогодний ассортимент</title>
+<meta name="description" content="Оптовый B2B-поставщик по Казахстану: 1 449 SKU, прайс-матрица с оптовыми ценами, штрихкоды EAN-13, ТН ВД и ЭСФ, заказ списком из Excel." />
+<link rel="icon" type="image/svg+xml" href="assets/logo-piramida.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css?v=27" />
+</head>
+<body>
+<div id="chrome-header"></div>
+
+<!-- ------------------------------------------------------------- hero -->
+<div class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <span class="eyebrow">Оптовый B2B-поставщик · Казахстан</span>
+      <h1>Прайс, по которому <em>закупают</em>,<br>а не витрина, на которую смотрят</h1>
+      <p><span id="hero-count">1 449</span> позиций на складе в Алматы, три оптовых порога цены на каждую позицию, штрихкоды EAN-13 и коды ТН ВД для таможни. Работаем с юридическими лицами и ИП: заказ списком, отсрочка платежа до 30 дней, ЭСФ и закрывающие документы.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-lg" href="pricing.html">Открыть прайс-лист B2B</a>
+        <a class="btn btn-ghost btn-lg" href="catalog.html" id="hero-cat-link">Каталог 1 449 SKU</a>
+      </div>
+      <div class="hero-stats">
+        <div><b id="hero-sku">1 449</b><span>SKU на складе</span></div>
+        <div><b>1 / 10 / 50</b><span>порога оптовой цены</span></div>
+        <div><b>6</b><span>городов отгрузки</span></div>
+        <div><b>30 дней</b><span>отсрочка платежа</span></div>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="assets/banner-main.jpg" alt="Оптовый склад упаковки и новогоднего ассортимента" />
+      <div class="hero-badge">
+        <b>Минимальный заказ 30 000 ₸</b>
+        Доставка по Казахстану от 100 000 ₸ бесплатно
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- -------------------------------------------------------- B2B-механики -->
+<section>
+  <div class="wrap">
+    <div class="sec-head"><h2 class="serif">Что делает это оптовым, а не розничным</h2></div>
+    <p class="sec-sub">Четыре инструмента, которых нет в розничных каталогах — и ради них закупщик остаётся на сайте, а не переписывается в мессенджере.</p>
+    <div class="tiles">
+      <a class="tile" href="pricing.html">
+        <b>Прайс-матрица</b>
+        <span>Все позиции одной таблицей: от 1, от 10 и от 50 упаковок, цена за единицу и наличие по городам.</span>
+        <em>Выгрузка в CSV →</em>
+      </a>
+      <a class="tile" href="catalog.html">
+        <b>Заказ списком</b>
+        <span>Загрузите Excel или вставьте артикулы и количество — заказ соберётся сам.</span>
+        <em>Открыть каталог →</em>
+      </a>
+      <a class="tile" href="product.html?id=2d7413b4">
+        <b>EAN-13 и ТН ВД</b>
+        <span>Готовый штрихкод и код ТН ВД у каждой позиции, этикетку можно выгрузить в SVG.</span>
+        <em>Пример карточки →</em>
+      </a>
+      <a class="tile" href="account.html#terms">
+        <b>Отсрочка платежа</b>
+        <span>Для юрлиц с оборотами — до 30 дней счёта и закрывающие документы в кабинете.</span>
+        <em>Условия →</em>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ------------------------------------------------------------ категории -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="serif">Категории</h2>
+      <a class="sec-more" href="catalog.html">Весь каталог →</a>
+    </div>
+    <p class="sec-sub">Восемь направлений, 20 подкатегорий. Нажмите на категорию, чтобы открыть отфильтрованный каталог.</p>
+    <div class="tiles" id="cat-tiles"></div>
+  </div>
+</section>
+
+<!-- --------------------------------------------------------------- Наурыз -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="feature">
+      <div class="feature-img"><img src="assets/banner-nauryz.jpg" alt="Новогодний ассортимент к Наурызу" /></div>
+      <div class="feature-body">
+        <span class="eyebrow">Событие · открыто для подключения</span>
+        <h3>Наурыз 2027 — сезонная подборка с ранним доступом</h3>
+        <p>77 позиций новогоднего ассортимента объединены в один заказ с общей скидкой от 3%. Партнёры, подключившиеся до 15 февраля, получают ранний доступ к остаткам и фиксированную цену на весь сезон.</p>
+        <a class="btn btn-primary" href="market.html">Открыть подборку Наурыз</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- --------------------------------------------------------------- полки -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="serif">Горящие цены</h2>
+      <a class="sec-more" href="catalog.html?sort=discount">Все позиции со скидкой →</a>
+    </div>
+    <p class="sec-sub">Позиции с наибольшей разницей между розничной и оптовой ценой. Скидка считается из данных, а не вписана в карточку вручную.</p>
+    <div class="shelf" id="shelf-hot"></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="serif">Новый год и декор</h2>
+      <a class="sec-more" href="catalog.html?cat=novyy-god">Вся категория →</a>
+    </div>
+    <p class="sec-sub">Гирлянды, ёлочные украшения, праздничный стол и мелочи — всё, что закупают к сезону оптом.</p>
+    <div class="shelf" id="shelf-ny"></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="serif">Хит для HoReCa</h2>
+      <a class="sec-more" href="catalog.html?assort=horeca">Ассортимент HoReCa →</a>
+    </div>
+    <p class="sec-sub">Пакеты, посуда и расходники для кафе, столовых и доставки.</p>
+    <div class="shelf" id="shelf-horeca"></div>
+  </div>
+</section>
+
+<!-- ------------------------------------------------------- B2B-блок-CTA -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="feature" style="grid-template-columns:1fr 1fr">
+      <div class="feature-body" style="padding:38px 30px 38px 34px">
+        <span class="eyebrow">Для бизнеса</span>
+        <h3>Работаем с юрлицами, ИП и бюджетными организациями</h3>
+        <p>Договор с отсрочкой платежа, ЭСФ по каждой отгрузке, участие в тендерах и госзакупках, персональный менеджер по ключевым категориям.</p>
+        <a class="btn btn-primary" href="suppliers.html">Условия для бизнеса</a>
+      </div>
+      <div class="feature-img"><img src="assets/banner-bags.jpg" alt="Упаковка для HoReCa" /></div>
+    </div>
+  </div>
+</section>
+
+<div id="chrome-footer"></div>
+
+<script src="data.js"></script>
+<script src="app.js?v=27"></script>
+<script>
+(function(){
+  var Y = window.PYRA;
+  Y.chrome({page:'home'});
+
+  // счётчики — из данных, чтобы не расходились с каталогом
+  var sku = Y.P.length.toLocaleString('ru-RU').replace(/ /g,' ');
+  var elCount = document.getElementById('hero-count');
+  if (elCount) elCount.textContent = sku;
+  var elSku = document.getElementById('hero-sku');
+  if (elSku) elSku.textContent = sku;
+  var elCat = document.getElementById('hero-cat-link');
+  if (elCat) elCat.textContent = 'Каталог ' + sku + ' SKU';
+
+  // категории
+  var cats = Object.values(Y.D.cats).sort(function(a,b){return b.count-a.count;});
+  document.getElementById('cat-tiles').innerHTML = cats.map(function(c){
+    var subs = Object.values(c.subs).sort(function(a,b){return b.count-a.count;});
+    return '<a class="tile" href="catalog.html?cat=' + c.slug + '">' +
+      '<b>' + Y.esc(c.name) + '</b>' +
+      '<span>' + Y.esc(subs.slice(0,3).map(function(s){return s.name;}).join(' · ')) + '</span>' +
+      '<em>' + c.count + ' SKU →</em></a>';
+  }).join('');
+
+  function shelf(id, list){
+    document.getElementById(id).innerHTML = list.map(function(p){ return Y.productCard(p); }).join('');
+  }
+  var ids = Y.assortmentIds();
+  var pool = Y.P.filter(function(p){ return ids.indexOf(p.id) >= 0; });
+
+  shelf('shelf-hot', pool.slice().sort(function(a,b){ return b.d50 - a.d50; }).slice(0,8));
+  shelf('shelf-ny', pool.filter(function(p){ return p.l1 === 'newyear'; }).slice(0,8));
+  shelf('shelf-horeca', pool.filter(function(p){ return p.l1 === 'packaging' || p.l1 === 'home'; }).slice(0,8));
+})();
+</script>
+</body>
+</html>

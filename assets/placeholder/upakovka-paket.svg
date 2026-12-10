@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf9f5"/><stop offset="1" stop-color="#f1ece3"/></linearGradient></defs>
+  <rect width="600" height="600" fill="url(#g)"/>
+  <rect x="28" y="28" width="544" height="544" fill="none" stroke="#c97b3f" stroke-opacity=".22" stroke-width="2" rx="18"/>
+  <g transform="translate(300 250)" fill="none" stroke="#c97b3f" stroke-opacity=".5" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-78" y="-72" width="156" height="128" rx="12"/><path d="M-52 -72v-22a52 22 0 0 1 104 0v22"/></g>
+  <text x="300" y="466" font-family="Outfit,Segoe UI,sans-serif" font-size="27" font-weight="600" fill="#c97b3f" fill-opacity=".78" text-anchor="middle">Пакеты и подарочная упаковка</text>
+  <text x="300" y="506" font-family="Outfit,Segoe UI,sans-serif" font-size="20" fill="#c97b3f" fill-opacity=".48" text-anchor="middle">Фото не предоставлено поставщиком</text>
+</svg>

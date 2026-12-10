@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Личный кабинет — Пирамида B2B</title>
+<link rel="icon" type="image/svg+xml" href="assets/logo-piramida.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css?v=27" />
+</head>
+<body>
+<div id="chrome-header"></div>
+
+<div class="wrap">
+  <div class="breadcrumb"><a href="index.html">Главная</a><span>/</span><span>Кабинет</span></div>
+</div>
+
+<section style="padding:22px 0 0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h1 class="serif" style="font-size:34px;margin:0">Личный кабинет</h1>
+        <div style="color:var(--muted);font-size:13.5px;margin-top:6px" id="acc-sub">—</div>
+      </div>
+      <a class="btn btn-primary" href="pricing.html">Заказать по прайсу</a>
+    </div>
+
+    <div style="display:grid;grid-template-columns:210px 1fr;gap:26px;margin-top:26px;align-items:start" id="acc-layout">
+      <nav id="acc-nav" style="display:flex;flex-direction:column;gap:3px;position:sticky;top:82px"></nav>
+      <div id="acc-body"></div>
+    </div>
+  </div>
+</section>
+
+<div id="chrome-footer"></div>
+
+<script src="data.js"></script>
+<script src="app.js?v=27"></script>
+<script>
+(function(){
+  var Y = window.PYRA;
+  Y.chrome({page:'account'});
+
+  var company = JSON.parse(localStorage.getItem('pyra3.company') || 'null');
+  var orders = JSON.parse(localStorage.getItem('pyra3.orders') || '[]');
+  var termsOn = localStorage.getItem('pyra3.terms') === 'defer';
+
+  var TABS = [
+    {id:'orders', label:'Заказы'},
+    {id:'terms', label:'Договор и отсрочка'},
+    {id:'docs', label:'Документы ЭСФ'},
+    {id:'wish', label:'Избранное'},
+    {id:'profile', label:'Реквизиты'}
+  ];
+  var tab = (location.hash || '#orders').replace('#','');
+  if (!TABS.some(function(t){return t.id===tab;})) tab = 'orders';
+
+  document.getElementById('acc-sub').textContent = company
+    ? (company.name || 'Юрлицо') + ' · БИН ' + company.bin
+    : 'Демо-кабинет: реквизиты юрлица не заполнены';
+
+  function renderNav(){
+    document.getElementById('acc-nav').innerHTML = TABS.map(function(t){
+      var n = '';
+      if (t.id==='orders') n = orders.length;
+      if (t.id==='wish') n = Y.state.wish.length;
+      if (t.id==='docs') n = orders.length;
+      return '<button type="button" data-tab="'+t.id+'" class="'+(tab===t.id?'btn btn-primary btn-sm':'btn btn-ghost btn-sm')+'" style="justify-content:space-between">' +
+        t.label + (n!==''?' <span style="opacity:.65;font-size:12px">'+n+'</span>':'') + '</button>';
+    }).join('');
+    Y.$$('#acc-nav [data-tab]').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        tab = btn.dataset.tab;
+        if (history.replaceState) history.replaceState(null, '', '#' + tab);
+        render();
+      });
+    });
+  }
+
+  function render(){
+    renderNav();
+    var b = document.getElementById('acc-body');
+    var h = '';
+
+    if (tab === 'orders'){
+      if (!orders.length){
+        h = '<div class="empty"><h3>Заказов пока нет</h3><p>Оформите первый заказ — он появится здесь вместе с ЭСФ и счётом.</p>' +
+            '<a class="btn btn-primary" href="pricing.html">Открыть прайс-лист</a></div>';
+      } else {
+        h = orders.map(function(o){
+          var lines = (o.lines||[]).map(function(l){
+            var it = Y.byId(l.id); if (!it) return '';
+            return '<div style="display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dashed var(--line);font-size:13px">' +
+              '<span>'+Y.esc(it.name.slice(0,70))+'</span><span class="mono">'+l.qty+' уп · '+Y.money(l.price*l.qty)+'</span></div>';
+          }).join('');
+          return '<div style="background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;margin-bottom:12px">' +
+            '<div style="display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap">' +
+              '<div><b class="mono" style="font-size:15px">'+o.no+'</b><div style="font-size:12.5px;color:var(--muted)">от '+o.date+' · '+Y.esc(o.city)+' · '+Y.esc(o.pay)+'</div></div>' +
+              '<div style="text-align:right"><b style="font-size:17px">'+Y.money(o.sum)+'</b><div style="font-size:12px;color:var(--muted)">'+o.packs+' упаковок</div></div>' +
+            '</div>' +
+            '<div style="margin-top:14px">'+lines+'</div>' +
+            '<div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap">' +
+              '<button class="btn btn-ghost btn-sm" data-repeat="'+o.no+'">Повторить заказ</button>' +
+              '<button class="btn btn-ghost btn-sm" data-invoice="'+o.no+'">Скачать счёт</button>' +
+              '<a class="btn btn-ghost btn-sm" href="#docs">Документы ЭСФ</a>' +
+            '</div></div>';
+        }).join('');
+      }
+    }
+
+    if (tab === 'terms'){
+      h = '<div class="callout ok"><b>Отсрочка платежа до 30 дней</b>Доступна юридическим лицам и ИП сmonthly оборотом от 500 000 ₸. Лимит закупки рассчитывается по обороту за последние 3 месяца.</div>' +
+        '<div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px">' +
+          '<div class="callout"><b>Что входит</b><ul style="margin:8px 0 0;padding-left:18px;font-size:13.8px;color:var(--ink2)">' +
+            '<li>Счёт с отсрочкой 30 дней на весь заказ, а не на каждую позицию</li>' +
+            '<li>Фиксированная цена на момент оформления — не пересчитывается при курсе</li>' +
+            '<li>ЭСФ выставляется в день отгрузки, УПД — по факту приёмки</li>' +
+            '<li>Отсрочка суммируется с скидкой за объём: они не исключают друг друга</li></ul></div>' +
+          '<div class="callout"><b>Как включить</b><p style="margin:8px 0 0;font-size:13.8px;color:var(--ink2)">Включается при оформлении заказа — переключатель «Отсрочка до 30 дней». После первого заказа доступна автоматически, если оборот подтверждён.</p>' +
+            '<label style="display:flex;gap:9px;align-items:center;margin-top:14px;font-size:13.5px;cursor:pointer">' +
+              '<input type="checkbox" id="terms-toggle"'+(termsOn?' checked':'')+'> <span>Включать отсрочку по умолчанию</span></label></div>' +
+        '</div>' +
+        '<div style="margin-top:18px"><h3 class="serif" style="font-size:22px;margin:0 0 12px">Ограничения</h3>' +
+        '<table class="ptable" style="min-width:auto"><tbody>' +
+          '<tr><td>Минимальный заказ</td><td class="mono">30 000 ₸</td></tr>' +
+          '<tr><td>Максимальный заказ при отсрочке</td><td class="mono">500 000 ₸</td></tr>' +
+          '<tr><td>Бесплатная доставка по Казахстану</td><td class="mono">от 100 000 ₸</td></tr>' +
+          '<tr><td>Отгрузка из Алматы</td><td class="mono">1–2 рабочих дня</td></tr>' +
+          '<tr><td>Отсрочка</td><td class="mono">до 30 календарных дней</td></tr>' +
+        '</tbody></table></div>';
+    }
+
+    if (tab === 'docs'){
+      if (!orders.length){
+        h = '<div class="empty"><h3>Документов пока нет</h3><p>ЭСФ и УПД появляются в кабинете сразу после отгрузки заказа.</p></div>';
+      } else {
+        h = '<p style="color:var(--muted);font-size:13.5px;margin:0 0 16px">ЭСФ выставляется в день отгрузки, УПД — по факту приёмки. Оба документа доступны для скачивания и отправки в бухгалтерию.</p>' +
+          '<div style="background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden">' +
+          '<table class="ptable" style="min-width:auto"><thead><tr><th>Документ</th><th>Заказ</th><th>Дата</th><th>Сумма</th><th>Статус</th><th></th></tr></thead><tbody>' +
+          orders.map(function(o){
+            return '<tr><td>ЭСФ</td><td class="mono">'+o.no+'</td><td>'+o.date+'</td><td class="mono">'+Y.money(o.sum)+'</td>' +
+              '<td><span class="tag ok">выставлен</span></td><td><button class="btn btn-ghost btn-sm" data-doc="'+o.no+'">Скачать PDF</button></td></tr>' +
+              '<tr><td>УПД</td><td class="mono">'+o.no+'</td><td>'+o.date+'</td><td class="mono">'+Y.money(o.sum)+'</td>' +
+              '<td><span class="tag">ожидает приёмки</span></td><td><button class="btn btn-ghost btn-sm" data-doc="'+o.no+'">Скачать PDF</button></td></tr>';
+          }).join('') +
+          '</tbody></table></div>';
+      }
+    }
+
+    if (tab === 'wish'){
+      var w = Y.state.wish.map(Y.byId).filter(Boolean);
+      if (!w.length){
+        h = '<div class="empty"><h3>Избранное пусто</h3><p>Отмечайте позиции сердечком, чтобы вернуться к ним позже.</p>' +
+          '<a class="btn btn-primary" href="catalog.html">Открыть каталог</a></div>';
+      } else {
+        h = '<p style="color:var(--muted);font-size:13.5px;margin:0 0 16px">Позиций: '+w.length+'</p>' +
+          '<div class="grid grid-3">'+w.map(function(p){ return Y.productCard(p); }).join('')+'</div>';
+      }
+    }
+
+    if (tab === 'profile'){
+      h = '<div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">' +
+        '<div class="callout"><b>Реквизиты юрлица</b>' +
+          '<div class="kv" style="margin-top:12px">' +
+            '<dt>Название</dt><dd>'+Y.esc(company?company.name:'— не заполнено —')+'</dd>' +
+            '<dt>БИН</dt><dd class="mono">'+(company?company.bin:'—')+'</dd>' +
+            '<dt>ИИН / ИП</dt><dd class="mono">'+(company?company.inn:'—')+'</dd>' +
+            '<dt>Отгрузка</dt><dd>'+Y.esc(Y.cityName(Y.currentCity()))+'</dd>' +
+            '<dt>Оплата</dt><dd>'+(termsOn?'Отсрочка до 30 дней':'Предоплата')+'</dd>' +
+          '</div>' +
+          '<a class="btn btn-ghost btn-sm" href="cart.html" style="margin-top:14px">Изменить в заказе</a></div>' +
+        '<div class="callout"><b>Данные для маркетплейсов</b>' +
+          '<p style="margin:10px 0 0;font-size:13.8px;color:var(--ink2)">Медиа-кит собирается по любой позиции: фото, EAN-13, ТН ВД, характеристики и три оптовых цены. Этикетку штрихкода можно выгрузить в SVG прямо из карточки товара.</p>' +
+          '<a class="btn btn-ghost btn-sm" href="catalog.html?avail=ready" style="margin-top:14px">Позиции с фото и EAN-13</a>' +
+          '<a class="btn btn-ghost btn-sm" href="suppliers.html" style="margin-top:8px">Условия для бизнеса</a></div>' +
+        '</div>';
+    }
+
+    b.innerHTML = h;
+
+    /* обработчики вкладок */
+    Y.$$('#acc-nav a').forEach(function(a){
+      a.addEventListener('click', function(e){ e.preventDefault(); tab = a.getAttribute('href').replace('#',''); location.hash = tab; render(); });
+    });
+
+    var tt = document.getElementById('terms-toggle');
+    if (tt) tt.addEventListener('change', function(){
+      localStorage.setItem('pyra3.terms', tt.checked ? 'defer' : 'prepay');
+      termsOn = tt.checked; render();
+    });
+
+    Y.$$('[data-repeat]').forEach(function(b){
+      b.addEventListener('click', function(){
+        var o = orders.filter(function(x){return x.no===b.dataset.repeat;})[0];
+        if (!o || !o.lines) { Y.toast('Состав заказа недоступен','err'); return; }
+        o.lines.forEach(function(l){
+          var ex = Y.state.cart.filter(function(c){return c.id===l.id;})[0];
+          if (ex) ex.qty += l.qty; else Y.state.cart.push({id:l.id, qty:l.qty});
+        });
+        Y.save(); Y.renderBadges();
+        Y.toast('Состав перенесён в корзину','ok');
+        setTimeout(function(){ location.href='cart.html'; }, 700);
+      });
+    });
+
+    Y.$$('[data-invoice],[data-doc]').forEach(function(b){
+      b.addEventListener('click', function(){
+        var o = orders.filter(function(x){return x.no===b.dataset.invoice||x.no===b.dataset.doc;})[0];
+        if (!o) return;
+        var rows = [
+          ['Счёт на оплату', o.no],
+          ['Дата', o.date],
+          ['Поставщик', 'ТОО «Пирамида Трейдинг», БИН 120 480 011 921'],
+          ['Покупатель', (o.company && o.company.name) || '—'],
+          ['БИН покупателя', (o.company && o.company.bin) || '—'],
+          ['Условия оплаты', o.pay],
+          ['Отгрузка', o.city],
+          ['Сумма', Y.money(o.sum)],
+          ['Позиций / упаковок', o.packs],
+          ['', ''],
+          ['Документ является прототипом и не является юридическим документом.', '']
+        ];
+        Y.exportCsv(rows, o.no + '-' + (b.dataset.invoice ? 'schet' : 'esf') + '.csv');
+      });
+    });
+  }
+
+  window.addEventListener('hashchange', function(){
+    var t = location.hash.replace('#','');
+    if (TABS.some(function(x){return x.id===t;})) { tab = t; render(); }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

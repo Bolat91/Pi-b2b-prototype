@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Заказ — Пирамида B2B</title>
+<link rel="icon" type="image/svg+xml" href="assets/logo-piramida.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css?v=27" />
+</head>
+<body>
+<div id="chrome-header"></div>
+
+<div class="wrap">
+  <div class="breadcrumb"><a href="index.html">Главная</a><span>/</span><span>Заказ</span></div>
+</div>
+
+<section style="padding:22px 0 0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h1 class="serif" style="font-size:34px;margin:0">Заказ</h1>
+        <div style="color:var(--muted);font-size:13.5px;margin-top:6px" id="cart-sub"></div>
+      </div>
+      <button class="btn btn-ghost" id="bulk-open">Добавить списком</button>
+    </div>
+
+    <div class="progress-steps" style="margin-top:26px">
+      <div class="is-now"><b>Шаг 1</b>Состав заказа</div>
+      <div><b>Шаг 2</b>Данные юрлица</div>
+      <div><b>Шаг 3</b>Доставка и оплата</div>
+      <div><b>Шаг 4</b>Подтверждение и ЭСФ</div>
+    </div>
+
+    <div id="cart-body" style="margin-top:24px"></div>
+  </div>
+</section>
+
+<div id="chrome-footer"></div>
+
+<script src="data.js"></script>
+<script src="app.js?v=27"></script>
+<script>
+(function(){
+  var Y = window.PYRA;
+  Y.chrome({page:'cart'});
+
+  var company = JSON.parse(localStorage.getItem('pyra3.company') || 'null');
+  var terms = localStorage.getItem('pyra3.terms') === 'defer';
+
+  function saveCo(){ localStorage.setItem('pyra3.company', JSON.stringify(company)); localStorage.setItem('pyra3.terms', terms ? 'defer' : 'prepay'); }
+
+  function render(){
+    var t = Y.cartTotals();
+    document.getElementById('cart-sub').textContent = t.count + ' упаковок · ' + t.units + ' единиц · склад ' + Y.cityName(Y.currentCity());
+
+    if (!t.rows.length){
+      document.getElementById('cart-body').innerHTML =
+        '<div class="empty"><h3>Заказ пуст</h3>' +
+        '<p>Добавьте позиции из каталога или соберите заказ списком из Excel.</p>' +
+        '<div style="display:flex;gap:9px;justify-content:center;flex-wrap:wrap">' +
+        '<a class="btn btn-primary" href="catalog.html">Открыть каталог</a>' +
+        '<a class="btn btn-ghost" href="pricing.html">Прайс-лист</a></div></div>';
+      return;
+    }
+
+    var left = Math.max(0, Y.MIN_ORDER - t.sum);
+    var prog = Math.min(100, (t.sum / Y.MIN_ORDER) * 100);
+
+    var h = '';
+    h += '<div style="display:grid;grid-template-columns:1fr 360px;gap:26px;align-items:start" id="cart-grid">';
+
+    /* ------- позиции ------- */
+    h += '<div>';
+    h += t.rows.map(function(r){
+      var item = r.item, price = Y.tier(item, r.qty);
+      var per = Math.round(price / item.perUnitCount);
+      return '<div class="cartrow">' +
+        '<a href="product.html?id='+item.id+'"><img src="'+item.imgs[0]+'" alt=""></a>' +
+        '<div><a href="product.html?id='+item.id+'"><h4>'+Y.esc(item.name)+'</h4></a>' +
+          '<div class="meta mono">'+Y.esc(item.sku)+' · EAN '+(item.ean||'—')+'</div>' +
+          '<div class="meta">'+Y.esc(item.unit)+' · '+item.perUnitCount+' '+item.perUnitLabel+' в упаковке · '+Y.esc(item.l2Name)+'</div>' +
+          '<div class="meta" style="margin-top:4px">Тариф: <b>'+Y.tierLabel(item, r.qty)+'</b> · '+per+' ₸ за '+item.perUnitLabel+
+            (price < item.p1 ? ' <span style="color:var(--ok)">(−'+Math.round((1-price/item.p1)*100)+'%)</span>' : '')+'</div>' +
+        '</div>' +
+        '<div class="right">' +
+          '<div class="qtyctl"><button data-dec="'+item.id+'">−</button><input value="'+r.qty+'" data-set="'+item.id+'"><button data-inc="'+item.id+'">+</button></div>' +
+          '<b style="font-size:16px">'+Y.money(price*r.qty)+'</b>' +
+          '<button type="button" data-rm="'+item.id+'" style="background:none;border:0;padding:0;cursor:pointer;font-size:12px;color:var(--muted)">Убрать</button>' +
+        '</div></div>';
+    }).join('');
+    h += '</div>';
+
+    /* ------- сводка ------- */
+    h += '<div class="sumbar">';
+    h += '<div style="font-family:\'DM Serif Display\',serif;font-size:21px;margin-bottom:6px">Итого</div>';
+    h += '<div class="sumline"><span>Позиций / упаковок</span><span class="v">'+t.rows.length+' / '+t.count+'</span></div>';
+    h += '<div class="sumline"><span>Единиц товара</span><span class="v">'+t.units+'</span></div>';
+    if (t.saved > 0) h += '<div class="sumline"><span style="color:var(--ok)">Экономия на оптовых порогах</span><span class="v" style="color:var(--ok)">−'+Y.money(t.saved)+'</span></div>';
+    h += '<div class="sumline total"><span>Сумма заказа</span><span class="v">'+Y.money(t.sum)+'</span></div>';
+    h += '<div class="minibar'+(left===0?' done':'')+'"><i style="width:'+prog+'%"></i></div>';
+    h += '<div style="font-size:12.5px;color:'+(left===0?'var(--ok)':'var(--muted)')+'">' +
+        (left===0 ? 'Минимальный заказ ' + Y.money(Y.MIN_ORDER) + ' — выполнен' : 'До минимального заказа ' + Y.money(Y.MIN_ORDER) + ' не хватает ' + Y.money(left)) + '</div>';
+    h += '<div style="font-size:12.5px;color:var(--muted);margin-top:6px">' +
+        (t.sum >= Y.FREE_SHIP ? 'Доставка по Казахстану бесплатна' : 'До бесплатной доставки не хватает ' + Y.money(Y.FREE_SHIP - t.sum)) + '</div>';
+
+    h += '<div style="margin-top:18px;padding-top:16px;border-top:1px solid var(--line)">';
+    h += '<div style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px">Юрлицо</div>';
+    h += '<input id="bin" placeholder="БИН 12 цифр" value="'+(company?company.bin:'') + '" style="width:100%;border:1px solid var(--line);border-radius:9px;padding:9px 11px;outline:none;margin-bottom:8px">';
+    h += '<input id="inn" placeholder="ИИН / ИП" value="'+(company?company.inn:'') + '" style="width:100%;border:1px solid var(--line);border-radius:9px;padding:9px 11px;outline:none;margin-bottom:8px">';
+    h += '<input id="name" placeholder="Название компании" value="'+(company?company.name:'') + '" style="width:100%;border:1px solid var(--line);border-radius:9px;padding:9px 11px;outline:none">';
+    h += '<div id="bin-check" style="font-size:12px;margin-top:8px"></div>';
+    h += '</div>';
+
+    h += '<div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--line)">';
+    h += '<div style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px">Оплата</div>';
+    h += '<label style="display:flex;gap:9px;align-items:flex-start;padding:8px 0;cursor:pointer;font-size:13.5px">' +
+        '<input type="radio" name="pay" value="prepay"'+(terms?'':' checked')+'> <span><b>Предоплата</b><br><span style="font-size:12px;color:var(--muted)">Счёт выставляем сразу, отгрузка после оплаты</span></span></label>';
+    h += '<label style="display:flex;gap:9px;align-items:flex-start;padding:8px 0;cursor:pointer;font-size:13.5px">' +
+        '<input type="radio" name="pay" value="defer"'+(terms?' checked':'')+'> <span><b>Отсрочка до 30 дней</b><br><span style="font-size:12px;color:var(--muted)">Для юрлиц с оборотом от 500 000 ₸ в месяц</span></span></label>';
+    h += '</div>';
+
+    h += '<div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--ink2)">';
+    h += '<div style="display:flex;gap:8px;align-items:flex-start;margin-bottom:8px"><span class="dot ok"></span><span>Отгрузка из <b>'+Y.esc(Y.cityName(Y.currentCity()))+'</b> — 1–2 рабочих дня</span></div>';
+    h += '<div style="display:flex;gap:8px;align-items:flex-start;margin-bottom:8px"><span class="dot ok"></span><span>ЭСФ и УПД выставляются автоматически</span></div>';
+    h += '<div style="display:flex;gap:8px;align-items:flex-start"><span class="dot ok"></span><span>Документы попадают в кабинет сразу после отгрузки</span></div>';
+    h += '</div>';
+
+    h += '<button class="btn btn-primary btn-lg" id="submit-order" style="width:100%;margin-top:18px"'+(left>0?' disabled':'')+'>' +
+         (left>0 ? 'Минимальный заказ не набран' : 'Подтвердить заказ на '+Y.money(t.sum)) + '</button>';
+    h += '<p style="font-size:11.5px;color:var(--muted);margin-top:10px;text-align:center">Нажимая кнопку, вы подтверждаете состав заказа. Счёт и ЭСФ будут доступны в личном кабинете.</p>';
+    h += '</div></div>';
+
+    document.getElementById('cart-body').innerHTML = h;
+
+    /* -------- обработчики -------- */
+    Y.$$('[data-inc]').forEach(function(b){ b.addEventListener('click', function(){
+      Y.setCartQty(b.dataset.inc, (Y.inCart(b.dataset.inc)||0)+1); render();
+    });});
+    Y.$$('[data-dec]').forEach(function(b){ b.addEventListener('click', function(){
+      Y.setCartQty(b.dataset.dec, (Y.inCart(b.dataset.dec)||0)-1); render();
+    });});
+    Y.$$('[data-set]').forEach(function(inp){ inp.addEventListener('change', function(){
+      Y.setCartQty(inp.dataset.set, parseInt(inp.value,10)||0); render();
+    });});
+    Y.$$('[data-rm]').forEach(function(a){ a.addEventListener('click', function(e){
+      e.preventDefault(); Y.setCartQty(a.dataset.rm, 0); render();
+    });});
+
+    var bin = document.getElementById('bin');
+    bin.addEventListener('input', function(){
+      var v = bin.value.replace(/\D/g,'').slice(0,12);
+      bin.value = v;
+      var chk = document.getElementById('bin-check');
+      if (!v) { chk.innerHTML = ''; return; }
+      if (v.length !== 12) { chk.innerHTML = '<span style="color:var(--muted)">БИН состоит из 12 цифр</span>'; return; }
+      // контрольная сумма Kazakhstan BIN (алгоритм Luhn, как в ИИН/БИН РК)
+      var s = 0, alt = true;
+      for (var i=v.length-1; i>=0; i--){
+        var d = +v[i];
+        if (alt){ d*=2; if (d>9) d-=9; }
+        s += d; alt = !alt;
+      }
+      chk.innerHTML = (s%10===0)
+        ? '<span style="color:var(--ok)">✓ БИН проходит проверку контрольной суммы</span>'
+        : '<span style="color:var(--err)">✕ Контрольная сумма БИН не сходится — проверьте номер</span>';
+    });
+    bin.dispatchEvent(new Event('input'));
+
+    Y.$$('input[name=pay]').forEach(function(r){
+      r.addEventListener('change', function(){ terms = r.value === 'defer'; saveCo(); });
+    });
+
+    var sub = document.getElementById('submit-order');
+    if (sub) sub.addEventListener('click', function(){
+      var c = {
+        bin: document.getElementById('bin').value.replace(/\D/g,''),
+        inn: document.getElementById('inn').value.replace(/\D/g,''),
+        name: document.getElementById('name').value.trim()
+      };
+      if (c.bin.length !== 12){ Y.toast('Укажите БИН — 12 цифр', 'err'); return; }
+      if (!c.name){ Y.toast('Укажите название компании', 'err'); return; }
+      company = c; saveCo();
+      var orders = JSON.parse(localStorage.getItem('pyra3.orders') || '[]');
+      orders.unshift({
+        no: 'ПР-' + (24000 + orders.length + 1),
+        date: new Date().toISOString().slice(0,10),
+        sum: Y.cartTotals().sum, packs: Y.cartTotals().count,
+        city: Y.cityName(Y.currentCity()), pay: terms ? 'Отсрочка 30 дней' : 'Предоплата',
+        company: c,
+        lines: Y.cartTotals().rows.map(function(r){ return {id:r.item.id, qty:r.qty, price:Y.tier(r.item,r.qty)}; })
+      });
+      localStorage.setItem('pyra3.orders', JSON.stringify(orders));
+      Y.state.cart = []; Y.save(); Y.renderBadges();
+      Y.toast('Заказ оформлен. Счёт и ЭСФ — в кабинете', 'ok');
+      setTimeout(function(){ location.href = 'account.html#orders'; }, 900);
+    });
+
+    Y.renderBadges();
+  }
+
+  document.getElementById('bulk-open').addEventListener('click', function(){ Y.openBulkModal(); });
+  render();
+})();
+</script>
+</body>
+</html>

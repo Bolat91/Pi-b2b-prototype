@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Наурыз 2027 — сезонная подборка с ранним доступом — Пирамида B2B</title>
+<link rel="icon" type="image/svg+xml" href="assets/logo-piramida.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css?v=27" />
+</head>
+<body>
+<div id="chrome-header"></div>
+
+<div class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <span class="eyebrow">Событие · 77 позиций · окно раннего доступа</span>
+      <h1>Наурыз 2027:<br>подборка с <em>фиксированной ценой</em> на весь сезон</h1>
+      <p>Мы собрали весь новогодний ассортимент в один заказ: гирлянды, ёлочные украшения, праздничный стол и мелочи. Общая скидка от 3% при заказе от 30 000 ₸, фиксированная цена до 28 февраля и отгрузка со склада в Алматы в первых числах марта.</p>
+      <div class="hero-cta">
+        <button class="btn btn-primary btn-lg" id="join-btn">Подключиться к подборке</button>
+        <a class="btn btn-ghost btn-lg" href="catalog.html?cat=novyy-god">Открыть категорию</a>
+      </div>
+      <div class="hero-stats">
+        <div><b id="ny-count">—</b><span>позиций в подборке</span></div>
+        <div><b>3%</b><span>общая скидка на заказ</span></div>
+        <div><b>15 фев</b><span>окно раннего доступа</span></div>
+        <div><b>28 фев</b><span>фиксация цены</span></div>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="assets/banner-nauryz.jpg" alt="Новогодний ассортимент к Наурызу 2027" />
+      <div class="hero-badge"><b>Ранний доступ открыт</b>Остатки зафиксированы под заявку до 15 февраля</div>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><h2 class="serif">Как работает подборка</h2></div>
+    <p class="sec-sub">Модель сезонного события: партнёры входят заранее и получают фиксированную цену, покупатели — доступ к остаткам до открытия сезона.</p>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:18px" id="ny-steps"></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="callout ok" style="margin-bottom:34px">
+      <b>Что даёт подключение</b>
+      Фиксированная оптовая цена до 28 февраля при объёме от 30 000 ₸, приоритетный резерв остатков на складе в Алматы, единый счёт и ЭСФ на весь заказ, отгрузка одной машиной вместо нескольких поставок.
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0" id="shelves"></section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="serif">Участники подборки</h2></div>
+    <p class="sec-sub">Бренды, представленные в сезонном ассортименте.</p>
+    <div class="tiles" id="ny-brands"></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="feature" style="grid-template-columns:1fr 1fr">
+      <div class="feature-body" style="padding:38px 30px 38px 34px">
+        <span class="eyebrow">Заявка на участие</span>
+        <h3>Подключиться к Наурызу 2027</h3>
+        <p>Оставьте реквизиты — менеджер подтвердит участие, зафиксирует цену и подготовит единый счёт с ЭСФ.</p>
+        <form id="ny-form" style="margin-top:20px;max-width:420px">
+          <input id="ny-name" placeholder="Название компании" required style="width:100%;border:1px solid var(--line);border-radius:10px;padding:11px 13px;outline:none;margin-bottom:9px;background:var(--card)">
+          <input id="ny-bin" placeholder="БИН 12 цифр" inputmode="numeric" style="width:100%;border:1px solid var(--line);border-radius:10px;padding:11px 13px;outline:none;margin-bottom:9px;background:var(--card)">
+          <input id="ny-phone" placeholder="Телефон" style="width:100%;border:1px solid var(--line);border-radius:10px;padding:11px 13px;outline:none;margin-bottom:14px;background:var(--card)">
+          <button class="btn btn-primary" type="submit">Отправить заявку</button>
+        </form>
+        <div id="ny-ok" style="font-size:13.5px;color:var(--ok);margin-top:12px"></div>
+      </div>
+      <div class="feature-img"><img src="assets/banner-main.jpg" alt="Склад новогоднего ассортимента" /></div>
+    </div>
+  </div>
+</section>
+
+<div id="chrome-footer"></div>
+
+<script src="data.js"></script>
+<script src="app.js?v=27"></script>
+<script>
+(function(){
+  var Y = window.PYRA;
+  Y.chrome({page:'market'});
+
+  var ny = Y.P.filter(function(p){ return p.l1 === 'newyear'; });
+  document.getElementById('ny-count').textContent = ny.length;
+
+  var steps = [
+    {t:'1. Подключение', d:'Заявка до 15 февраля: реквизиты, профиль закупки и город отгрузки. Подтверждаем участие в тот же день.'},
+    {t:'2. Фиксация цены', d:'Цены «от 50 упаковок» закрепляются за вами до 28 февраля и не меняются при росте спроса.'},
+    {t:'3. Резерв остатков', d:'Позиции из заявки резервируются на складе в Алматы — они не уйдут в розницу и маркетплейсы.'},
+    {t:'4. Единая отгрузка', d:'Один счёт, одна ЭСФ, одна машина. Отгрузка с 1 марта, по Алматы — в день заказа.'}
+  ];
+  document.getElementById('ny-steps').innerHTML = steps.map(function(s){
+    return '<div style="border-top:2px solid var(--accent);padding-top:14px">' +
+      '<div style="font-weight:600;font-size:15px;margin-bottom:6px">'+s.t+'</div>' +
+      '<div style="font-size:13.5px;color:var(--ink2)">'+s.d+'</div></div>';
+  }).join('');
+
+  // полки по подкатегориям
+  var subs = {};
+  ny.forEach(function(p){ (subs[p.l2] = subs[p.l2] || []).push(p); });
+  var html = '';
+  Object.keys(subs).forEach(function(k){
+    var items = subs[k];
+    html += '<div class="wrap" style="margin-bottom:38px"><div class="sec-head">' +
+      '<h2 class="serif" style="font-size:24px">'+Y.esc(items[0].l2Name)+'</h2>' +
+      '<a class="sec-more" href="catalog.html?cat=novyy-god&sub='+items[0].l2Slug+'">'+items.length+' позиций →</a></div>' +
+      '<div class="shelf">'+items.slice(0,8).map(function(p){ return Y.productCard(p); }).join('')+'</div></div>';
+  });
+  document.getElementById('shelves').innerHTML = html;
+
+  // бренды
+  var bc = {};
+  ny.forEach(function(p){ bc[p.brand] = (bc[p.brand]||0)+1; });
+  document.getElementById('ny-brands').innerHTML = Object.entries(bc).sort(function(a,b){return b[1]-a[1];}).slice(0,8).map(function(b){
+    return '<a class="tile" href="catalog.html?cat=novyy-god&brands='+encodeURIComponent(b[0])+'">' +
+      '<b>'+Y.esc(b[0])+'</b><span>Бренд в сезонном ассортименте</span><em>'+b[1]+' SKU →</em></a>';
+  }).join('');
+
+  function join(){
+    var n = document.getElementById('ny-name').value.trim();
+    var b = document.getElementById('ny-bin').value.replace(/\D/g,'');
+    if (!n){ Y.toast('Укажите название компании','err'); return; }
+    if (b.length !== 12){ Y.toast('БИН должен содержать 12 цифр','err'); return; }
+    var app = JSON.parse(localStorage.getItem('pyra3.market') || '[]');
+    app.push({name:n, bin:b, phone:document.getElementById('ny-phone').value.trim(), date:new Date().toISOString().slice(0,10)});
+    localStorage.setItem('pyra3.market', JSON.stringify(app));
+    document.getElementById('ny-ok').innerHTML = '✓ Заявка принята. Менеджер свяжется по указанным реквизитам в течение рабочего дня.';
+    document.getElementById('ny-form').style.display = 'none';
+    Y.toast('Заявка на Наурыз 2027 отправлена','ok');
+  }
+  document.getElementById('join-btn').addEventListener('click', function(){
+    document.getElementById('ny-form').scrollIntoView({behavior:'smooth'});
+    document.getElementById('ny-name').focus();
+  });
+  document.getElementById('ny-form').addEventListener('submit', function(e){ e.preventDefault(); join(); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Карточка товара — Пирамида B2B</title>
+<link rel="icon" type="image/svg+xml" href="assets/logo-piramida.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css?v=27" />
+</head>
+<body>
+<div id="chrome-header"></div>
+
+<div class="wrap">
+  <div class="breadcrumb" id="crumb"></div>
+</div>
+
+<section style="padding:20px 0 0">
+  <div class="wrap">
+    <div class="playout" id="playout"></div>
+  </div>
+</section>
+
+<section id="related-sec">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="serif">Похожие позиции</h2><a class="sec-more" id="related-more" href="catalog.html">В категорию →</a></div>
+    <p class="sec-sub" id="related-sub"></p>
+    <div class="shelf" id="related"></div>
+  </div>
+</section>
+
+<div id="chrome-footer"></div>
+
+<script src="data.js"></script>
+<script src="app.js?v=27"></script>
+<script>
+(function(){
+  var Y = window.PYRA;
+  Y.chrome({page:'catalog'});
+
+  var id = new URLSearchParams(location.search).get('id');
+  var item = Y.byId(id) || Y.P[0];
+  document.title = item.name + ' — Пирамида B2B';
+
+  var st = Y.stockLabel(item);
+  var stock = Y.stockAcross(item);
+  var gal = item.imgs.slice(0,3);
+
+  var html = '';
+
+  /* -------------------------------------------------------- галерея */
+  html += '<div class="pgallery">';
+  html += '<div class="main"><img id="main-img" src="'+item.imgs[0]+'" alt="'+Y.esc(item.name)+'"></div>';
+  if (gal.length > 1){
+    html += '<div class="pthumbs">';
+    gal.forEach(function(u,i){
+      html += '<img src="'+u+'" class="'+(i===0?'is-active':'')+'" data-full="'+u+'" alt="">';
+    });
+    html += '</div>';
+  } else if (!item.hasPhoto){
+    html += '<p style="font-size:12.5px;color:var(--muted);margin-top:10px">Поставщик не передал фотографию. Штрихкод и характеристики при этом заполнены — позицию можно заказать.</p>';
+  }
+  html += '</div>';
+
+  /* --------------------------------------------------------- инфо */
+  html += '<div class="pinfo">';
+  html += '<a href="catalog.html?cat='+item.l1Slug+'" class="tag">'+Y.esc(item.l1Name)+' · '+Y.esc(item.l2Name)+'</a>';
+  html += '<h1 class="serif">'+Y.esc(item.name)+'</h1>';
+  html += '<div class="codes mono">' +
+      '<span>Артикул: '+Y.esc(item.sku)+'</span>' +
+      '<span>EAN-13: '+(item.ean?Y.esc(item.ean):'<b style="color:var(--err)">не предоставлен</b>')+'</span>' +
+      '<span>ТН ВД: '+(item.tnved?Y.esc(item.tnved):'<b style="color:var(--warn)">не задан</b>')+'</span>' +
+      '<span>Бренд: '+Y.esc(item.brand)+'</span>' +
+    '</div>';
+
+  /* шкала цен — пороги кликабельны */
+  html += '<div class="priceladder" id="pladder">' +
+      pl(1, item.p1, 'от 1 упаковки', Math.round(item.p1/item.perUnitCount)+' ₸ за '+item.perUnitLabel, false) +
+      pl(10, item.p10, 'от 10 упаковок', '−'+item.d10+'% · '+Math.round(item.p10/item.perUnitCount)+' ₸ за '+item.perUnitLabel, false) +
+      pl(50, item.p50, 'от 50 упаковок', '−'+item.d50+'% · '+Math.round(item.p50/item.perUnitCount)+' ₸ за '+item.perUnitLabel, true) +
+    '</div>';
+
+  html += '<p style="font-size:12.5px;color:var(--muted);margin-top:9px">Цены указаны за '+Y.esc(item.unit)+'. При заказе '+item.perUnitCount+' '+item.perUnitLabel+' в упаковке.</p>';
+
+  /* наличие */
+  html += '<div class="stockline"><span class="dot '+st.cls+'"></span><b>'+st.text+'</b><span style="color:var(--muted)">· отгрузка из '+Y.esc(Y.cityName(Y.currentCity()))+'</span></div>';
+  html += '<div class="cityrow">' + Y.D.cities.map(function(c){
+    var q = item.stock[c.id] || 0;
+    return '<span class="citychip'+(c.id===Y.currentCity()?' is-here':'')+'">'+Y.esc(c.name)+': '+(q>0?q+' уп':'нет')+'</span>';
+  }).join('') + '</div>';
+
+  /* в заказ */
+  html += '<div class="qtyrow">' +
+      '<input id="qty" type="number" min="1" value="10" aria-label="Количество упаковок">' +
+      '<span style="font-size:13px;color:var(--muted)">уп · '+item.perUnitCount+' '+item.perUnitLabel+' в упаковке</span>' +
+      '<button class="btn btn-primary" id="add-btn">В заказ</button>' +
+      '<button class="icon-btn'+(Y.inCompare(item.id)?' is-on':'')+'" id="cmp-btn" title="Сравнить">'+Y.ICON.compare+'</button>' +
+      '<button class="icon-btn'+(Y.inWish(item.id)?' is-on':'')+'" id="wish-btn" title="В избранное">'+Y.ICON.heart+'</button>' +
+    '</div>';
+  html += '<div id="qty-sum" style="font-size:13.5px;color:var(--ink2);margin-top:10px"></div>';
+
+  /* Готовность к выгрузке */
+  var mediaReady = item.hasPhoto && item.ean;
+  html += '<div class="mediaready"><b>'+(mediaReady?'Готово к выгрузке на маркетплейсы':'Не готово к выгрузке на маркетплейс')+'</b>';
+  html += mediaReady
+    ? '<p style="margin:6px 0 0;font-size:13.5px">Есть фото, EAN-13 и характеристики. Нажмите «Медиа-кит» — соберём карточку с фото, описанием и ценой для трёх порогов опта.</p><a class="btn btn-sm" id="media-kit" style="margin-top:10px">Собрать медиа-кит</a>'
+    : '<p style="margin:6px 0 0;font-size:13.5px">'+(item.hasPhoto?'':'Нет фотографии. ')+(item.ean?'':'Штрихкод не предоставлен. ')+'Маркетплейс требует оба пункта — закажите фото и штрихкод у поставщика.</p>';
+  html += '</div>';
+
+  /* штрихкод */
+  html += '<div class="barcodebox">';
+  if (item.ean){
+    html += '<div id="ean-svg"></div>';
+    html += '<div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">' +
+        '<button class="btn btn-ghost btn-sm" id="dl-ean">'+Y.ICON.download+' Этикетка EAN-13 (SVG)</button>' +
+        '<button class="btn btn-ghost btn-sm" id="copy-ean">Скопировать EAN</button></div>';
+  } else {
+    html += '<p style="font-size:13.5px;color:var(--err)">Штрихкод EAN-13 поставщиком не предоставлен. Выгрузка этикетки и листинг на маркетплейс недоступны.</p>';
+  }
+  html += '</div>';
+
+  /* характеристики */
+  html += '<div style="font-family:\'DM Serif Display\',serif;font-size:22px;margin-top:30px">Характеристики</div>';
+  html += '<dl class="specs">';
+  Object.keys(item.specs).forEach(function(k){
+    var v = item.specs[k];
+    html += '<div><dt>'+Y.esc(k)+'</dt><dd>'+Y.esc(v)+'</dd></div>';
+  });
+  html += '</dl>';
+
+  /* дубликаты EAN */
+  if (item.variants && item.variants.length){
+    html += '<div class="callout warn" style="margin-top:20px"><b>Объединено с дубликатами по EAN-13</b>' +
+      item.variants.map(function(v){ return Y.esc(v.name); }).join('<br>') + '</div>';
+  }
+
+  html += '</div>';
+  document.getElementById('playout').innerHTML = html;
+
+  document.getElementById('crumb').innerHTML =
+    '<a href="index.html">Главная</a><span>/</span>' +
+    '<a href="catalog.html?cat='+item.l1Slug+'">'+Y.esc(item.l1Name)+'</a><span>/</span>' +
+    '<a href="catalog.html?cat='+item.l1Slug+'&sub='+item.l2Slug+'">'+Y.esc(item.l2Name)+'</a><span>/</span>' +
+    Y.esc(item.sku);
+
+  function pl(n, price, cap, sub, best){
+    return '<button type="button" class="pl'+(best?' is-best':'')+'" data-pl-tier="'+n+'" title="Цена при заказе от '+n+' упаковок">' +
+      '<span>'+Y.esc(cap)+'</span><b>'+Y.money(price)+'</b><i>'+Y.esc(sub)+'</i></button>';
+  }
+
+  /* галерея */
+  Y.$$('#playout .pthumbs img').forEach(function(t){
+    t.addEventListener('click', function(){
+      document.getElementById('main-img').src = t.dataset.full;
+      Y.$$('#playout .pthumbs img').forEach(function(x){ x.classList.remove('is-active'); });
+      t.classList.add('is-active');
+    });
+  });
+
+  /* шкала / сумма */
+  var qty = document.getElementById('qty');
+  function updateSum(){
+    var n = Math.max(1, +qty.value || 1);
+    var price = Y.tier(item, n);
+    var units = n * item.perUnitCount;
+    document.getElementById('qty-sum').innerHTML =
+      'В заказе <b>'+n+' '+ (n===1?'упаковка':(n<5?'упаковки':'упаковок')) +'</b> · '+units+' '+item.perUnitLabel+
+      ' · <b>'+Y.money(price*n)+'</b>' +
+      (price*n < item.p1*n ? ' <span style="color:var(--ok)">(экономия '+Y.money(item.p1*n-price*n)+')</span>' : '');
+  }
+  qty.addEventListener('input', function(){ updateSum(); syncLadder(); });
+
+  /* выбор порога кликом по шкале */
+  function syncLadder(){
+    var n = Math.max(1, +qty.value || 1);
+    Y.$$('#pladder [data-pl-tier]').forEach(function(b){
+      b.classList.toggle('is-active', +b.dataset.plTier === n);
+    });
+  }
+  Y.$$('#pladder [data-pl-tier]').forEach(function(b){
+    b.addEventListener('click', function(){
+      qty.value = b.dataset.plTier;
+      updateSum(); syncLadder();
+      Y.toast('Тариф: от ' + b.dataset.plTier + ' упаковок');
+    });
+  });
+  updateSum(); syncLadder();
+
+  document.getElementById('add-btn').addEventListener('click', function(){ Y.addToCart(item.id, Math.max(1,+qty.value||1)); });
+  document.getElementById('cmp-btn').addEventListener('click', function(){
+    Y.toggleCompare(item.id); this.classList.toggle('is-on', Y.inCompare(item.id));
+  });
+  document.getElementById('wish-btn').addEventListener('click', function(){
+    Y.toggleWish(item.id); this.classList.toggle('is-on', Y.inWish(item.id));
+  });
+
+  /* EAN */
+  if (item.ean){
+    document.getElementById('ean-svg').innerHTML = Y.ean13Svg(item.ean, {width:280, height:100, barH:56});
+    document.getElementById('dl-ean').addEventListener('click', function(){ Y.downloadEanLabel(item); });
+    document.getElementById('copy-ean').addEventListener('click', function(){
+      navigator.clipboard ? navigator.clipboard.writeText(item.ean).then(function(){ Y.toast('EAN скопирован'); }, function(){ Y.toast('EAN: ' + item.ean); }) : Y.toast('EAN: ' + item.ean);
+    });
+  }
+
+  var mk = document.getElementById('media-kit');
+  if (mk) mk.addEventListener('click', function(){
+    var lines = [
+      'Пирамида B2B — медиа-кит для маркетплейса',
+      'Наименование: ' + item.name,
+      'Артикул: ' + item.sku,
+      'EAN-13: ' + item.ean,
+      'Бренд: ' + item.brand,
+      'Категория: ' + item.l1Name + ' / ' + item.l2Name,
+      'ТН ВД: ' + (item.tnved || 'не задан'),
+      'Единица поставки: ' + item.unit,
+      'Цена от 1 уп: ' + item.p1 + ' ₸',
+      'Цена от 10 уп: ' + item.p10 + ' ₸',
+      'Цена от 50 уп: ' + item.p50 + ' ₸',
+      'Остаток ' + Y.cityName(Y.currentCity()) + ': ' + (item.stock[Y.currentCity()]||0) + ' уп',
+      '',
+      item.specs['Описание'] || ('Материал: ' + item.specs['Материал'] + '; Цвет: ' + item.specs['Цвет'] + '; Размер: ' + item.specs['Размер / габарит'])
+    ];
+    Y.exportCsv([lines], 'media-kit-' + (item.sku||item.id) + '.csv');
+  });
+
+  /* похожие */
+  var ids = Y.assortmentIds();
+  var rel = Y.P.filter(function(p){ return p.id !== item.id && p.l2 === item.l2 && ids.indexOf(p.id)>=0; }).slice(0,8);
+  if (!rel.length) rel = Y.P.filter(function(p){ return p.id !== item.id && p.l1 === item.l1 && ids.indexOf(p.id)>=0; }).slice(0,8);
+  document.getElementById('related').innerHTML = rel.map(function(p){ return Y.productCard(p); }).join('');
+  document.getElementById('related-sub').textContent = 'В той же подкатегории «' + item.l2Name + '».';
+  document.getElementById('related-more').href = 'catalog.html?cat=' + item.l1Slug + '&sub=' + item.l2Slug;
+})();
+</script>
+</body>
+</html>

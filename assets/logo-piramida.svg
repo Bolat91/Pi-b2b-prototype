@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="pyr-grad" x1="12" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#111827"/>
+  <!-- Top apex (wholesale tier 3) -->
+  <path d="M32 11L40.5 26H23.5L32 11Z" fill="url(#pyr-grad)"/>
+  <!-- Middle tier (wholesale tier 2) -->
+  <path d="M21.5 30H42.5L47 38H17L21.5 30Z" fill="#FFFFFF"/>
+  <!-- Base tier (wholesale tier 1) -->
+  <path d="M14.5 42H49.5L54 50H10L14.5 42Z" fill="#FFFFFF" fill-opacity="0.88"/>
+</svg>

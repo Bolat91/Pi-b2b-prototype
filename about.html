@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="О компании ТОО «Пирамида Трейдинг»: оптовый поставщик упаковки HoReCa, хозтоваров, текстиля и сезонного ассортимента по Казахстану." />
+<title>О компании — Пирамида B2B</title>
+<link rel="icon" type="image/svg+xml" href="assets/logo-piramida.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css?v=27" />
+</head>
+<body>
+<div id="chrome-header"></div>
+
+<div class="wrap">
+  <div class="breadcrumb"><a href="index.html">Главная</a><span>/</span><span>О компании</span></div>
+</div>
+
+<section style="padding:10px 0 0">
+  <div class="wrap">
+    <h1 class="cat-h1">О компании «Пирамида»</h1>
+    <div class="cat-sub">ТОО «Пирамида Трейдинг» (БИН 120 480 011 921) — оптовый дистрибьютор упаковки, хозтоваров, текстиля и сезонных коллекций для бизнеса в Казахстане.</div>
+
+    <div class="ct-cards">
+      <div class="ct-card">
+        <small>Ассортимент</small>
+        <b id="ab-sku" style="font-family:'DM Serif Display',serif;font-size:30px">1 520 SKU</b>
+        <span>В наличии на складах с ежедневным обновлением остатков</span>
+      </div>
+      <div class="ct-card">
+        <small>География</small>
+        <b style="font-family:'DM Serif Display',serif;font-size:30px">6 городов</b>
+        <span>Алматы, Астана, Шымкент, Караганда, Актобе, Атырау</span>
+      </div>
+      <div class="ct-card">
+        <small>Ценообразование</small>
+        <b style="font-family:'DM Serif Display',serif;font-size:30px">1 / 10 / 50</b>
+        <span>Прозрачные оптовые пороги со скидкой до 30% от объёма</span>
+      </div>
+      <div class="ct-card">
+        <small>Условия B2B</small>
+        <b style="font-family:'DM Serif Display',serif;font-size:30px">до 30 дней</b>
+        <span>Отсрочка платежа, ЭСФ, накладные и тендерное КП за 2 часа</span>
+      </div>
+    </div>
+
+    <div class="ct-split">
+      <div class="ct-box">
+        <h2>Как устроена работа</h2>
+        <p style="color:var(--ink2);line-height:1.6;margin:0 0 12px">
+          Мы объединяем прямые контракты с производителями и собственную складскую сеть в 6 городах Казахстана. Это позволяет сетям общепита, ритейлу и корпоративным клиентам закупать расходники и сезонный ассортимент из одних рук без лишних посредников.
+        </p>
+        <p style="color:var(--ink2);line-height:1.6;margin:0">
+          Каждая карточка в каталоге укомплектована штрихкодом EAN-13 (с выгрузкой этикетки в SVG), 10-значным кодом ТН ВЭД ЕАЭС и прайс-матрицей по трём порогам — вы видите точную цену за единицу и за упаковку ещё до выставления счёта.
+        </p>
+      </div>
+
+      <div class="ct-box">
+        <h2>С кем мы работаем</h2>
+        <div class="ct-req" style="margin-bottom:0">
+          <div><span>HoReCa и доставка</span><b>Кофейни, рестораны, кейтеринг</b></div>
+          <div><span>Ритейл и магазины</span><b>Торговые сети и маркеты у дома</b></div>
+          <div><span>Клининг и отели</span><b>Профессиональная химия и текстиль</b></div>
+          <div><span>Тендеры и B2B</span><b>Госзакупки и корпоративное снабжение</b></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="blog-sub">
+      <div>
+        <h3>Начните закупку по оптовому прайсу</h3>
+        <p>Откройте каталог, скачайте актуальный прайс-лист в CSV или свяжитесь с менеджером для расчёта партии.</p>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn btn-primary" href="catalog.html">Открыть каталог</a>
+        <a class="btn btn-ghost" href="pricing.html" style="color:#fff;border-color:rgba(255,255,255,.3)">Прайс-лист B2B</a>
+        <a class="btn btn-ghost" href="contacts.html" style="color:#fff;border-color:rgba(255,255,255,.3)">Контакты и склады</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="chrome-footer"></div>
+
+<script src="data.js"></script>
+<script src="app.js?v=27"></script>
+<script>
+(function(){
+  var Y = window.PYRA;
+  Y.chrome({page:'about'});
+  document.getElementById('ab-sku').textContent = String(Y.P.length).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' SKU';
+})();
+</script>
+</body>
+</html>

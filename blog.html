@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Блог Пирамида B2B: практические разборы оптовых закупок, упаковки HoReCa, кодов ТН ВЭД, EAN-13, ЭСФ и сезонного планирования по Казахстану." />
+<title>Блог B2B — Пирамида</title>
+<link rel="icon" type="image/svg+xml" href="assets/logo-piramida.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css?v=27" />
+</head>
+<body>
+<div id="chrome-header"></div>
+
+<div class="wrap">
+  <div class="breadcrumb" id="blog-crumb"><a href="index.html">Главная</a><span>/</span><span>Блог</span></div>
+</div>
+
+<section style="padding:10px 0 0">
+  <div class="wrap" id="blog-root"></div>
+</section>
+
+<div class="wrap">
+  <div class="blog-sub">
+    <div>
+      <h3>Дайджест прайсов и новинок</h3>
+      <p>Раз в две недели: сезонные поступления, изменения цен и разборы для закупщиков.</p>
+    </div>
+    <form id="blog-sub-form">
+      <input type="email" id="blog-sub-email" placeholder="zakup@company.kz" required>
+      <button class="btn btn-primary" type="submit">Подписаться</button>
+    </form>
+  </div>
+</div>
+
+<div id="chrome-footer"></div>
+
+<script src="data.js"></script>
+<script src="app.js?v=27"></script>
+<script>
+(function(){
+  var Y = window.PYRA;
+  Y.chrome({page:'blog'});
+
+  var POSTS = [
+    {
+      slug: 'tri-poroga-opta',
+      tag: 'HoReCa и закупки',
+      date: '10 декабря 2026',
+      read: '4 мин',
+      title: 'Три оптовых порога: когда брать 10 упаковок, а когда выходить на 50',
+      desc: 'Разбираем на реальной матрице цен, как маржа на стаканах, контейнерах и хозтоварах растёт при объединении месячной потребности филиалов.',
+      img: 'assets/banner-main.jpg',
+      catSlug: 'upakovka',
+      featured: true,
+      body: [
+        'В оптовой закупке для сетей кофеен, столовых и клининговых компаний основная потеря маржи происходит не на цене поставщика, а на дроблении заказов. Когда каждая точка заказывает по 2–3 упаковки раз в неделю, компания платит максимальную цену первого порога.',
+        'В Пирамида B2B на каждую позицию действуют три прозрачных порога: от 1 упаковки, от 10 упаковок (скидка в среднем 11–18%) и от 50 упаковок (скидка до 26–30%). При этом хранить весь объём на одной точке не обязательно — достаточно консолидировать заказ по распределительному складу.'
+      ],
+      bullets: [
+        'Расходники с быстрой оборачиваемостью (стаканы, салфетки, пакеты) выгоднее брать по порогу 50+ упаковок раз в месяц.',
+        'Сезонный ассортимент и редкие позиции удобнее тестировать от 1–10 упаковок без заморозки оборотки.',
+        'В прайс-листе B2B все три цены показаны рядом — экономию можно рассчитать в CSV до оформления счёта.'
+      ],
+      callout: 'Совет закупщику: в каталоге можно переключить тариф кнопками «1 уп / от 10 уп / от 50 уп» прямо на карточке и сразу увидеть цену за единицу.'
+    },
+    {
+      slug: 'kraft-pp-pet-horeca',
+      tag: 'Упаковка HoReCa',
+      date: '4 декабря 2026',
+      read: '5 мин',
+      title: 'Крафт, ПП или ПЭТ: какую упаковку выбирают службы доставки еды в РК',
+      desc: 'Сравниваем термостойкость, герметичность и себестоимость ланч-боксов, соусников и пакетов с плоским дном для горячих и холодных блюд.',
+      img: 'assets/banner-bags.jpg',
+      catSlug: 'upakovka',
+      body: [
+        'Выбор материала упаковки напрямую влияет на процент брака при доставке и отзывы клиентов. Для горячих супов и вторых блюд оптимален полипропилен (ПП) с плотной крышкой — он выдерживает до +110 °C и подходит для разогрева в микроволновке.',
+        'Для салатов, десертов и холодных напитков лучше подходит кристально прозрачный ПЭТ: он подчёркивает внешний вид блюда и не мутнеет в холодильной витрине. Крафт-пакеты с кручеными ручками и плоским дном закрывают внешнюю транспортировку и выдерживают до 5–7 кг.'
+      ],
+      bullets: [
+        'ПП (полипропилен) — горячие блюда, супы, разогрев в СВЧ.',
+        'ПЭТ — холодные напитки, лимонады, десерты, салаты.',
+        'Крафт-бумага 70–90 г/м² — пакеты на вынос, выпечка, коробки.'
+      ],
+      callout: 'Используйте фильтр «Материал» в каталоге: в нём уже заполнены все 1 520 позиций, включая ПП, ПЭТ, картон и крафт-бумагу.'
+    },
+    {
+      slug: 'ean13-tnved-markirovka',
+      tag: 'ТН ВЭД и EAN-13',
+      date: '28 ноября 2026',
+      read: '4 мин',
+      title: 'Штрихкоды EAN-13 и коды ТН ВЭД: чек-лист подготовки партии к отгрузке',
+      desc: 'Зачем закупщикам и маркетплейс-селлерам готовые этикетки EAN-13 в SVG и проверенные 10-значные коды ТН ВЭД в карточке товара.',
+      img: 'assets/banner-main.jpg',
+      catSlug: 'hoztovary',
+      body: [
+        'При приёмке товара на распределительный центр или при отгрузке в торговые сети отсутствие штрихкода EAN-13 останавливает весь паллет. Сотрудникам приходится вручную присваивать внутренние штрихкоды и переклеивать маркировку.',
+        'В каждой карточке товара Пирамида B2B указан уникальный код EAN-13 и 10-значный код ТН ВЭД ЕАЭС. Этикетку штрихкода можно скачать в векторном формате SVG прямо из карточки — она чётко печатается на любом термопринтере и считывается сканерами.'
+      ],
+      bullets: [
+        '100% позиций в каталоге имеют уникальный EAN-13 с валидной контрольной цифрой GS1.',
+        'Из карточки товара доступен экспорт готового медиа-кита и CSV с ценами и остатками.',
+        'Код ТН ВЭД помогает заранее рассчитать таможенную очистку и документацию.'
+      ],
+      callout: 'В каталоге используйте фильтр «Фото + EAN-13», чтобы мгновенно отобрать позиции с полным комплектом медиа и штрихкодом.'
+    },
+    {
+      slug: 'sezonnye-zakupki-nauryz',
+      tag: 'Сезонные закупки',
+      date: '20 ноября 2026',
+      read: '3 мин',
+      title: 'Наурыз и Новый год: когда бронировать праздничный декор и упаковку',
+      desc: 'График оптовых поставок подарочных пакетов, лент, гирлянд и сервировки стола для торговых сетей и корпоративных клиентов.',
+      img: 'assets/banner-nauryz.jpg',
+      catSlug: 'novyy-god',
+      body: [
+        'Пиковый спрос на подарочную упаковку, текстиль и праздничную сервировку начинается за 6–8 недель до праздников. К этому моменту ходовые размеры крафт-пакетов и гирлянды уже разбираются крупными сетями.',
+        'Оптимальная стратегия — фиксировать базовый объём за 2 месяца до сезона с отгрузкой по графику со складов в Алматы, Астане или Шымкенте.'
+      ],
+      bullets: [
+        'Подарочная упаковка и ленты: резервировать минимум за 45 дней.',
+        'Новогодние гирлянды и украшения: заказывать в октябре–ноябре.',
+        'Праздничная одноразовая посуда для кейтеринга: держать страховой запас от 10 упаковок.'
+      ],
+      callout: 'Откройте подборку «Наурыз 2027» в верхнем меню ассортимента или перейдите в раздел «Новый год и декор».'
+    },
+    {
+      slug: 'esf-i-otsrochka-30-dney',
+      tag: 'Логистика и ЭСФ',
+      date: '12 ноября 2026',
+      read: '4 мин',
+      title: 'Отсрочка платежа до 30 дней и ЭСФ: как оформить B2B-договор для ИП и ТОО',
+      desc: 'Какие реквизиты нужны при первом заказе, как формируется счёт на оплату и закрывающие документы в личном кабинете.',
+      img: 'assets/banner-bags.jpg',
+      catSlug: 'tekstil',
+      body: [
+        'Для юридических лиц и ИП в Казахстане важна предсказуемость документооборота. При оформлении корзины достаточно указать 12-значный БИН/ИИН и наименование компании — система автоматически сформирует счёт на оплату и привяжет закрывающие документы к заказу.',
+        'Постоянным партнёрам после трёх отгрузок по предоплате открывается кредитный лимит с отсрочкой платежа до 30 календарных дней.'
+      ],
+      bullets: [
+        'Счёт на оплату и накладная / ЭСФ доступны для скачивания в разделе «Документы» личного кабинета.',
+        'Бесплатная доставка по Казахстану действует при сумме заказа от 100 000 ₸.',
+        'Отгрузка осуществляется с 6 региональных складов: Алматы, Астана, Шымкент, Караганда, Актобе, Атырау.'
+      ],
+      callout: 'Быстрый повтор прошлого заказа доступен в один клик во вкладке «История заказов» личного кабинета.'
+    },
+    {
+      slug: 'ekonomiya-klining-hotel',
+      tag: 'HoReCa и закупки',
+      date: '5 ноября 2026',
+      read: '3 мин',
+      title: 'Клининг и гостиницы: как снизить расход расходников на 20% без потери качества',
+      desc: 'Переход на профессиональную микрофибру, дозируемую бытовую химию и гостиничный текстиль высокой плотности.',
+      img: 'assets/banner-main.jpg',
+      catSlug: 'hoztovary',
+      body: [
+        'В гостиницах и клининге до 35% бюджета уходит на частую замену дешёвых салфеток, губок и моющих средств с высоким расходом. Салфетка из плотной микрофибры выдерживает до 200 циклов стирки, заменяя десятки одноразовых тряпок.',
+        'Аналогично с бытовой химией: канистры по 3–5 литров и концентрированные капсулы для стирки снижают стоимость одной уборки или стирки в 1,5–2 раза.'
+      ],
+      bullets: [
+        'Микрофибра 300–400 г/м² для стекол и поверхностей не оставляет разводов.',
+        'Махровые полотенца 450–500 г/м² дольше сохраняют форму после промышленных прачечных.',
+        'Меламиновые губки сокращают расход абразивных чистящих средств.'
+      ],
+      callout: 'Выберите ассортимент «Для HoReCa» в верхней панели, чтобы сразу отфильтровать упаковку, хозтовары и текстиль.'
+    }
+  ];
+
+  var q = new URLSearchParams(location.search);
+  var activeTag = q.get('tag') || 'Все';
+  var activeSlug = q.get('slug') || '';
+  var query = '';
+
+  var TAGS = ['Все', 'HoReCa и закупки', 'Упаковка HoReCa', 'ТН ВЭД и EAN-13', 'Сезонные закупки', 'Логистика и ЭСФ'];
+  var root = document.getElementById('blog-root');
+  var crumb = document.getElementById('blog-crumb');
+
+  function setUrl(slug){
+    var p = new URLSearchParams();
+    if (slug) p.set('slug', slug);
+    else if (activeTag !== 'Все') p.set('tag', activeTag);
+    history.replaceState(null, '', 'blog.html' + (p.toString() ? '?' + p.toString() : ''));
+  }
+
+  function renderArticle(post){
+    document.title = post.title + ' — Блог Пирамида B2B';
+    crumb.innerHTML = '<a href="index.html">Главная</a><span>/</span><a href="blog.html" id="bc-blog">Блог</a><span>/</span><span>' + Y.esc(post.tag) + '</span>';
+    document.getElementById('bc-blog').addEventListener('click', function(e){
+      e.preventDefault(); activeSlug = ''; setUrl(''); render();
+    });
+
+    var related = Y.P.filter(function(p){ return p.l1Slug === post.catSlug && p.hasPhoto; }).slice(0, 4);
+    if (related.length < 4) related = Y.P.filter(function(p){ return p.l1Slug === post.catSlug; }).slice(0, 4);
+
+    root.innerHTML =
+      '<div style="margin-bottom:14px"><button class="btn btn-ghost btn-sm" id="blog-back">← Все статьи блога</button></div>' +
+      '<article class="blog-article">' +
+        '<div class="blog-article-head">' +
+          '<span class="blog-tag">' + Y.esc(post.tag) + '</span>' +
+          '<h1>' + Y.esc(post.title) + '</h1>' +
+          '<div class="blog-meta"><span>' + Y.esc(post.date) + '</span><span>Время чтения: ' + Y.esc(post.read) + '</span></div>' +
+        '</div>' +
+        '<img class="blog-article-cover" src="' + post.img + '" alt="' + Y.esc(post.title) + '">' +
+        '<div class="blog-prose">' +
+          post.body.map(function(p){ return '<p>' + Y.esc(p) + '</p>'; }).join('') +
+          '<h3>Ключевые выводы для закупщика</h3>' +
+          '<ul>' + post.bullets.map(function(b){ return '<li>' + Y.esc(b) + '</li>'; }).join('') + '</ul>' +
+          '<div class="blog-callout">' + Y.esc(post.callout) + '</div>' +
+        '</div>' +
+      '</article>' +
+      '<div style="margin-bottom:38px">' +
+        '<div class="sec-head" style="margin-bottom:16px"><h2>Товары по теме статьи</h2><a class="sec-more" href="catalog.html?cat=' + post.catSlug + '">Весь раздел →</a></div>' +
+        '<div class="mk-grid">' + related.map(function(p){ return Y.mkCard(p); }).join('') + '</div>' +
+      '</div>';
+
+    document.getElementById('blog-back').addEventListener('click', function(){
+      activeSlug = ''; setUrl(''); render(); window.scrollTo({top:0, behavior:'smooth'});
+    });
+    Y.renderBadges();
+  }
+
+  function renderList(){
+    document.title = 'Блог B2B — Пирамида';
+    crumb.innerHTML = '<a href="index.html">Главная</a><span>/</span><span>Блог</span>';
+
+    var hero = POSTS[0];
+    var list = POSTS.filter(function(p){
+      if (activeTag !== 'Все' && p.tag !== activeTag) return false;
+      if (query){
+        var s = (p.title + ' ' + p.desc + ' ' + p.tag).toLowerCase();
+        if (s.indexOf(query.toLowerCase()) < 0) return false;
+      }
+      return true;
+    });
+
+    root.innerHTML =
+      '<h1 class="cat-h1">Блог для закупщиков</h1>' +
+      '<div class="cat-sub">Практические гайды по оптовым закупкам, упаковке HoReCa, ЭСФ, ТН ВЭД и сезонным поставкам по Казахстану.</div>' +
+      '<article class="blog-hero" data-open="' + hero.slug + '" style="cursor:pointer">' +
+        '<div class="blog-hero-media"><img src="' + hero.img + '" alt="' + Y.esc(hero.title) + '"></div>' +
+        '<div class="blog-hero-body">' +
+          '<span class="blog-tag">Главный материал · ' + Y.esc(hero.tag) + '</span>' +
+          '<h2>' + Y.esc(hero.title) + '</h2>' +
+          '<p>' + Y.esc(hero.desc) + '</p>' +
+          '<div class="blog-meta"><span>' + Y.esc(hero.date) + '</span><span>' + Y.esc(hero.read) + ' чтения</span></div>' +
+          '<div style="margin-top:6px"><span class="btn btn-primary btn-sm">Читать статью →</span></div>' +
+        '</div>' +
+      '</article>' +
+      '<div class="blog-bar">' +
+        '<div class="blog-pills" id="blog-pills">' +
+          TAGS.map(function(t){
+            return '<button type="button" class="blog-pill' + (activeTag === t ? ' is-active' : '') + '" data-tag="' + Y.esc(t) + '">' + Y.esc(t) + '</button>';
+          }).join('') +
+        '</div>' +
+        '<input class="blog-search" id="blog-q" type="search" placeholder="Поиск по статьям..." value="' + Y.esc(query) + '">' +
+      '</div>' +
+      (list.length
+        ? '<div class="blog-grid">' + list.map(function(p){
+            return '<article class="blog-card" data-open="' + p.slug + '">' +
+              '<div class="blog-card-img"><img src="' + p.img + '" alt="' + Y.esc(p.title) + '" loading="lazy"></div>' +
+              '<div class="blog-card-body">' +
+                '<span class="blog-tag">' + Y.esc(p.tag) + '</span>' +
+                '<h3 class="blog-card-title">' + Y.esc(p.title) + '</h3>' +
+                '<p class="blog-card-desc">' + Y.esc(p.desc) + '</p>' +
+                '<div class="blog-card-foot"><span>' + Y.esc(p.date) + '</span><span>' + Y.esc(p.read) + ' →</span></div>' +
+              '</div>' +
+            '</article>';
+          }).join('') + '</div>'
+        : '<div class="empty"><h3>Ничего не найдено</h3><p>Попробуйте сбросить тему или изменить поисковый запрос.</p></div>');
+
+    Y.$$('[data-open]').forEach(function(el){
+      el.addEventListener('click', function(){
+        activeSlug = el.dataset.open;
+        setUrl(activeSlug);
+        render();
+        window.scrollTo({top:0, behavior:'smooth'});
+      });
+    });
+    Y.$$('#blog-pills [data-tag]').forEach(function(b){
+      b.addEventListener('click', function(){
+        activeTag = b.dataset.tag;
+        setUrl('');
+        renderList();
+      });
+    });
+    var qInput = document.getElementById('blog-q');
+    if (qInput){
+      qInput.addEventListener('input', function(){
+        query = qInput.value.trim();
+        renderList();
+        var ni = document.getElementById('blog-q');
+        if (ni){ ni.focus(); ni.setSelectionRange(ni.value.length, ni.value.length); }
+      });
+    }
+  }
+
+  function render(){
+    var post = activeSlug && POSTS.filter(function(p){ return p.slug === activeSlug; })[0];
+    if (post) renderArticle(post);
+    else renderList();
+  }
+
+  document.getElementById('blog-sub-form').addEventListener('submit', function(e){
+    e.preventDefault();
+    var em = document.getElementById('blog-sub-email').value.trim();
+    if (!em) return;
+    Y.toast('Подписка оформлена: ' + em, 'ok');
+    document.getElementById('blog-sub-email').value = '';
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Пирамида B2B — оптовый поставщик: упаковка, трикотаж, новогодний ассортимент</title>
+<meta name="description" content="Оптовый B2B-поставщик по Казахстану: 1 449 SKU, прайс-матрица с оптовыми ценами, штрихкоды EAN-13, ТН ВД и ЭСФ, заказ списком из Excel." />
+<link rel="icon" type="image/svg+xml" href="assets/logo-piramida.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css?v=27" />
+</head>
+<body>
+<div id="chrome-header"></div>
+
+<!-- ------------------------------------------------- слайдер (наш стиль) -->
+<section class="hs-stage">
+  <div class="hs-vp">
+    <div class="hs-track" id="hs-track"></div>
+    <button class="hs-arr prev" id="hs-prev" aria-label="Предыдущий слайд">‹</button>
+    <button class="hs-arr next" id="hs-next" aria-label="Следующий слайд">›</button>
+  </div>
+  <div class="hs-dots" id="hs-dots"></div>
+</section>
+
+<!-- ------------------------------------------------------ тело страницы -->
+<div class="hs-sheet">
+
+  <div class="wrap">
+    <div class="hs-stats" id="hs-stats"></div>
+  </div>
+
+  <section class="hs-sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="serif">Категории опта</h2>
+        <a class="sec-more" href="catalog.html">Весь каталог →</a>
+      </div>
+      <p class="sec-sub" id="hs-cats-sub">Направления, по которым закупают чаще всего. Нажмите на категорию — каталог откроется уже отфильтрованным.</p>
+      <div class="tiles" id="hs-cats"></div>
+    </div>
+  </section>
+
+  <section class="hs-sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="serif">Хиты со скидкой</h2>
+        <a class="sec-more" href="catalog.html?sort=discount">Все позиции со скидкой →</a>
+      </div>
+      <p class="sec-sub">Позиции с наибольшей разницей между розничной и оптовой ценой. Скидка считается из прайс-матрицы, а не вписана в карточку вручную.</p>
+      <div class="shelf" id="hs-hot"></div>
+    </div>
+  </section>
+
+  <section class="hs-sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="serif">Упаковка и расходники</h2>
+        <a class="sec-more" href="catalog.html?cat=upakovka">Вся упаковка →</a>
+      </div>
+      <p class="sec-sub">Пакеты, плёнка, коробки и расходники для HoReCa, доставки и маркетплейсов — то, что закупают пачками.</p>
+      <div class="shelf" id="hs-pack"></div>
+    </div>
+  </section>
+
+  <section class="hs-sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="serif">Новый год и декор</h2>
+        <a class="sec-more" href="catalog.html?cat=novyy-god">Вся категория →</a>
+      </div>
+      <p class="sec-sub">Гирлянды, ёлочные украшения, праздничный стол и мелочи — всё, что закупают к сезону оптом.</p>
+      <div class="shelf" id="hs-ny"></div>
+    </div>
+  </section>
+
+</div>
+
+<div id="chrome-footer"></div>
+
+<script src="data.js?v=22"></script>
+<script src="app.js?v=27"></script>
+<script>
+(function(){
+  var Y = window.PYRA;
+  Y.chrome({page:'home'});
+
+  var total   = Y.P.length;
+  var fmt     = function(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); };
+  var cats    = Object.values(Y.D.cats).sort(function(a,b){ return b.count - a.count; });
+  var l2count = new Set(Y.P.map(function(p){ return p.l2Slug; })).size;
+
+  /* ------------------------------------------------------------ слайды */
+  var slides = [
+    {
+      eyebrow: 'Оптовый B2B-поставщик · Казахстан',
+      title:   'Прайс, по которому <em>закупают</em>',
+      text:    fmt(total) + ' позиций на складе, три оптовых порога цены на каждую позицию, штрихкоды EAN-13 и коды ТН ВЭД для таможни.',
+      img:     'assets/banner-main.jpg',
+      alt:     'Оптовый склад упаковки и новогоднего ассортимента',
+      cta:     'Каталог ' + fmt(total) + ' SKU',
+      href:    'catalog.html',
+      alt2:    'Прайс-лист B2B',
+      href2:   'pricing.html'
+    },
+    {
+      eyebrow: 'Для HoReCa, доставки и маркетплейсов',
+      title:   'Упаковка, которая <em>не заканчивается</em>',
+      text:    'Пакеты, плёнка, коробки, расходники и посуда — с поставкой по шести городам и отсрочкой платежа до 30 дней.',
+      img:     'assets/banner-bags.jpg',
+      alt:     'Упаковка для HoReCa и доставки',
+      cta:     'Открыть упаковку',
+      href:    'catalog.html?cat=upakovka',
+      alt2:    'Условия для бизнеса',
+      href2:   'suppliers.html'
+    },
+    {
+      eyebrow: 'Сезон 2027 · ранний доступ',
+      title:   'Наурыз: <em>сначала для сетей</em>',
+      text:    'Ёлочные украшения, гирлянды и праздничный стол — под заказ с производства, пока товар не разобран к ноябрю.',
+      img:     'assets/banner-nauryz.jpg',
+      alt:     'Новогодний ассортимент',
+      cta:     'Смотреть коллекцию',
+      href:    'market.html',
+      alt2:    'Каталог категории',
+      href2:   'catalog.html?cat=novyy-god'
+    }
+  ];
+
+  var domSlides = [slides[slides.length - 1]].concat(slides, [slides[0]]);
+  document.getElementById('hs-track').innerHTML = domSlides.map(function(s){
+    return '<article class="hs-slide">' +
+      '<img src="' + s.img + '" alt="' + Y.esc(s.alt) + '">' +
+      '<div class="hs-slide-body">' +
+        '<span class="hs-eyebrow">' + Y.esc(s.eyebrow) + '</span>' +
+        '<h1>' + s.title + '</h1>' +
+        '<p>' + Y.esc(s.text) + '</p>' +
+        '<div class="hs-cta">' +
+          '<a class="btn btn-primary" href="' + s.href + '">' + Y.esc(s.cta) + '</a>' +
+          '<a class="btn btn-ghost hs-ghost" href="' + s.href2 + '">' + Y.esc(s.alt2) + '</a>' +
+        '</div>' +
+      '</div>' +
+    '</article>';
+  }).join('');
+
+  /* ------------------------------------------------- переключение слайдов */
+  var vp    = document.querySelector('.hs-vp');
+  var track = document.getElementById('hs-track');
+  var dots  = document.getElementById('hs-dots');
+  var n     = slides.length;
+  var pos   = 1;
+
+  dots.innerHTML = slides.map(function(_, i){
+    return '<button type="button" data-slide="' + i + '" aria-label="Слайд ' + (i+1) + '"></button>';
+  }).join('');
+
+  function applyPos(animate){
+    var slideW = track.firstElementChild.offsetWidth;
+    var vpW    = vp.clientWidth;
+    var offset = (vpW - slideW) / 2;
+    var tx     = offset - pos * (slideW + 16);
+    if (!animate) track.style.transition = 'none';
+    track.style.transform = 'translateX(' + tx + 'px)';
+    if (!animate) {
+      track.offsetHeight;
+      track.style.transition = '';
+    }
+    var logical = ((pos - 1) % n + n) % n;
+    Array.prototype.forEach.call(track.children, function(sl, j){ sl.classList.toggle('is-active', j === pos); });
+    Array.prototype.forEach.call(dots.children, function(b, j){
+      b.classList.toggle('is-on', j === logical);
+      b.setAttribute('aria-current', j === logical ? 'true' : 'false');
+    });
+  }
+
+  function go(nextPos){
+    if (nextPos < 0) nextPos = 0;
+    if (nextPos > n + 1) nextPos = n + 1;
+    pos = nextPos;
+    applyPos(true);
+  }
+
+  track.addEventListener('transitionend', function(e){
+    if (e.target !== track || e.propertyName !== 'transform') return;
+    if (pos === 0) { pos = n; applyPos(false); }
+    else if (pos === n + 1) { pos = 1; applyPos(false); }
+  });
+
+  document.getElementById('hs-prev').addEventListener('click', function(){ go(pos - 1); });
+  document.getElementById('hs-next').addEventListener('click', function(){ go(pos + 1); });
+  dots.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-slide]');
+    if (b) go(+b.dataset.slide + 1);
+  });
+
+  var touchX = null;
+  vp.addEventListener('touchstart', function(e){ touchX = e.touches[0].clientX; }, {passive:true});
+  vp.addEventListener('touchend', function(e){
+    if (touchX === null) return;
+    var dx = e.changedTouches[0].clientX - touchX;
+    touchX = null;
+    if (Math.abs(dx) > 40) go(dx < 0 ? pos + 1 : pos - 1);
+  });
+
+  window.addEventListener('resize', function(){ applyPos(false); });
+  applyPos(false);
+
+  /* ----------------------------------------------------------- цифры */
+  document.getElementById('hs-stats').innerHTML =
+    '<div class="hs-stat"><b>' + fmt(total) + '</b><span>SKU на складе</span></div>' +
+    '<div class="hs-stat"><b>1 / 10 / 50</b><span>порога оптовой цены</span></div>' +
+    '<div class="hs-stat"><b>' + cats.length + ' · ' + l2count + '</b><span>разделов и подкатегорий</span></div>' +
+    '<div class="hs-stat"><b>6</b><span>городов отгрузки</span></div>';
+
+  /* ------------------------------------------------------- категории */
+  document.getElementById('hs-cats-sub').textContent =
+    cats.length + ' направлений, ' + l2count + ' подкатегорий, ' + Object.keys(Y.D.brands).length +
+    ' брендов. Нажмите на категорию — каталог откроется уже отфильтрованным.';
+
+  document.getElementById('hs-cats').innerHTML = cats.map(function(c){
+    var subs = Object.values(c.subs).sort(function(a,b){ return b.count - a.count; });
+    return '<a class="tile" href="catalog.html?cat=' + c.slug + '">' +
+      '<b>' + Y.esc(c.name) + '</b>' +
+      '<span>' + Y.esc(subs.slice(0,3).map(function(s){ return s.name; }).join(' · ')) + '</span>' +
+      '<em>' + fmt(c.count) + ' SKU →</em></a>';
+  }).join('');
+
+  /* --------------------------------------------------- товарные полки */
+  var ids = Y.assortmentIds();
+  var pool = Y.P.filter(function(p){ return ids.indexOf(p.id) >= 0; });
+
+  function shelf(id, list){
+    document.getElementById(id).innerHTML = list.map(function(p){ return Y.mkCard(p); }).join('');
+  }
+
+  shelf('hs-hot',   pool.slice().sort(function(a,b){ return b.d50 - a.d50; }).slice(0,8));
+  shelf('hs-pack',  pool.filter(function(p){ return p.l1Slug === 'upakovka'; })
+                        .sort(function(a,b){ return b.d50 - a.d50; }).slice(0,8));
+  shelf('hs-ny',    pool.filter(function(p){ return p.l1Slug === 'novyy-god'; })
+                        .sort(function(a,b){ return b.d50 - a.d50; }).slice(0,8));
+
+  Y.renderBadges();
+})();
+</script>
+</body>
+</html>
