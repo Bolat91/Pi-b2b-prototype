@@ -4,6 +4,7 @@
   'use strict';
 
   const D = window.PYRA3;
+  D.cities = D.cities.filter(c => c.id === 'almaty');   // склад один — Алматы
   const P = D.products;
 
   /* ---------------------------------------------- ступени цены: 10 / 20 / 50+ */
@@ -31,7 +32,7 @@
   };
 
   const state = {
-    city: store.get('city', 'almaty'),
+    city: 'almaty',               // склад один — Алматы
     assortment: 'opt',           // переключатель ассортимента убран: продаём только опт
     cart: store.get('cart', []),        // [{id, qty}]
     compare: store.get('compare', []),  // [id]
@@ -412,9 +413,7 @@
             '<a href="blog.html">Блог</a>' +
           '</nav>' +
           '<div class="util-right">' +
-            '<span class="tb-city"><b>' + esc(cityName(state.city)) + '</b>' + ICON.chevron +
-              '<select id="city-select" aria-label="Город">' + D.cities.map(c => '<option value="' + c.id + '"' + (c.id === state.city ? ' selected' : '') + '>' + c.name + '</option>').join('') + '</select>' +
-            '</span>' +
+            '<span class="tb-city"><b>' + esc(cityName(state.city)) + '</b></span>' +
             '<a href="tel:+78005550707" class="util-phone">8 800 555-07-07</a>' +
             '<span class="tb-lang"><b>RU</b><span>ҚАЗ</span></span>' +
           '</div>' +
@@ -499,8 +498,8 @@
             '<p class="fmono">ТОО «Пирамида Трейдинг» · демонстрационный прототип: цены, остатки и коды ТН ВЭД ориентировочные</p></div>' +
           '<div class="fcol"><b>Каталог</b>' + cats.slice(0, 6).map(c => '<a href="catalog.html?cat=' + c.slug + '">' + esc(c.name) + '</a>').join('') + '</div>' +
           '<div class="fcol"><b>Закупщику</b><a href="pricing.html">Прайс-лист B2B</a><a href="catalog.html">Каталог</a><a href="cart.html">Корзина и заказ</a><a href="compare.html">Сравнение позиций</a><a href="account.html">Личный кабинет</a></div>' +
-          '<div class="fcol"><b>Партнёрам</b><a href="about.html">О компании</a><a href="home-sima.html">Главная со слайдером</a><a href="suppliers.html">Поставщикам</a><a href="suppliers.html#tenders">Госзакупки и тендеры</a><a href="market.html">Наурыз 2027</a><a href="blog.html">Блог и гайды</a><a href="account.html#terms">Отсрочка платежа</a></div>' +
-          '<div class="fcol"><b><a href="contacts.html" style="color:inherit">Контакты</a></b><p class="fmono">8 800 555-07-07<br>b2b@piramida.kz</p><p class="fmono">Алматы, пр. Рыскова 12<br>Пн–Сб 09:00–19:00</p></div>' +
+          '<div class="fcol"><b>Партнёрам</b><a href="about.html">О компании</a><a href="home-sima.html">Главная со слайдером</a><a href="suppliers.html">Поставщикам</a><a href="suppliers.html#tenders">Госзакупки и тендеры</a><a href="market.html">Наурыз 2027</a><a href="blog.html">Блог и гайды</a></div>' +
+          '<div class="fcol"><b><a href="contacts.html" style="color:inherit">Контакты</a></b><p class="fmono">8 800 555-07-07<br>b2b@piramida.kz</p><p class="fmono">Алматы, ул. Канахина 5<br>Пн–Сб 09:00–19:00</p></div>' +
         '</div>' +
         '<div class="wrap footer-bot"><span>© 2026 ТОО «Пирамида Трейдинг». Прототип интерфейса.</span><span>Цены на сайте не являются публичной офертой.</span></div>' +
       '</footer>' +

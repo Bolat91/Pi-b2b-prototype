@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="description" content="Контакты и склады отгрузки Пирамида B2B в Казахстане: Алматы, Астана, Шымкент, Караганда, Актобе, Атырау. Реквизиты ТОО и обратная связь." />
+<meta name="description" content="Контакты и склад Пирамида B2B в Алматы. Реквизиты ТОО и обратная связь." />
 <title>Контакты и склады — Пирамида B2B</title>
 <link rel="icon" type="image/svg+xml" href="assets/logo-piramida.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,7 +21,7 @@
 <section style="padding:10px 0 0">
   <div class="wrap">
     <h1 class="cat-h1">Контакты и склады</h1>
-    <div class="cat-sub">Отдел оптовых продаж, тендерное сопровождение, бухгалтерия ЭСФ и адреса региональных складов по Казахстану.</div>
+    <div class="cat-sub">Отдел оптовых продаж, тендерное сопровождение, бухгалтерия ЭСФ и адрес склада в Алматы.</div>
 
     <div class="ct-cards">
       <div class="ct-card">
@@ -51,8 +51,8 @@
     </div>
 
     <div class="sec-head" style="margin-bottom:14px">
-      <h2>Региональные склады отгрузки</h2>
-      <span style="font-size:13.5px;color:var(--muted)">Выберите город, чтобы видеть актуальные остатки в каталоге</span>
+      <h2>Склад в Алматы</h2>
+      <span style="font-size:13.5px;color:var(--muted)">Самовывоз и своя доставка по Алматы</span>
     </div>
     <div class="ct-wh" id="ct-warehouses"></div>
 
@@ -65,7 +65,7 @@
           <div><span>Банк</span><b>АО «Народный Банк Казахстана»</b></div>
           <div><span>ИИК (KZT)</span><b class="mono">KZ84 6017 1310 0004 2819</b></div>
           <div><span>БИК / КБе</span><b class="mono">HSBKKZKX · 17</b></div>
-          <div><span>Юридический адрес</span><b>050014, г. Алматы, пр. Рыскова 12</b></div>
+          <div><span>Юридический адрес</span><b>050014, г. Алматы, ул. Канахина 5</b></div>
           <div><span>Режим работы</span><b>Пн–Сб 09:00–19:00</b></div>
         </div>
         <button type="button" class="btn btn-ghost btn-sm" id="copy-req">Скопировать реквизиты</button>
@@ -106,12 +106,7 @@
   Y.chrome({page:'contacts'});
 
   var WAREHOUSES = {
-    almaty:    { addr: 'пр. Рыскова 12, корпус Б', hours: 'Пн–Сб 09:00–19:00', note: 'Главный распределительный склад · самовывоз в день заказа' },
-    astana:    { addr: 'ул. Индустриальная 18, терминал 3', hours: 'Пн–Сб 09:00–18:30', note: 'Отгрузка по городу и Акмолинской области · 1–2 дня' },
-    shymkent:  { addr: 'Тамерлановское шоссе 42', hours: 'Пн–Сб 09:00–18:00', note: 'Южный хаб · самовывоз и доставка по региону' },
-    karaganda: { addr: 'ул. Складская 9', hours: 'Пн–Пт 09:00–18:00', note: 'Центральный регион · отгрузка со склада и под заказ' },
-    aktobe:    { addr: 'ул. 41 разъезд 15А', hours: 'Пн–Пт 09:00–18:00', note: 'Западный регион · сборные оптовые партии' },
-    atyrau:    { addr: 'ул. С. Бейбарыса 24', hours: 'Пн–Пт 09:00–18:00', note: 'Прикаспийский хаб · поставки для HoReCa и предприятий' }
+    almaty: { addr: 'ул. Канахина 5', hours: 'Пн–Сб 09:00–19:00', note: 'Склад и пункт самовывоза · своя доставка по Алматы, в регионы — курьерскими службами' }
   };
 
   function renderWarehouses(){
@@ -129,7 +124,7 @@
         '<div style="margin-top:auto">' +
           (active
             ? '<a class="btn btn-ghost btn-sm" href="catalog.html">Смотреть остатки →</a>'
-            : '<button type="button" class="btn btn-ghost btn-sm" data-city="' + c.id + '">Выбрать склад</button>') +
+            : '') +
         '</div>' +
       '</div>';
     }).join('');
@@ -153,7 +148,7 @@
   }
 
   document.getElementById('copy-req').addEventListener('click', function(){
-    var txt = 'ТОО «Пирамида Трейдинг», БИН 120 480 011 921, ИИК KZ84 6017 1310 0004 2819 в АО «Народный Банк Казахстана», БИК HSBKKZKX, КБе 17, 050014 г. Алматы, пр. Рыскова 12';
+    var txt = 'ТОО «Пирамида Трейдинг», БИН 120 480 011 921, ИИК KZ84 6017 1310 0004 2819 в АО «Народный Банк Казахстана», БИК HSBKKZKX, КБе 17, 050014 г. Алматы, ул. Канахина 5';
     if (navigator.clipboard) navigator.clipboard.writeText(txt).then(function(){ Y.toast('Реквизиты скопированы', 'ok'); }, function(){ Y.toast('Реквизиты готовы к копированию'); });
     else Y.toast('ТОО «Пирамида Трейдинг» · БИН 120 480 011 921');
   });
