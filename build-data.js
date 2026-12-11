@@ -455,3 +455,7 @@ console.log('Цена за упаковку:', Math.min(...out.map(i => i.p1)), 
 console.log('Цена за единицу:', Math.min(...out.map(i => Math.round(i.p1 / i.perUnitCount))), '-', Math.max(...out.map(i => Math.round(i.p1 / i.perUnitCount))), '₸');
 console.log('Скидка 1->10: средняя', (out.reduce((a, i) => a + i.d10, 0) / out.length).toFixed(1) + '% | 1->50: средняя',
   (out.reduce((a, i) => a + i.d50, 0) / out.length).toFixed(1) + '% | макс', Math.max(...out.map(i => i.d50)) + '%');
+
+// Названия приводятся к единому виду (регистр, коды, размеры, кавычки, ЧПУ-slug) —
+// сырое имя остаётся в nameRaw. Подробности: normalize-names.js
+require('child_process').execFileSync(process.execPath, [path.join(__dirname, 'normalize-names.js')], { stdio: 'inherit' });
