@@ -139,10 +139,10 @@
 
     /* -------- обработчики -------- */
     Y.$$('[data-inc]').forEach(function(b){ b.addEventListener('click', function(){
-      Y.setCartQty(b.dataset.inc, (Y.inCart(b.dataset.inc)||0)+1); render();
+      Y.setCartQty(b.dataset.inc, Y.stepPacks(Y.inCart(b.dataset.inc)||0, 1)); render();
     });});
     Y.$$('[data-dec]').forEach(function(b){ b.addEventListener('click', function(){
-      Y.setCartQty(b.dataset.dec, (Y.inCart(b.dataset.dec)||0)-1); render();
+      Y.setCartQty(b.dataset.dec, Y.stepPacks(Y.inCart(b.dataset.dec)||0, -1)); render();
     });});
     Y.$$('[data-set]').forEach(function(inp){ inp.addEventListener('change', function(){
       Y.setCartQty(inp.dataset.set, parseInt(inp.value,10)||0); render();

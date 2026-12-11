@@ -125,7 +125,7 @@
 
   /* в заказ */
   html += '<div class="qtyrow">' +
-      '<input id="qty" type="number" min="10" value="10" aria-label="Количество упаковок">' +
+      '<input id="qty" type="number" min="10" step="5" value="10" aria-label="Количество упаковок">' +
       '<span style="font-size:13px;color:var(--muted)">уп · '+(item.perUnitCount>1?item.perUnitCount+' '+item.perUnitLabel+' в упаковке':'поштучно')+'</span>' +
       '<button class="btn btn-primary" id="add-btn">В заказ</button>' +
       '<button class="icon-btn'+(Y.inCompare(item.id)?' is-on':'')+'" id="cmp-btn" title="Сравнить">'+Y.ICON.compare+'</button>' +

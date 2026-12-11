@@ -203,6 +203,13 @@
     save(); renderBadges();
     toast(item.name.slice(0, 46) + ' — ' + q + ' уп в заказ');
   }
+  // шаг кнопок «−/+» — 5 упаковок, выравнивание на кратное 5 (10 → 15 → 20; 17 → 20 / 15), но не ниже минимума
+  const STEP_PACKS = 5;
+  function stepPacks(cur, dir) {
+    cur = Math.max(MIN_PACKS, parseInt(cur, 10) || MIN_PACKS);
+    return dir > 0 ? (Math.floor(cur / STEP_PACKS) + 1) * STEP_PACKS
+                   : Math.max(MIN_PACKS, (Math.ceil(cur / STEP_PACKS) - 1) * STEP_PACKS);
+  }
   function setCartQty(id, qty) {
     const line = state.cart.find(c => c.id === id); if (!line) return;
     line.qty = qty <= 0 ? 0 : Math.max(MIN_PACKS, qty);   // ниже 10 упаковок нельзя — только удалить
@@ -358,7 +365,7 @@
             '<span data-price-unit>' + unitLine(item.p10, item) + '</span></div>' +
           '<div class="mk-qty">' +
             '<button type="button" data-step="-1" data-id="' + item.id + '" aria-label="Меньше">−</button>' +
-            '<input type="number" min="' + MIN_PACKS + '" value="' + MIN_PACKS + '" data-qty="' + item.id + '" aria-label="Количество упаковок">' +
+            '<input type="number" min="' + MIN_PACKS + '" step="5" value="' + MIN_PACKS + '" data-qty="' + item.id + '" aria-label="Количество упаковок">' +
             '<button type="button" data-step="1" data-id="' + item.id + '" aria-label="Больше">+</button>' +
           '</div>' +
           '<button class="btn btn-primary btn-sm mk-add" data-add="' + item.id + '">' + (st.cls === 'out' ? 'Заказать' : 'В заказ') + '</button>' +
@@ -381,8 +388,9 @@
     const u = card.querySelector('[data-price-unit]');
     if (u) u.textContent = unitLine(price, item);
     const disc = discountOf(item, packs);
+    const applied = TIERS.reduce(function(m, t){ return t.n <= packs ? t.n : m; }, TIERS[0].n);   // действующая ступень: наибольшая, не выше количества
     card.querySelectorAll('.mk-tier').forEach(function(b){
-      const on = +b.dataset.tier === packs;
+      const on = +b.dataset.tier === applied;
       b.classList.toggle('is-active', on);
       b.classList.toggle('is-active-tier', on && packs >= 10);
     });
@@ -743,8 +751,7 @@
       const card = step.closest('.mkcard');
       const input = card && card.querySelector('[data-qty]');
       if (input) {
-        const cur = Math.max(MIN_PACKS, parseInt(input.value, 10) || MIN_PACKS);
-        const next = Math.max(MIN_PACKS, cur + (+step.dataset.step));
+        const next = stepPacks(input.value, +step.dataset.step);
         input.value = next;
         input.setAttribute('value', next);
         updateCardPrice(card);
@@ -877,6 +884,6 @@
     cartRows, cartTotals, addToCart, setCartQty, inCart,
     toggleCompare, toggleWish, inCompare, inWish,
     assortment, assortmentIds, chrome, renderBadges,
-    productCard: mkCard, mkCard, seoSet, addJsonLd, SEO, updateCardPrice, plural, ICON, MIN_ORDER, unitPrice, unitStr, unitLine, WA_LINK, openBulkModal
+    productCard: mkCard, mkCard, stepPacks, seoSet, addJsonLd, SEO, updateCardPrice, plural, ICON, MIN_ORDER, unitPrice, unitStr, unitLine, WA_LINK, openBulkModal
   };
 })();

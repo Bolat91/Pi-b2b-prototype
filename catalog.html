@@ -362,7 +362,7 @@
       '<div class="mk-buy">' +
         '<div class="mk-qty">' +
           '<button type="button" data-step="-1" data-id="' + p.id + '" aria-label="Меньше">−</button>' +
-          '<input type="number" min="10" value="10" data-qty="' + p.id + '" aria-label="Количество упаковок">' +
+          '<input type="number" min="10" step="5" value="10" data-qty="' + p.id + '" aria-label="Количество упаковок">' +
           '<button type="button" data-step="1" data-id="' + p.id + '" aria-label="Больше">+</button>' +
         '</div>' +
         '<button class="btn btn-primary mk-add" data-add="' + p.id + '">' + (st.cls === 'out' ? 'Заказать' : 'В заказ') + '</button>' +
@@ -393,7 +393,7 @@
             '<span data-price-unit>' + Y.unitLine(p.p10,p) + '</span></div>' +
           '<div class="mk-qty">' +
             '<button type="button" data-step="-1" data-id="' + p.id + '" aria-label="Меньше">−</button>' +
-            '<input type="number" min="10" value="10" data-qty="' + p.id + '" aria-label="Количество упаковок">' +
+            '<input type="number" min="10" step="5" value="10" data-qty="' + p.id + '" aria-label="Количество упаковок">' +
             '<button type="button" data-step="1" data-id="' + p.id + '" aria-label="Больше">+</button>' +
           '</div>' +
           '<button class="btn btn-primary mk-add" data-add="' + p.id + '">' + (st.cls === 'out' ? 'Заказать' : 'В заказ') + '</button>' +
