@@ -11,8 +11,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/app.css?v=30" />
-<script src="assets/theme.js?v=30"></script>
+<link rel="stylesheet" href="assets/app.css?v=31" />
+<script src="assets/theme.js?v=31"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">К содержимому</a>
@@ -88,7 +88,7 @@
 <div id="chrome-footer"></div>
 
 <script src="data.js"></script>
-<script src="app.js?v=30"></script>
+<script src="app.js?v=31"></script>
 <script>
 (function(){
   var Y = window.PYRA;
@@ -328,48 +328,7 @@
   }
 
   /* ----------------------------------------------------------- карточки */
-  function card(p){
-    var st = Y.stockLabel(p);
-    var inCmp = Y.inCompare(p.id), inW = Y.inWish(p.id);
-    var best = p.d50;
-    var img = '<img src="' + p.imgs[0] + '" alt="' + Y.esc(p.name) + '" class="mk-img" width="600" height="600">';
-
-    var tiers = [10,20,50].map(function(n, i){
-      var price = Y.tier(p, n), disc = Y.discountOf(p, n);
-      return '<button type="button" class="mk-tier' + (i === 0 ? ' is-active' : '') + '" data-tier="' + n + '" data-id="' + p.id + '">' +
-        '<i>' + ('от ' + n + ' уп') + '</i><b>' + Y.money(price) + '</b>' + (disc ? '<em>−' + disc + '%</em>' : '') + '</button>';
-    }).join('');
-
-    return '<article class="mkcard" data-id="' + p.id + '">' +
-      '<div class="mk-head">' +
-        '<span class="mk-art mono">АРТ. ' + Y.esc(p.sku) + '</span>' +
-        '<button class="mk-heart' + (inW ? ' is-on' : '') + '" data-wish="' + p.id + '" title="В избранное">' + Y.ICON.heart + '</button>' +
-      '</div>' +
-      '<a href="product.html?id=' + p.id + '" class="mk-imglink">' + img +
-        (best ? '<span class="mk-off">до −' + best + '% от 50 уп</span>' : '') +
-        (st.cls === 'out' ? '<span class="mk-off is-out">Под заказ</span>' : '') +
-      '</a>' +
-      '<div class="mk-priceline">' +
-        '<b data-price>' + Y.money(p.p10) + '</b>' +
-        '<s data-price-old></s>' +
-        '<span data-price-unit>' + Y.unitLine(p.p10,p) + '</span>' +
-      '</div>' +
-      '<a class="mk-name" href="product.html?id=' + p.id + '">' + Y.esc(p.name) + '</a>' +
-      '<div class="mk-meta">' +
-        '<span class="mk-stock"><span class="dot ' + st.cls + '"></span>' + st.text + '</span>' +
-        '<span class="mk-code mono">' + Y.esc(p.brand) + '</span>' +
-      '</div>' +
-      '<div class="mk-tiers">' + tiers + '</div>' +
-      '<div class="mk-buy">' +
-        '<div class="mk-qty">' +
-          '<button type="button" data-step="-1" data-id="' + p.id + '" aria-label="Меньше">−</button>' +
-          '<input type="number" min="10" step="5" value="10" data-qty="' + p.id + '" aria-label="Количество упаковок">' +
-          '<button type="button" data-step="1" data-id="' + p.id + '" aria-label="Больше">+</button>' +
-        '</div>' +
-        '<button class="btn btn-primary mk-add" data-add="' + p.id + '">' + (st.cls === 'out' ? 'Заказать' : 'В заказ') + '</button>' +
-      '</div>' +
-    '</article>';
-  }
+  function card(p){ return Y.mkCard(p); }   // одна карточка на весь сайт — та же, что на главной
 
   function renderList(rows){
     return '<div class="mk-list">' + rows.map(function(p){

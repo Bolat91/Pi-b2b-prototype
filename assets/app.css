@@ -1145,13 +1145,14 @@ main{display:block}
   .catbtn{order:2}
   .head-actions{order:3; margin-left:auto}
   .searchwrap,.searchwrap.has-scope{order:4; flex:1 1 100%; width:100%; max-width:none; min-width:0;
-    max-height:48px; overflow:visible; transition:max-height .2s, opacity .2s, margin .2s}
+    }
   .searchwrap input,.searchwrap.has-scope input{height:44px; font-size:16px; border-radius:12px; padding:0 56px 0 16px}  /* 16px — чтобы iOS не увеличивал страницу */
   .searchwrap button{width:48px; height:44px; border-radius:0 12px 12px 0}
   .suggest{max-height:60vh; overflow-y:auto}
   .suggest a{padding:12px 14px}
-  /* при прокрутке вниз строка поиска убирается, при прокрутке вверх возвращается */
-  .header.search-hide .searchwrap{max-height:0; opacity:0; pointer-events:none; margin-top:-8px; overflow:hidden}
+  /* при прокрутке вниз верхняя строка (логотип, корзина) уезжает, поиск остаётся; вверх — шапка возвращается */
+  .header{transition:top .22s ease, box-shadow .18s}
+  .header.search-hide{top:-56px}   /* шапка уезжает вверх, высота не меняется — страница не дёргается */
 }
 .header .suggest{color:var(--ink)}
 .header .suggest a{color:var(--ink)}
@@ -1190,3 +1191,35 @@ main{display:block}
 .theme-opt i{flex:none; width:22px; height:22px; border-radius:7px; background:linear-gradient(135deg,var(--c1) 0 55%,var(--c2) 55% 100%)}
 .theme-hint{margin:10px 4px 2px; font-size:11.5px; color:var(--muted); line-height:1.4}
 @media(max-width:860px){.theme-fab{bottom:78px; left:12px}.theme-btn span.theme-lbl{display:none}.theme-btn{padding:0 10px}}
+
+/* ===== v31: ровная сетка — карточки одинаковой геометрии независимо от фото/названия ===== */
+.mkcard:not(.mkcard-row) .mk-media{padding:10px; border-bottom:1px solid var(--line-soft)}
+.mkcard:not(.mkcard-row) .mk-imglink{aspect-ratio:auto !important; height:220px !important; max-height:none !important; overflow:hidden;
+  display:flex; align-items:center; justify-content:center; margin:0; background:#fff}
+.mkcard:not(.mkcard-row) .mk-img{width:auto !important; height:auto !important; max-width:100%; max-height:100% !important; object-fit:contain}
+.mkcard .mk-cat{height:16px}
+.mkcard .mk-specs{display:flex; flex-wrap:nowrap; gap:6px; overflow:hidden; height:26px; align-items:center}
+.mkcard .mk-spec{flex:0 1 auto; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.mkcard .mk-stock{min-height:18px}
+@media(max-width:620px){
+  .mkcard:not(.mkcard-row) .mk-imglink{height:150px !important}
+}
+/* ступени и строка покупки — фиксированная высота, цена всегда отдельной строкой */
+.mkcard .mk-tier{height:58px; min-height:58px; padding-top:4px; padding-bottom:4px; overflow:hidden}
+.mkcard .mk-tier b{white-space:nowrap}
+.mkcard .mk-tier em{min-height:12px; line-height:12px}
+.mkcard:not(.mkcard-row) .mk-buy{flex-wrap:wrap}
+.mkcard:not(.mkcard-row) .mk-price{flex:1 1 100%; margin-right:0; flex-direction:row; align-items:baseline; gap:8px; min-height:26px; overflow:hidden}
+.mkcard:not(.mkcard-row) .mk-price span{white-space:nowrap; overflow:hidden; text-overflow:ellipsis; min-width:0}
+.mkcard:not(.mkcard-row) .mk-qty{flex:0 0 auto}
+.mkcard:not(.mkcard-row) .mk-add{flex:1 1 0; min-width:0}
+@media(max-width:620px){
+  .mkcard:not(.mkcard-row) .mk-qty{flex:1 1 100%; justify-content:space-between}
+  .mkcard:not(.mkcard-row) .mk-qty input{flex:1; width:auto; min-width:0}
+  .mkcard:not(.mkcard-row) .mk-add{flex:1 1 100%; min-height:38px}
+}
+
+/* кнопка «В заказ» / «✓ В заказе» всегда помещается */
+.mkcard:not(.mkcard-row) .mk-add{padding-left:8px; padding-right:8px; font-size:13px}
+.mkcard:not(.mkcard-row) .mk-qty button{width:26px}
+.mkcard:not(.mkcard-row) .mk-qty input{width:40px}
