@@ -1223,3 +1223,24 @@ main{display:block}
 .mkcard:not(.mkcard-row) .mk-add{padding-left:8px; padding-right:8px; font-size:13px}
 .mkcard:not(.mkcard-row) .mk-qty button{width:26px}
 .mkcard:not(.mkcard-row) .mk-qty input{width:40px}
+
+
+/* ===== v32: фильтр одним блоком, без внутренней прокрутки (как у yans.kz) ===== */
+.cfilter{position:static; max-height:none; overflow:visible; padding-right:0}
+.cf-group{margin-bottom:0; padding:14px 0; border-bottom:1px solid var(--line-soft)}
+.cf-group:first-child{padding-top:0}
+.cf-title{display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; cursor:pointer; user-select:none}
+.cf-title::after{content:''; width:7px; height:7px; border-right:1.5px solid var(--muted); border-bottom:1.5px solid var(--muted);
+  transform:rotate(45deg) translateY(-2px); transition:transform .15s; flex:0 0 auto}
+.cf-title:hover{color:var(--accent)}
+.cf-group.is-closed .cf-title{margin-bottom:0}
+.cf-group.is-closed .cf-title::after{transform:rotate(-45deg)}
+.cf-group.is-closed > *:not(.cf-title){display:none}
+.cf-group .facet-scroll{max-height:none; overflow:visible}
+.cf-group .facet-scroll label.is-extra{display:none}
+.cf-group .facet-scroll.is-expanded label.is-extra{display:flex}
+.cf-more{background:none; border:0; padding:6px 0 0; font:inherit; font-size:13px; color:var(--accent); cursor:pointer}
+.cf-more:hover{text-decoration:underline}
+.cf-reset{display:block; margin-top:14px}
+.cf-group .cf-link.is-extra{display:none}
+.cf-group.is-expanded .cf-link.is-extra{display:flex}

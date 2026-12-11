@@ -11,8 +11,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/app.css?v=31" />
-<script src="assets/theme.js?v=31"></script>
+<link rel="stylesheet" href="assets/app.css?v=32" />
+<script src="assets/theme.js?v=32"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">К содержимому</a>
@@ -88,7 +88,7 @@
 <div id="chrome-footer"></div>
 
 <script src="data.js"></script>
-<script src="app.js?v=31"></script>
+<script src="app.js?v=32"></script>
 <script>
 (function(){
   var Y = window.PYRA;
@@ -303,6 +303,35 @@
     if (apply) apply.addEventListener('click', function(){
       var mn = document.getElementById('f-min').value, mx = document.getElementById('f-max').value;
       F.min = mn === '' ? null : +mn; F.max = mx === '' ? null : +mx; F.page = 1; render();
+    });
+    enhanceFacets();
+  }
+
+  /* фильтр без внутренней прокрутки: блоки сворачиваются, длинные списки — «Посмотреть все» */
+  var FOLD = {}, MORE = {}, CLOSED_DEFAULT = {'Материал':1, 'Цвет':1, 'Объём (мл)':1, 'В упаковке':1, 'Данные для маркетплейса':1, 'Разделы':1}, SHOW = 6;
+  function enhanceFacets(){
+    Array.prototype.forEach.call(document.querySelectorAll('#facets-root .cf-group'), function(g){
+      var t = g.querySelector('.cf-title'); if (!t) return;
+      var key = t.textContent;
+      var closed = (key in FOLD) ? FOLD[key] : !!CLOSED_DEFAULT[key];
+      if (!(key in FOLD) && closed && g.querySelector('input:checked')) closed = false;
+      g.classList.toggle('is-closed', closed);
+      t.setAttribute('role','button'); t.tabIndex = 0; t.setAttribute('aria-expanded', String(!closed));
+      function tog(){
+        var c = !g.classList.contains('is-closed');
+        g.classList.toggle('is-closed', c); FOLD[key] = c; t.setAttribute('aria-expanded', String(!c));
+      }
+      t.addEventListener('click', tog);
+      t.addEventListener('keydown', function(e){ if (e.key==='Enter' || e.key===' '){ e.preventDefault(); tog(); } });
+      var box = g.querySelector('.facet-scroll') || (key === 'Подкатегории' ? g : null);
+      if (!box) return;
+      var labels = Array.prototype.slice.call(box.querySelectorAll(box === g ? '.cf-link' : 'label'));
+      if (labels.length <= SHOW) return;
+      labels.forEach(function(l, i){ if (i >= SHOW && !l.querySelector('input:checked') && !l.classList.contains('is-active')) l.classList.add('is-extra'); });
+      var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'cf-more';
+      function paint(){ box.classList.toggle('is-expanded', !!MORE[key]); btn.textContent = MORE[key] ? 'Свернуть' : 'Посмотреть все (' + labels.length + ')'; }
+      btn.addEventListener('click', function(){ MORE[key] = !MORE[key]; paint(); });
+      paint(); box.appendChild(btn);
     });
   }
 
