@@ -71,29 +71,25 @@
   html += '<div class="codes mono">' +
       '<span>Артикул: '+Y.esc(item.sku)+'</span>' +
       '<span>EAN-13: '+(item.ean?Y.esc(item.ean):'<b style="color:var(--err)">не предоставлен</b>')+'</span>' +
-      '<span>ТН ВД: '+(item.tnved?Y.esc(item.tnved):'<b style="color:var(--warn)">не задан</b>')+'</span>' +
+      '<span>ТН ВД: '+(item.tnved?Y.esc(item.tnved)+(item.tnvedEstimated?' <b style="color:var(--warn)" title="Код подобран по категории, не подтверждён поставщиком — проверьте перед оформлением документов">(оценка)</b>':''):'<b style="color:var(--warn)">не задан</b>')+'</span>' +
       '<span>Бренд: '+Y.esc(item.brand)+'</span>' +
     '</div>';
 
   /* шкала цен — пороги кликабельны */
   html += '<div class="priceladder" id="pladder">' +
-      pl(1, item.p1, 'от 1 упаковки', Math.round(item.p1/item.perUnitCount)+' ₸ за '+item.perUnitLabel, false) +
-      pl(10, item.p10, 'от 10 упаковок', '−'+item.d10+'% · '+Math.round(item.p10/item.perUnitCount)+' ₸ за '+item.perUnitLabel, false) +
+      pl(10, item.p10, 'от 10 упаковок', Math.round(item.p10/item.perUnitCount)+' ₸ за '+item.perUnitLabel, false) +
+      pl(20, item.p20, 'от 20 упаковок', '−'+item.d20+'% · '+Math.round(item.p20/item.perUnitCount)+' ₸ за '+item.perUnitLabel, false) +
       pl(50, item.p50, 'от 50 упаковок', '−'+item.d50+'% · '+Math.round(item.p50/item.perUnitCount)+' ₸ за '+item.perUnitLabel, true) +
     '</div>';
 
   html += '<p style="font-size:12.5px;color:var(--muted);margin-top:9px">Цены указаны за '+Y.esc(item.unit)+'. При заказе '+item.perUnitCount+' '+item.perUnitLabel+' в упаковке.</p>';
 
   /* наличие */
-  html += '<div class="stockline"><span class="dot '+st.cls+'"></span><b>'+st.text+'</b><span style="color:var(--muted)">· отгрузка из '+Y.esc(Y.cityName(Y.currentCity()))+'</span></div>';
-  html += '<div class="cityrow">' + Y.D.cities.map(function(c){
-    var q = item.stock[c.id] || 0;
-    return '<span class="citychip'+(c.id===Y.currentCity()?' is-here':'')+'">'+Y.esc(c.name)+': '+(q>0?q+' уп':'нет')+'</span>';
-  }).join('') + '</div>';
+  html += '<div class="stockline"><span class="dot '+st.cls+'"></span><b>'+st.text+(st.cls==='out'?' · срок уточняет менеджер':'')+'</b><span style="color:var(--muted)">· отгрузка из '+Y.esc(Y.cityName(Y.currentCity()))+'</span></div>';
 
   /* в заказ */
   html += '<div class="qtyrow">' +
-      '<input id="qty" type="number" min="1" value="10" aria-label="Количество упаковок">' +
+      '<input id="qty" type="number" min="10" value="10" aria-label="Количество упаковок">' +
       '<span style="font-size:13px;color:var(--muted)">уп · '+item.perUnitCount+' '+item.perUnitLabel+' в упаковке</span>' +
       '<button class="btn btn-primary" id="add-btn">В заказ</button>' +
       '<button class="icon-btn'+(Y.inCompare(item.id)?' is-on':'')+'" id="cmp-btn" title="Сравнить">'+Y.ICON.compare+'</button>' +
@@ -162,19 +158,19 @@
   /* шкала / сумма */
   var qty = document.getElementById('qty');
   function updateSum(){
-    var n = Math.max(1, +qty.value || 1);
+    var n = Math.max(10, +qty.value || 10);
     var price = Y.tier(item, n);
     var units = n * item.perUnitCount;
     document.getElementById('qty-sum').innerHTML =
       'В заказе <b>'+n+' '+ (n===1?'упаковка':(n<5?'упаковки':'упаковок')) +'</b> · '+units+' '+item.perUnitLabel+
       ' · <b>'+Y.money(price*n)+'</b>' +
-      (price*n < item.p1*n ? ' <span style="color:var(--ok)">(экономия '+Y.money(item.p1*n-price*n)+')</span>' : '');
+      (price < item.p10 ? ' <span style="color:var(--ok)">(экономия '+Y.money(item.p10*n-price*n)+' к цене от 10 уп)</span>' : '');
   }
   qty.addEventListener('input', function(){ updateSum(); syncLadder(); });
 
   /* выбор порога кликом по шкале */
   function syncLadder(){
-    var n = Math.max(1, +qty.value || 1);
+    var n = Math.max(10, +qty.value || 10);
     Y.$$('#pladder [data-pl-tier]').forEach(function(b){
       b.classList.toggle('is-active', +b.dataset.plTier === n);
     });
@@ -188,7 +184,7 @@
   });
   updateSum(); syncLadder();
 
-  document.getElementById('add-btn').addEventListener('click', function(){ Y.addToCart(item.id, Math.max(1,+qty.value||1)); });
+  document.getElementById('add-btn').addEventListener('click', function(){ Y.addToCart(item.id, Math.max(10,+qty.value||10)); });
   document.getElementById('cmp-btn').addEventListener('click', function(){
     Y.toggleCompare(item.id); this.classList.toggle('is-on', Y.inCompare(item.id));
   });
@@ -214,12 +210,12 @@
       'EAN-13: ' + item.ean,
       'Бренд: ' + item.brand,
       'Категория: ' + item.l1Name + ' / ' + item.l2Name,
-      'ТН ВД: ' + (item.tnved || 'не задан'),
+      'ТН ВД: ' + (item.tnved ? item.tnved + (item.tnvedEstimated ? ' (оценка)' : '') : 'не задан'),
       'Единица поставки: ' + item.unit,
-      'Цена от 1 уп: ' + item.p1 + ' ₸',
       'Цена от 10 уп: ' + item.p10 + ' ₸',
+      'Цена от 20 уп: ' + item.p20 + ' ₸',
       'Цена от 50 уп: ' + item.p50 + ' ₸',
-      'Остаток ' + Y.cityName(Y.currentCity()) + ': ' + (item.stock[Y.currentCity()]||0) + ' уп',
+      'Наличие: ' + Y.stockLabel(item).text,
       '',
       item.specs['Описание'] || ('Материал: ' + item.specs['Материал'] + '; Цвет: ' + item.specs['Цвет'] + '; Размер: ' + item.specs['Размер / габарит'])
     ];

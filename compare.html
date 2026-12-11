@@ -58,8 +58,8 @@
       {label:'Фото', cells: items.map(function(p){
         return '<a href="product.html?id='+p.id+'"><img src="'+p.imgs[0]+'" alt=""></a>';
       })},
-      {label:'Цена от 1 упаковки', cells: items.map(function(p){ return '<b style="font-size:16px">'+Y.money(p.p1)+'</b>'; })},
-      {label:'Цена от 10 упаковок', cells: items.map(function(p){ return '<b style="font-size:16px;color:var(--ok)">'+Y.money(p.p10)+'</b><br><span style="font-size:11.5px;color:var(--muted)">−'+p.d10+'%</span>'; })},
+      {label:'Цена от 10 упаковок', cells: items.map(function(p){ return '<b style="font-size:16px">'+Y.money(p.p10)+'</b>'; })},
+      {label:'Цена от 20 упаковок', cells: items.map(function(p){ return '<b style="font-size:16px;color:var(--ok)">'+Y.money(p.p20)+'</b><br><span style="font-size:11.5px;color:var(--muted)">−'+p.d20+'%</span>'; })},
       {label:'Цена от 50 упаковок', cells: items.map(function(p){ return '<b style="font-size:16px;color:var(--accent)">'+Y.money(p.p50)+'</b><br><span style="font-size:11.5px;color:var(--muted)">−'+p.d50+'%</span>'; })},
       {label:'Цена за единицу', cells: items.map(function(p){ return Math.round(p.p50/p.perUnitCount)+' ₸ / '+p.perUnitLabel; })},
       {label:'Единица поставки', cells: items.map(function(p){ return Y.esc(p.unit); })},

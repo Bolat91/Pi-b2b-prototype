@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Пирамида B2B — оптовый поставщик: упаковка, трикотаж, новогодний ассортимент</title>
-<meta name="description" content="Оптовый B2B-поставщик по Казахстану: 1 449 SKU, прайс-матрица с оптовыми ценами, штрихкоды EAN-13, ТН ВД и ЭСФ, заказ списком из Excel." />
+<meta name="description" content="Демонстрационный прототип оптового B2B-каталога для Казахстана: прайс-матрица с порогами цены, штрихкоды EAN-13, ориентировочные коды ТН ВЭД, заказ списком." />
 <link rel="icon" type="image/svg+xml" href="assets/logo-piramida.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -96,7 +96,7 @@
     {
       eyebrow: 'Оптовый B2B-поставщик · Казахстан',
       title:   'Прайс, по которому <em>закупают</em>',
-      text:    fmt(total) + ' позиций на складе, три оптовых порога цены на каждую позицию, штрихкоды EAN-13 и коды ТН ВЭД для таможни.',
+      text:    fmt(total) + ' позиций на складе, три оптовых порога цены на каждую позицию, штрихкоды EAN-13 и ориентировочные коды ТН ВЭД.',
       img:     'assets/banner-main.jpg',
       alt:     'Оптовый склад упаковки и новогоднего ассортимента',
       cta:     'Каталог ' + fmt(total) + ' SKU',
@@ -107,7 +107,7 @@
     {
       eyebrow: 'Для HoReCa, доставки и маркетплейсов',
       title:   'Упаковка, которая <em>не заканчивается</em>',
-      text:    'Пакеты, плёнка, коробки, расходники и посуда — с поставкой по шести городам и отсрочкой платежа до 30 дней.',
+      text:    'Пакеты, плёнка, коробки, расходники и посуда — со своей доставкой по Алматы и отправкой по регионам курьерскими службами.',
       img:     'assets/banner-bags.jpg',
       alt:     'Упаковка для HoReCa и доставки',
       cta:     'Открыть упаковку',
@@ -209,7 +209,7 @@
   /* ----------------------------------------------------------- цифры */
   document.getElementById('hs-stats').innerHTML =
     '<div class="hs-stat"><b>' + fmt(total) + '</b><span>SKU на складе</span></div>' +
-    '<div class="hs-stat"><b>1 / 10 / 50</b><span>порога оптовой цены</span></div>' +
+    '<div class="hs-stat"><b>10 / 20 / 50+</b><span>упаковок — пороги цены</span></div>' +
     '<div class="hs-stat"><b>' + cats.length + ' · ' + l2count + '</b><span>разделов и подкатегорий</span></div>' +
     '<div class="hs-stat"><b>6</b><span>городов отгрузки</span></div>';
 

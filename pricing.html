@@ -33,7 +33,7 @@
 
     <div class="callout" style="margin:22px 0 26px">
       <b>Три оптовых порога в одной таблице</b>
-      Цена «от 1 упаковки», «от 10 упаковок» и «от 50 упаковок» считается по одному и тому же правилу, поэтому столбцы всегда сходятся с карточкой товара. Остатки показаны по городу отгрузки — переключите город в шапке, чтобы увидеть другой склад.
+      Цена «от 10 упаковок», «от 20 упаковок» и «от 50 упаковок» считается по одному и тому же правилу, поэтому столбцы всегда сходятся с карточкой товара. Наличие показано статусом: в наличии, мало или под заказ.
     </div>
 
     <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:20px" id="pl-controls">
@@ -107,14 +107,14 @@
     var city = Y.cityName(Y.currentCity());
 
     document.getElementById('pl-sub').textContent =
-      list.length + ' позиций · цены за упаковку · остатки по городу ' + city;
+      list.length + ' позиций · цены за упаковку · отгрузка из ' + city;
     document.getElementById('pl-count').textContent = list.length;
     document.getElementById('pl-city').textContent = 'Склад: ' + city;
 
     var head = '<tr>' +
       '<th>Товар / EAN-13</th><th>Бренд</th><th>Квант</th>' +
-      '<th>От 1 уп</th><th>От 10 уп</th><th>От 50 уп</th>' +
-      '<th>За 1 ед.</th><th>Остаток</th><th>Кол-во и заказ</th></tr>';
+      '<th>От 10 уп</th><th>От 20 уп</th><th>От 50 уп</th>' +
+      '<th>За 1 ед.</th><th>Наличие</th><th>Кол-во и заказ</th></tr>';
 
     var body = list.map(function(p){
       var st = Y.stockLabel(p);
@@ -127,12 +127,12 @@
           '</div></div></td>' +
         '<td>'+Y.esc(p.brand)+'</td>' +
         '<td>'+Y.esc(p.unit)+'</td>' +
-        '<td class="tier"><b>'+Y.money(p.p1)+'</b><i>'+Math.round(p.p1/p.perUnitCount)+' ₸/ед</i></td>' +
-        '<td class="tier"><b>'+Y.money(p.p10)+'</b><i>−'+p.d10+'%</i></td>' +
+        '<td class="tier"><b>'+Y.money(p.p10)+'</b><i>'+Math.round(p.p10/p.perUnitCount)+' ₸/ед</i></td>' +
+        '<td class="tier"><b>'+Y.money(p.p20)+'</b><i>−'+p.d20+'%</i></td>' +
         '<td class="tier best"><b>'+Y.money(p.p50)+'</b><i>−'+p.d50+'%</i></td>' +
         '<td class="tier">'+Math.round(p.p50/p.perUnitCount)+' ₸</td>' +
         '<td><span class="dot '+st.cls+'"></span> '+st.text+'</td>' +
-        '<td><div class="qty"><input data-qty="'+p.id+'" value="1"><button class="btn btn-sm" data-add="'+p.id+'">+</button></div></td>' +
+        '<td><div class="qty"><input data-qty="'+p.id+'" type="number" min="10" value="10"><button class="btn btn-sm" data-add="'+p.id+'">+</button></div></td>' +
       '</tr>';
     }).join('');
 
@@ -143,11 +143,11 @@
 
   function exportCsv(name, list){
     var r = [['Артикул','Наименование','Бренд','Категория','Подкатегория','Единица','EAN-13','ТН ВД',
-      'Цена от 1 уп, ₸','Цена от 10 уп, ₸','Цена от 50 уп, ₸','Цена за единицу от 50 уп, ₸',
-      'Скидка 10 уп, %','Скидка 50 уп, %','Остаток '+Y.cityName(Y.currentCity())+', уп']];
+      'Цена от 10 уп, ₸','Цена от 20 уп, ₸','Цена от 50 уп, ₸','Цена за единицу от 50 уп, ₸',
+      'Скидка 20 уп, %','Скидка 50 уп, %','Наличие']];
     (list || rows()).forEach(function(p){
-      r.push([p.sku,p.name,p.brand,p.l1Name,p.l2Name,p.unit,p.ean||'нет данных',p.tnved||'не задан',
-        p.p1,p.p10,p.p50,Math.round(p.p50/p.perUnitCount),p.d10,p.d50,p.stock[Y.currentCity()]||0]);
+      r.push([p.sku,p.name,p.brand,p.l1Name,p.l2Name,p.unit,p.ean||'нет данных',(p.tnved?p.tnved+(p.tnvedEstimated?' (оценка)':''):'не задан'),
+        p.p10,p.p20,p.p50,Math.round(p.p50/p.perUnitCount),p.d20,p.d50,Y.stockLabel(p).text]);
     });
     Y.exportCsv(r, name);
   }

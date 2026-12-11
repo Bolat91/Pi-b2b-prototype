@@ -105,8 +105,6 @@
     per: [12,24,48,96].indexOf(+q.get('per')) >= 0 ? +q.get('per') : 24,
     page: Math.max(1, +(q.get('page')||1))
   };
-  if (q.get('assort')) { Y.state.assortment = q.get('assort'); Y.save(); }
-  else if ((q.get('cat') || q.get('sub')) && Y.state.assortment !== 'opt') { Y.state.assortment = 'opt'; Y.save(); }
 
   var L1LIST = Object.values(Y.D.cats).sort(function(a,b){return b.count-a.count;});
   var BRANDS = Object.entries(Y.D.brands).sort(function(a,b){return b[1]-a[1];});
@@ -155,13 +153,13 @@
         var s = (p.name+' '+(p.ean||'')+' '+(p.sku||'')).toLowerCase();
         if (s.indexOf(F.q.toLowerCase()) < 0) return false;
       }
-      if (F.min != null && p.p1 < F.min) return false;
-      if (F.max != null && p.p1 > F.max) return false;
+      if (F.min != null && p.p10 < F.min) return false;
+      if (F.max != null && p.p10 > F.max) return false;
       if (F.avail === 'low' && !p.lowStock) return false;
       if (F.avail === 'out' && p.inStock) return false;
       if (F.avail === 'photo' && !p.hasPhoto) return false;
       if (F.avail === 'ready' && !(p.hasPhoto && p.ean)) return false;
-      if (F.avail === 'tnved' && !p.tnved) return false;
+      if (F.avail === 'tnved' && (!p.tnved || p.tnvedEstimated)) return false;
       return true;
     });
   }
@@ -169,12 +167,12 @@
   function sortRows(rows){
     var r = rows.slice();
     switch(F.sort){
-      case 'price-asc': r.sort(function(a,b){return a.p1-b.p1;}); break;
-      case 'price-desc': r.sort(function(a,b){return b.p1-a.p1;}); break;
+      case 'price-asc': r.sort(function(a,b){return a.p10-b.p10;}); break;
+      case 'price-desc': r.sort(function(a,b){return b.p10-a.p10;}); break;
       case 'discount': r.sort(function(a,b){return b.d50-a.d50;}); break;
-      case 'photo': r.sort(function(a,b){return (b.hasPhoto?1:0)-(a.hasPhoto?1:0) || a.p1-b.p1;}); break;
+      case 'photo': r.sort(function(a,b){return (b.hasPhoto?1:0)-(a.hasPhoto?1:0) || a.p10-b.p10;}); break;
       case 'name': r.sort(function(a,b){return a.name.localeCompare(b.name,'ru');}); break;
-      default: r.sort(function(a,b){ return (b.d10-a.d10) || (b.d50-a.d50) || (a.p1-b.p1); });
+      default: r.sort(function(a,b){ return (b.d20-a.d20) || (b.d50-a.d50) || (a.p10-b.p10); });
     }
     return r;
   }
@@ -242,11 +240,11 @@
 
     /* наличие */
     h += '<div class="cf-group"><div class="cf-title">Наличие</div>' +
-         opt('any','Любой остаток') + opt('low','Мало на складе','low') + opt('out','Нет в наличии') + '</div>';
+         opt('any','Любое наличие') + opt('low','Мало','low') + opt('out','Под заказ') + '</div>';
 
     /* маркетплейс */
     h += '<div class="cf-group"><div class="cf-title">Данные для маркетплейса</div>' +
-         opt('photo','Есть фото') + opt('ready','Фото + EAN-13') + opt('tnved','Задан ТН ВЭД') + '</div>';
+         opt('photo','Есть фото') + opt('ready','Фото + EAN-13') + opt('tnved','ТН ВЭД из источника') + '</div>';
 
     /* все разделы */
     h += '<div class="cf-group"><div class="cf-title">Разделы</div>';
@@ -312,13 +310,13 @@
   function card(p){
     var st = Y.stockLabel(p);
     var inCmp = Y.inCompare(p.id), inW = Y.inWish(p.id);
-    var best = Math.max(p.d10, p.d50);
+    var best = p.d50;
     var img = '<img src="' + p.imgs[0] + '" alt="' + Y.esc(p.name) + '" class="mk-img" width="600" height="600">';
 
-    var tiers = [1,10,50].map(function(n, i){
+    var tiers = [10,20,50].map(function(n, i){
       var price = Y.tier(p, n), disc = Y.discountOf(p, n);
       return '<button type="button" class="mk-tier' + (i === 0 ? ' is-active' : '') + '" data-tier="' + n + '" data-id="' + p.id + '">' +
-        '<i>' + (n === 1 ? '1 уп' : 'от ' + n + ' уп') + '</i><b>' + Y.money(price) + '</b>' + (disc ? '<em>−' + disc + '%</em>' : '') + '</button>';
+        '<i>' + ('от ' + n + ' уп') + '</i><b>' + Y.money(price) + '</b>' + (disc ? '<em>−' + disc + '%</em>' : '') + '</button>';
     }).join('');
 
     return '<article class="mkcard" data-id="' + p.id + '">' +
@@ -327,13 +325,13 @@
         '<button class="mk-heart' + (inW ? ' is-on' : '') + '" data-wish="' + p.id + '" title="В избранное">' + Y.ICON.heart + '</button>' +
       '</div>' +
       '<a href="product.html?id=' + p.id + '" class="mk-imglink">' + img +
-        (best ? '<span class="mk-off">−' + best + '%</span>' : '') +
-        (st.cls === 'out' ? '<span class="mk-off is-out">Нет в наличии</span>' : '') +
+        (best ? '<span class="mk-off">до −' + best + '% от 50 уп</span>' : '') +
+        (st.cls === 'out' ? '<span class="mk-off is-out">Под заказ</span>' : '') +
       '</a>' +
       '<div class="mk-priceline">' +
-        '<b data-price>' + Y.money(p.p1) + '</b>' +
+        '<b data-price>' + Y.money(p.p10) + '</b>' +
         '<s data-price-old></s>' +
-        '<span data-price-unit>' + Math.round(p.p1 / p.perUnitCount) + ' ₸ за ' + p.unit + '</span>' +
+        '<span data-price-unit>' + Math.round(p.p10 / p.perUnitCount) + ' ₸ за ' + p.unit + '</span>' +
       '</div>' +
       '<a class="mk-name" href="product.html?id=' + p.id + '">' + Y.esc(p.name) + '</a>' +
       '<div class="mk-meta">' +
@@ -344,10 +342,10 @@
       '<div class="mk-buy">' +
         '<div class="mk-qty">' +
           '<button type="button" data-step="-1" data-id="' + p.id + '" aria-label="Меньше">−</button>' +
-          '<input type="number" min="1" value="1" data-qty="' + p.id + '" aria-label="Количество упаковок">' +
+          '<input type="number" min="10" value="10" data-qty="' + p.id + '" aria-label="Количество упаковок">' +
           '<button type="button" data-step="1" data-id="' + p.id + '" aria-label="Больше">+</button>' +
         '</div>' +
-        '<button class="btn btn-primary mk-add" data-add="' + p.id + '"' + (st.cls === 'out' ? ' disabled' : '') + '>В заказ</button>' +
+        '<button class="btn btn-primary mk-add" data-add="' + p.id + '">' + (st.cls === 'out' ? 'Заказать' : 'В заказ') + '</button>' +
       '</div>' +
     '</article>';
   }
@@ -355,10 +353,10 @@
   function renderList(rows){
     return '<div class="mk-list">' + rows.map(function(p){
       var st = Y.stockLabel(p);
-      var tiers = [1,10,50].map(function(n, i){
+      var tiers = [10,20,50].map(function(n, i){
         var price = Y.tier(p, n), disc = Y.discountOf(p, n);
         return '<button type="button" class="mk-tier' + (i===0 ? ' is-active' : '') + '" data-tier="' + n + '" data-id="' + p.id + '">' +
-          '<i>' + (n===1 ? '1 уп' : 'от ' + n + ' уп') + '</i><b>' + Y.money(price) + '</b>' + (disc ? '<em>−' + disc + '%</em>' : '') + '</button>';
+          '<i>' + ('от ' + n + ' уп') + '</i><b>' + Y.money(price) + '</b>' + (disc ? '<em>−' + disc + '%</em>' : '') + '</button>';
       }).join('');
       return '<article class="mkcard mkcard-row" data-id="' + p.id + '">' +
         '<a href="product.html?id=' + p.id + '" class="mk-imglink mk-imglink-row">' +
@@ -371,32 +369,32 @@
           '<div class="mk-tiers">' + tiers + '</div>' +
         '</div>' +
         '<div class="mk-buy mk-buy-row">' +
-          '<div class="mk-price"><b data-price>' + Y.money(p.p1) + '</b>' +
-            '<span data-price-unit>' + Math.round(p.p1 / p.perUnitCount) + ' ₸ за ' + p.perUnitLabel + '</span></div>' +
+          '<div class="mk-price"><b data-price>' + Y.money(p.p10) + '</b>' +
+            '<span data-price-unit>' + Math.round(p.p10 / p.perUnitCount) + ' ₸ за ' + p.perUnitLabel + '</span></div>' +
           '<div class="mk-qty">' +
             '<button type="button" data-step="-1" data-id="' + p.id + '" aria-label="Меньше">−</button>' +
-            '<input type="number" min="1" value="1" data-qty="' + p.id + '" aria-label="Количество упаковок">' +
+            '<input type="number" min="10" value="10" data-qty="' + p.id + '" aria-label="Количество упаковок">' +
             '<button type="button" data-step="1" data-id="' + p.id + '" aria-label="Больше">+</button>' +
           '</div>' +
-          '<button class="btn btn-primary mk-add" data-add="' + p.id + '"' + (st.cls === 'out' ? ' disabled' : '') + '>В заказ</button>' +
+          '<button class="btn btn-primary mk-add" data-add="' + p.id + '">' + (st.cls === 'out' ? 'Заказать' : 'В заказ') + '</button>' +
         '</div>' +
       '</article>';
     }).join('') + '</div>';
   }
 
   function renderTable(rows){
-    var head = '<tr><th>Товар / EAN-13</th><th>Квант</th><th>От 1 уп</th><th>От 10 уп</th><th>От 50 уп</th><th>Наличие</th><th>Кол-во и заказ</th></tr>';
+    var head = '<tr><th>Товар / EAN-13</th><th>Квант</th><th>От 10 уп</th><th>От 20 уп</th><th>От 50 уп</th><th>Наличие</th><th>Кол-во и заказ</th></tr>';
     var body = rows.map(function(p){
       var st = Y.stockLabel(p);
       return '<tr>' +
         '<td><div class="pname"><img src="'+p.imgs[0]+'" alt="" width="600" height="600"><div><b>'+Y.esc(p.name)+'</b>' +
           '<span class="mono">'+Y.esc(p.sku)+' · EAN '+(p.ean||'нет данных')+'</span></div></div></td>' +
         '<td>'+Y.esc(p.unit)+'</td>' +
-        '<td class="tier"><b>'+Y.money(p.p1)+'</b><i>'+Math.round(p.p1/p.perUnitCount)+' ₸/ед</i></td>' +
-        '<td class="tier"><b>'+Y.money(p.p10)+'</b><i>−'+p.d10+'%</i></td>' +
+        '<td class="tier"><b>'+Y.money(p.p10)+'</b><i>'+Math.round(p.p10/p.perUnitCount)+' ₸/ед</i></td>' +
+        '<td class="tier"><b>'+Y.money(p.p20)+'</b><i>−'+p.d20+'%</i></td>' +
         '<td class="tier best"><b>'+Y.money(p.p50)+'</b><i>−'+p.d50+'%</i></td>' +
         '<td><span class="dot '+st.cls+'"></span> '+st.text+'</td>' +
-        '<td><div class="qty"><input data-qty="'+p.id+'" value="1"><button class="btn btn-sm" data-add="'+p.id+'">+</button></div></td>' +
+        '<td><div class="qty"><input data-qty="'+p.id+'" type="number" min="10" value="10"><button class="btn btn-sm" data-add="'+p.id+'">+</button></div></td>' +
       '</tr>';
     }).join('');
     return '<div class="ptable-wrap"><table class="ptable"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div>' +
@@ -424,7 +422,7 @@
       '<a href="index.html">Главная</a><span>/</span><a href="catalog.html">Каталог</a>' +
       (F.cat ? '<span>/</span><a href="' + link({cat:F.cat, sub:''}) + '">' + Y.esc(catName) + '</a>' : '');
     document.getElementById('cat-sub').innerHTML = String(total).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ' + Y.plural(total, ['позиция','позиции','позиций']) +
-      ' · ассортимент «' + Y.esc(Y.assortment().name) + '» · отгрузка из ' + Y.esc(Y.cityName(Y.currentCity())) +
+      ' · отгрузка из ' + Y.esc(Y.cityName(Y.currentCity())) +
       ' · цены указаны за упаковку';
 
     /* верхняя полоса плиток подкатегорий */
@@ -439,13 +437,8 @@
             tileItems.push({ href: link({sub: s.slug}), name: s.name, count: s.count, active: F.sub===s.slug });
           });
         }
-      } else {
-        tileItems.push({ href: 'catalog.html', name: 'Все разделы', count: Y.P.length, active: true });
-        L1LIST.forEach(function(c){
-          tileItems.push({ href: link({cat: c.slug, sub:''}), name: c.name, count: c.count, active: false });
-        });
       }
-      subHost.innerHTML = tileItems.slice(0, 9).map(function(t){
+      subHost.innerHTML = tileItems.slice(0, 12).map(function(t){
         return '<a class="subtile' + (t.active ? ' is-active' : '') + '" href="' + t.href + '"><b>' + Y.esc(t.name) + '</b><i>' + t.count + ' SKU</i></a>';
       }).join('');
     }
@@ -463,10 +456,10 @@
       box.innerHTML = renderTable(slice);
       var ex = document.getElementById('export-csv');
       if (ex) ex.addEventListener('click', function(){
-        var rowsCsv = [['Артикул','Наименование','Бренд','Категория','Единица','EAN-13','ТН ВД','Цена от 1 уп','Цена от 10 уп','Цена от 50 уп','Цена за единицу','Остаток '+Y.cityName(Y.currentCity())]];
+        var rowsCsv = [['Артикул','Наименование','Бренд','Категория','Единица','EAN-13','ТН ВД','Цена от 10 уп','Цена от 20 уп','Цена от 50 уп','Цена за единицу','Наличие']];
         sortRows(pool()).forEach(function(p){
-          rowsCsv.push([p.sku,p.name,p.brand,p.l1Name+' / '+p.l2Name,p.unit,p.ean||'нет данных',p.tnved||'не задан',
-            p.p1,p.p10,p.p50,Math.round(p.p50/p.perUnitCount),p.stock[Y.currentCity()]||0]);
+          rowsCsv.push([p.sku,p.name,p.brand,p.l1Name+' / '+p.l2Name,p.unit,p.ean||'нет данных',(p.tnved?p.tnved+(p.tnvedEstimated?' (оценка)':''):'не задан'),
+            p.p10,p.p20,p.p50,Math.round(p.p50/p.perUnitCount),Y.stockLabel(p).text]);
         });
         Y.exportCsv(rowsCsv, 'piramida-price-' + Y.cityName(Y.currentCity()) + '.csv');
       });
@@ -515,7 +508,7 @@
     document.getElementById('chips').innerHTML = h;
     function chip(label, href){ return '<a class="chip" href="'+href+'">'+Y.esc(label)+' <b>×</b></a>'; }
     function availLabel(v){
-      return {low:'Мало на складе', out:'Нет в наличии', photo:'Есть фото', ready:'Фото + EAN-13', tnved:'Задан ТН ВЭД'}[v] || v;
+      return {low:'Мало', out:'Под заказ', photo:'Есть фото', ready:'Фото + EAN-13', tnved:'ТН ВЭД из источника'}[v] || v;
     }
   }
 

@@ -31,7 +31,7 @@
       <div class="is-now"><b>Шаг 1</b>Состав заказа</div>
       <div><b>Шаг 2</b>Данные юрлица</div>
       <div><b>Шаг 3</b>Доставка и оплата</div>
-      <div><b>Шаг 4</b>Подтверждение и ЭСФ</div>
+      <div><b>Шаг 4</b>Подтверждение</div>
     </div>
 
     <div id="cart-body" style="margin-top:24px"></div>
@@ -48,9 +48,9 @@
   Y.chrome({page:'cart'});
 
   var company = JSON.parse(localStorage.getItem('pyra3.company') || 'null');
-  var terms = localStorage.getItem('pyra3.terms') === 'defer';
+  var terms = false;   // отсрочки нет: оплата по счёту до отгрузки
 
-  function saveCo(){ localStorage.setItem('pyra3.company', JSON.stringify(company)); localStorage.setItem('pyra3.terms', terms ? 'defer' : 'prepay'); }
+  function saveCo(){ localStorage.setItem('pyra3.company', JSON.stringify(company)); }
 
   function render(){
     var t = Y.cartTotals();
@@ -83,7 +83,7 @@
           '<div class="meta mono">'+Y.esc(item.sku)+' · EAN '+(item.ean||'—')+'</div>' +
           '<div class="meta">'+Y.esc(item.unit)+' · '+item.perUnitCount+' '+item.perUnitLabel+' в упаковке · '+Y.esc(item.l2Name)+'</div>' +
           '<div class="meta" style="margin-top:4px">Тариф: <b>'+Y.tierLabel(item, r.qty)+'</b> · '+per+' ₸ за '+item.perUnitLabel+
-            (price < item.p1 ? ' <span style="color:var(--ok)">(−'+Math.round((1-price/item.p1)*100)+'%)</span>' : '')+'</div>' +
+            (price < item.p10 ? ' <span style="color:var(--ok)">(−'+Math.round((1-price/item.p10)*100)+'% к цене от 10 уп)</span>' : '')+'</div>' +
         '</div>' +
         '<div class="right">' +
           '<div class="qtyctl"><button data-dec="'+item.id+'">−</button><input value="'+r.qty+'" data-set="'+item.id+'"><button data-inc="'+item.id+'">+</button></div>' +
@@ -108,23 +108,20 @@
 
     h += '<div style="margin-top:18px;padding-top:16px;border-top:1px solid var(--line)">';
     h += '<div style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px">Юрлицо</div>';
-    h += '<input id="bin" placeholder="БИН 12 цифр" value="'+(company?company.bin:'') + '" style="width:100%;border:1px solid var(--line);border-radius:9px;padding:9px 11px;outline:none;margin-bottom:8px">';
-    h += '<input id="inn" placeholder="ИИН / ИП" value="'+(company?company.inn:'') + '" style="width:100%;border:1px solid var(--line);border-radius:9px;padding:9px 11px;outline:none;margin-bottom:8px">';
-    h += '<input id="name" placeholder="Название компании" value="'+(company?company.name:'') + '" style="width:100%;border:1px solid var(--line);border-radius:9px;padding:9px 11px;outline:none">';
+    h += '<input id="bin" placeholder="БИН 12 цифр" value="'+(company?Y.esc(company.bin):'') + '" style="width:100%;border:1px solid var(--line);border-radius:9px;padding:9px 11px;outline:none;margin-bottom:8px">';
+    h += '<input id="inn" placeholder="ИИН / ИП" value="'+(company?Y.esc(company.inn):'') + '" style="width:100%;border:1px solid var(--line);border-radius:9px;padding:9px 11px;outline:none;margin-bottom:8px">';
+    h += '<input id="name" placeholder="Название компании" value="'+(company?Y.esc(company.name):'') + '" style="width:100%;border:1px solid var(--line);border-radius:9px;padding:9px 11px;outline:none">';
     h += '<div id="bin-check" style="font-size:12px;margin-top:8px"></div>';
     h += '</div>';
 
     h += '<div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--line)">';
     h += '<div style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px">Оплата</div>';
-    h += '<label style="display:flex;gap:9px;align-items:flex-start;padding:8px 0;cursor:pointer;font-size:13.5px">' +
-        '<input type="radio" name="pay" value="prepay"'+(terms?'':' checked')+'> <span><b>Предоплата</b><br><span style="font-size:12px;color:var(--muted)">Счёт выставляем сразу, отгрузка после оплаты</span></span></label>';
-    h += '<label style="display:flex;gap:9px;align-items:flex-start;padding:8px 0;cursor:pointer;font-size:13.5px">' +
-        '<input type="radio" name="pay" value="defer"'+(terms?' checked':'')+'> <span><b>Отсрочка до 30 дней</b><br><span style="font-size:12px;color:var(--muted)">Для юрлиц с оборотом от 500 000 ₸ в месяц</span></span></label>';
+    h += '<div style="font-size:13.5px;padding:4px 0"><b>Оплата по счёту</b><br><span style="font-size:12px;color:var(--muted)">Счёт выставляем после подтверждения заказа менеджером, отгрузка после оплаты</span></div>';
     h += '</div>';
 
     h += '<div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--ink2)">';
     h += '<div style="display:flex;gap:8px;align-items:flex-start;margin-bottom:8px"><span class="dot ok"></span><span>Отгрузка из <b>'+Y.esc(Y.cityName(Y.currentCity()))+'</b> — 1–2 рабочих дня</span></div>';
-    h += '<div style="display:flex;gap:8px;align-items:flex-start;margin-bottom:8px"><span class="dot ok"></span><span>ЭСФ и УПД выставляются автоматически</span></div>';
+    h += '<div style="display:flex;gap:8px;align-items:flex-start;margin-bottom:8px"><span class="dot ok"></span><span>Счёт и закрывающие документы — в кабинете</span></div>';
     h += '<div style="display:flex;gap:8px;align-items:flex-start"><span class="dot ok"></span><span>Документы попадают в кабинет сразу после отгрузки</span></div>';
     h += '</div>';
 
@@ -156,21 +153,18 @@
       var chk = document.getElementById('bin-check');
       if (!v) { chk.innerHTML = ''; return; }
       if (v.length !== 12) { chk.innerHTML = '<span style="color:var(--muted)">БИН состоит из 12 цифр</span>'; return; }
-      // контрольная сумма Kazakhstan BIN (алгоритм Luhn, как в ИИН/БИН РК)
-      var s = 0, alt = true;
-      for (var i=v.length-1; i>=0; i--){
-        var d = +v[i];
-        if (alt){ d*=2; if (d>9) d-=9; }
-        s += d; alt = !alt;
-      }
-      chk.innerHTML = (s%10===0)
-        ? '<span style="color:var(--ok)">✓ БИН проходит проверку контрольной суммы</span>'
+      // контрольная сумма БИН/ИИН РК: mod 11, веса 1..11; при остатке 10 — веса 3..11,1,2; повторно 10 — номер недействителен
+      var dg = v.split('').map(Number), w1 = [1,2,3,4,5,6,7,8,9,10,11], w2 = [3,4,5,6,7,8,9,10,11,1,2];
+      var c = 0, k; for (k=0;k<11;k++) c += dg[k]*w1[k]; c %= 11;
+      if (c === 10) { c = 0; for (k=0;k<11;k++) c += dg[k]*w2[k]; c %= 11; }
+      var okBin = (c !== 10 && c === dg[11]);
+      chk.innerHTML = okBin
+        ? '<span style="color:var(--ok)">✓ Контрольная сумма БИН сходится (наличие в реестре не проверяется)</span>'
         : '<span style="color:var(--err)">✕ Контрольная сумма БИН не сходится — проверьте номер</span>';
     });
     bin.dispatchEvent(new Event('input'));
 
     Y.$$('input[name=pay]').forEach(function(r){
-      r.addEventListener('change', function(){ terms = r.value === 'defer'; saveCo(); });
     });
 
     var sub = document.getElementById('submit-order');
@@ -188,13 +182,13 @@
         no: 'ПР-' + (24000 + orders.length + 1),
         date: new Date().toISOString().slice(0,10),
         sum: Y.cartTotals().sum, packs: Y.cartTotals().count,
-        city: Y.cityName(Y.currentCity()), pay: terms ? 'Отсрочка 30 дней' : 'Предоплата',
+        city: Y.cityName(Y.currentCity()), pay: 'По счёту',
         company: c,
         lines: Y.cartTotals().rows.map(function(r){ return {id:r.item.id, qty:r.qty, price:Y.tier(r.item,r.qty)}; })
       });
       localStorage.setItem('pyra3.orders', JSON.stringify(orders));
       Y.state.cart = []; Y.save(); Y.renderBadges();
-      Y.toast('Заказ оформлен. Счёт и ЭСФ — в кабинете', 'ok');
+      Y.toast('Заказ принят. Менеджер подтвердит наличие и пришлёт счёт', 'ok');
       setTimeout(function(){ location.href = 'account.html#orders'; }, 900);
     });
 

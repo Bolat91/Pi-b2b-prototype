@@ -6,6 +6,23 @@
   const D = window.PYRA3;
   const P = D.products;
 
+  /* ---------------------------------------------- ступени цены: 10 / 20 / 50+ */
+  // Опт только от 10 упаковок. data.js хранит старые ступени 1/10/50; здесь они
+  // приводятся к модели 10 / 20 / 50+: p10 — базовая цена, p20 — ДЕМО-интерполяция
+  // между p10 и p50 (в Laravel заменяется реальной ценой из price_tiers),
+  // d20 / d50 — скидка относительно базовой цены «от 10 уп».
+  const MIN_PACKS = 10;
+  P.forEach(it => {
+    if (it.p20 != null) return;
+    const base = it.p10, top = it.p50;
+    let mid = Math.round((base + top) / 2 / 10) * 10;
+    mid = Math.min(base, Math.max(top, mid));
+    it.p20 = mid;
+    it.d20 = Math.round((1 - mid / base) * 100);
+    it.d50 = Math.round((1 - top / base) * 100);
+    delete it.p1; delete it.d10;   // старые ступени «от 1 уп» больше не используются
+  });
+
   /* ----------------------------------------------------------- состояние */
   const KEY = 'pyra3.';
   const store = {
@@ -15,7 +32,7 @@
 
   const state = {
     city: store.get('city', 'almaty'),
-    assortment: store.get('assortment', 'opt'),
+    assortment: 'opt',           // переключатель ассортимента убран: продаём только опт
     cart: store.get('cart', []),        // [{id, qty}]
     compare: store.get('compare', []),  // [id]
     wish: store.get('wish', []),        // [id]
@@ -44,32 +61,33 @@
   }
 
   /* --------------------------------------------------------- цены и скидки */
-  // Порог выбирается по числу УПАКОВОК: 1 / от 10 / от 50.
+  // Порог выбирается по числу УПАКОВОК: от 10 / от 20 / от 50.
   function tier(item, packs) {
     if (packs >= 50) return item.p50;
-    if (packs >= 10) return item.p10;
-    return item.p1;
+    if (packs >= 20) return item.p20;
+    return item.p10;
   }
   function tierLabel(item, packs) {
     if (packs >= 50) return 'от 50 уп';
-    if (packs >= 10) return 'от 10 уп';
-    return 'от 1 уп';
+    if (packs >= 20) return 'от 20 уп';
+    return 'от 10 уп';
   }
-  const perPiece = (item, packs) => tier(item, packs || 1) / item.perUnitCount;
-  // скидка от базовой цены для показа бейджа — всегда совпадает с ценой
+  const perPiece = (item, packs) => tier(item, packs || MIN_PACKS) / item.perUnitCount;
+  // скидка от базовой цены («от 10 уп») — всегда совпадает с ценой
   function discountOf(item, packs) {
-    if (packs >= 50) return Math.round((1 - item.p50 / item.p1) * 100);
-    if (packs >= 10) return Math.round((1 - item.p10 / item.p1) * 100);
+    if (packs >= 50) return Math.round((1 - item.p50 / item.p10) * 100);
+    if (packs >= 20) return Math.round((1 - item.p20 / item.p10) * 100);
     return 0;
   }
   const packQty = (item, packs) => packs * item.perUnitCount;
 
   /* ---------------------------------------------------------- наличие */
   function stockOf(item) { return item.stock[state.city] || 0; }
+  // Клиенту показываем статус, а не точное число: «в наличии / мало / под заказ».
   function stockLabel(item) {
     const q = stockOf(item);
-    if (q <= 0) return { text: 'Нет в наличии', cls: 'out' };
-    if (q <= 15) return { text: 'Остаток ' + q + ' уп', cls: 'low' };
+    if (q <= 0) return { text: 'Под заказ', cls: 'out' };
+    if (q <= 15) return { text: 'Мало', cls: 'low' };
     return { text: 'В наличии', cls: 'ok' };
   }
   function stockAcross(item) {
@@ -159,12 +177,12 @@
     const rows = cartRows();
     const sum = rows.reduce((a, r) => a + tier(r.item, r.qty) * r.qty, 0);
     const units = rows.reduce((a, r) => a + r.qty * r.item.perUnitCount, 0);
-    const saved = rows.reduce((a, r) => a + (r.item.p1 - tier(r.item, r.qty)) * r.qty, 0);
+    const saved = rows.reduce((a, r) => a + (r.item.p10 - tier(r.item, r.qty)) * r.qty, 0);
     return { rows, sum, units, saved, count: rows.reduce((a, r) => a + r.qty, 0), minOrder: MIN_ORDER, freeShip: FREE_SHIP };
   }
   function addToCart(id, packs) {
     const item = byId(id); if (!item) return;
-    const q = Math.max(1, packs || 1);
+    const q = Math.max(MIN_PACKS, packs || MIN_PACKS);
     const line = state.cart.find(c => c.id === id);
     if (line) line.qty += q; else state.cart.push({ id, qty: q });
     save(); renderBadges();
@@ -218,15 +236,15 @@
     const o = opts || {};
     const st = stockLabel(item);
     const inCmp = inCompare(item.id), inW = inWish(item.id);
-    const d10 = discountOf(item, 10);
+    const dMax = discountOf(item, 50);
     const img = item.hasPhoto
-      ? '<img src="' + item.imgs[0] + '" alt="' + esc(item.name) + '" loading="lazy" class="w-full h-44 object-contain mix-blend-multiply">'
-      : '<img src="' + item.imgs[0] + '" alt="" loading="lazy" class="w-full h-44 object-contain">';
+      ? '<img src="' + item.imgs[0] + '" alt="' + esc(item.name) + '" loading="lazy" width="600" height="600">'
+      : '<img src="' + item.imgs[0] + '" alt="" loading="lazy" width="600" height="600" class="img-ph">';
     const img2 = item.imgs[1] && !item.imgs[1].startsWith('assets/placeholder/') ? item.imgs[1] : '';
     return '<article class="card' + (o.cls ? ' ' + o.cls : '') + '" data-id="' + item.id + '">' +
       '<div class="card-media">' +
-        (st.cls === 'out' ? '<span class="pill pill-out">Нет в наличии</span>' : st.cls === 'low' ? '<span class="pill pill-low">Остаток ' + stockOf(item) + ' уп</span>' : '') +
-        (d10 ? '<span class="pill pill-disc">−' + d10 + '% от 10 уп</span>' : '') +
+        (st.cls === 'out' ? '<span class="pill pill-out">Под заказ</span>' : st.cls === 'low' ? '<span class="pill pill-low">Мало</span>' : '') +
+        (dMax ? '<span class="pill pill-disc">до −' + dMax + '% от 50 уп</span>' : '') +
         (item.l1 === 'newyear' ? '<span class="pill pill-ny">НГ</span>' : '') +
         '<a href="product.html?id=' + item.id + '" class="block">' + img + '</a>' +
         (img2 ? '<img src="' + img2 + '" alt="" loading="lazy" class="card-alt">' : '') +
@@ -235,15 +253,15 @@
         '<a class="card-cat" href="catalog.html?cat=' + item.l1Slug + '">' + esc(item.l1Name) + ' · ' + esc(item.l2Name) + '</a>' +
         '<a class="card-title" href="product.html?id=' + item.id + '">' + esc(item.name) + '</a>' +
         '<div class="card-meta"><span class="mono">' + esc(item.sku) + '</span>' + (item.ean ? '<span class="mono dim">EAN ' + item.ean + '</span>' : '<span class="mono dim warn">EAN нет</span>') + '</div>' +
-        '<div class="card-price"><b>' + money(item.p1) + '</b><span>' + esc(item.unit) + '</span>' +
-          '<em>' + Math.round(item.p1 / item.perUnitCount) + ' ₸/ед</em></div>' +
+        '<div class="card-price"><b>' + money(item.p10) + '</b><span>' + esc(item.unit) + '</span>' +
+          '<em>' + Math.round(item.p10 / item.perUnitCount) + ' ₸/ед</em></div>' +
         '<div class="card-steps">' +
-          '<span class="step"><b>' + money(item.p1) + '</b><i>1 уп</i></span>' +
           '<span class="step"><b>' + money(item.p10) + '</b><i>от 10 уп</i></span>' +
+          '<span class="step"><b>' + money(item.p20) + '</b><i>от 20 уп</i></span>' +
           '<span class="step"><b>' + money(item.p50) + '</b><i>от 50 уп</i></span>' +
         '</div>' +
         '<div class="card-actions">' +
-          '<button class="btn btn-primary btn-sm" data-add="' + item.id + '"' + (st.cls === 'out' ? ' disabled' : '') + '>В заказ</button>' +
+          '<button class="btn btn-primary btn-sm" data-add="' + item.id + '">' + (st.cls === 'out' ? 'Заказать' : 'В заказ') + '</button>' +
           '<button class="icon-btn' + (inCmp ? ' is-on' : '') + '" data-cmp="' + item.id + '" title="Сравнить">' + ICON.compare + '</button>' +
           '<button class="icon-btn' + (inW ? ' is-on' : '') + '" data-wish="' + item.id + '" title="В избранное">' + ICON.heart + '</button>' +
         '</div>' +
@@ -253,8 +271,8 @@
   /* ---------------------------------------- карточка в стиле маркетплейса */
   // Пороги — рабочие кнопки: выбирают количество упаковок и пересчитывают цену.
   const TIERS = [
-    { n: 1, label: '1 уп' },
     { n: 10, label: 'от 10 уп' },
+    { n: 20, label: 'от 20 уп' },
     { n: 50, label: 'от 50 уп' }
   ];
 
@@ -271,16 +289,16 @@
     const o = opts || {};
     const st = stockLabel(item);
     const inCmp = inCompare(item.id), inW = inWish(item.id);
-    const d10 = discountOf(item, 10), d50 = discountOf(item, 50);
+    const d50 = discountOf(item, 50);
     const stock = stockOf(item);
     const img = item.hasPhoto
       ? '<img src="' + item.imgs[0] + '" alt="' + esc(item.name) + '" loading="lazy" class="mk-img">'
       : '<img src="' + item.imgs[0] + '" alt="" loading="lazy" class="mk-img mk-img-ph">';
 
     const badges =
-      (st.cls === 'out' ? '<span class="mk-badge is-out">Нет в наличии</span>' : '') +
-      (st.cls === 'low' ? '<span class="mk-badge is-low">Остаток ' + stock + ' уп</span>' : '') +
-      (d10 ? '<span class="mk-badge is-ok">−' + d10 + '% от 10 уп</span>' : '') +
+      (st.cls === 'out' ? '<span class="mk-badge is-out">Под заказ</span>' : '') +
+      (st.cls === 'low' ? '<span class="mk-badge is-low">Мало</span>' : '') +
+      (d50 ? '<span class="mk-badge is-disc">до −' + d50 + '% от 50 уп</span>' : '') +
       (item.l1 === 'newyear' ? '<span class="mk-badge is-ny">Наурыз 2027</span>' : '') +
       (item.ean ? '<span class="mk-badge is-plain">EAN ' + esc(item.ean) + '</span>' : '');
 
@@ -288,7 +306,7 @@
       '<span class="mk-spec">' + esc(item.brand) + '</span>',
       '<span class="mk-spec">' + esc(item.unit) + '</span>',
       '<span class="mk-spec">' + item.perUnitCount + ' ' + esc(item.perUnitLabel) + ' в упаковке</span>',
-      '<span class="mk-spec">ТН ВД: ' + (item.tnved ? esc(item.tnved) : 'не задан') + '</span>'
+      '<span class="mk-spec">ТН ВД: ' + (item.tnved ? esc(item.tnved) + (item.tnvedEstimated ? ' (оценка)' : '') : 'не задан') + '</span>'
     ].join('');
 
     const tierBtns = TIERS.map(function(t, i){
@@ -314,18 +332,18 @@
         '<a class="mk-name" href="product.html?id=' + item.id + '">' + esc(item.name) + '</a>' +
         '<div class="mk-code mono">Код товара: ' + esc(item.sku) + '</div>' +
         '<div class="mk-stock"><span class="dot ' + st.cls + '"></span>' + st.text +
-          ' · ' + stock + ' ' + esc(item.unit) + ' в ' + esc(cityName(state.city)) + '</div>' +
+          ' · отгрузка из ' + esc(cityName(state.city)) + '</div>' +
         '<div class="mk-specs">' + specs + '</div>' +
         '<div class="mk-tiers">' + tierBtns + '</div>' +
         '<div class="mk-buy">' +
-          '<div class="mk-price"><b data-price>' + money(item.p1) + '</b>' +
-            '<span data-price-unit>' + Math.round(item.p1 / item.perUnitCount) + ' ₸ за ' + esc(item.unit) + '</span></div>' +
+          '<div class="mk-price"><b data-price>' + money(item.p10) + '</b>' +
+            '<span data-price-unit>' + Math.round(item.p10 / item.perUnitCount) + ' ₸ за ' + esc(item.unit) + '</span></div>' +
           '<div class="mk-qty">' +
             '<button type="button" data-step="-1" data-id="' + item.id + '" aria-label="Меньше">−</button>' +
-            '<input type="number" min="1" value="1" data-qty="' + item.id + '" aria-label="Количество упаковок">' +
+            '<input type="number" min="' + MIN_PACKS + '" value="' + MIN_PACKS + '" data-qty="' + item.id + '" aria-label="Количество упаковок">' +
             '<button type="button" data-step="1" data-id="' + item.id + '" aria-label="Больше">+</button>' +
           '</div>' +
-          '<button class="btn btn-primary btn-sm mk-add" data-add="' + item.id + '"' + (st.cls === 'out' ? ' disabled' : '') + '>В заказ</button>' +
+          '<button class="btn btn-primary btn-sm mk-add" data-add="' + item.id + '">' + (st.cls === 'out' ? 'Заказать' : 'В заказ') + '</button>' +
         '</div>' +
       '</div>' +
     '</article>';
@@ -336,12 +354,12 @@
     const item = byId(card.dataset.id);
     if (!item) return;
     const input = card.querySelector('[data-qty]');
-    const packs = input ? Math.max(1, parseInt(input.value, 10) || 1) : 1;
+    const packs = input ? Math.max(MIN_PACKS, parseInt(input.value, 10) || MIN_PACKS) : MIN_PACKS;
     const price = tier(item, packs);
     const p = card.querySelector('[data-price]');
     if (p) p.textContent = money(price);
     const old = card.querySelector('[data-price-old]');
-    if (old) old.textContent = price < item.p1 ? money(item.p1) : '';
+    if (old) old.textContent = price < item.p10 ? money(item.p10) : '';
     const u = card.querySelector('[data-price-unit]');
     if (u) u.textContent = Math.round(price / item.perUnitCount) + ' ₸ за ' + item.unit;
     const disc = discountOf(item, packs);
@@ -378,6 +396,7 @@
   function chrome(opts) {
     const o = opts || {};
     const cats = Object.values(D.cats).sort((a, b) => b.count - a.count);
+    const activeCat = new URLSearchParams(location.search).get('cat') || '';
     const total = cartTotals();
 
     const header =
@@ -388,8 +407,8 @@
             '<a href="about.html">О компании</a>' +
             '<a href="suppliers.html#delivery">Доставка и оплата</a>' +
             '<a href="suppliers.html#partners">Стать партнёром</a>' +
-            '<a href="about.html">О компании</a>' +
-          '<a href="contacts.html">Контакты</a>' +
+            '<a href="home-sima.html">Главная · слайдер</a>' +
+            '<a href="contacts.html">Контакты</a>' +
             '<a href="blog.html">Блог</a>' +
           '</nav>' +
           '<div class="util-right">' +
@@ -406,9 +425,9 @@
       '<header class="header">' +
         '<div class="wrap header-in">' +
           '<a class="logo" href="index.html"><img src="assets/logo-piramida.svg" alt="Пирамида"><span><b>Пирамида</b><i>B2B ОПТ</i></span></a>' +
-          '<button class="catbtn" id="catbtn" aria-expanded="false" aria-controls="megamenu">' + ICON.grid + '<span>Каталог</span></button>' +
+          '<button class="catbtn" id="catbtn" aria-expanded="false" aria-controls="megamenu" aria-label="Каталог" title="Каталог">' + ICON.grid + '<span>Каталог</span></button>' +
           '<div class="searchwrap">' +
-            '<input id="global-search" type="search" placeholder="Название товара или артикул" autocomplete="off">' +
+            '<input id="global-search" type="search" placeholder="' + (document.documentElement.clientWidth < 640 ? 'Поиск' : 'Название товара или артикул') + '" autocomplete="off">' +
             '<button id="search-go" aria-label="Найти">' + ICON.search + '</button>' +
             '<div id="search-suggest" class="suggest" hidden></div>' +
           '</div>' +
@@ -441,22 +460,10 @@
       /* полоса категорий */
       '<div class="catstrip">' +
         '<div class="wrap catstrip-in">' +
-          cats.map(c => '<a class="cstrip-cat" href="catalog.html?cat=' + c.slug + '">' +
+          cats.map(c => '<a class="cstrip-cat' + (c.slug === activeCat ? ' is-active' : '') + '" href="catalog.html?cat=' + c.slug + '">' +
             '<img src="assets/placeholder/category.svg" alt="">' + esc(c.name) + '</a>').join('') +
           '<a class="cstrip-cat is-all" href="catalog.html">Весь каталог</a>' +
-        '</div>' +
-      '</div>' +
-
-      /* переключатель ассортимента */
-      '<div class="assortbar">' +
-        '<div class="wrap assortbar-in">' +
-          '<span class="assort-label">Ассортимент:</span>' +
-          D.assortments.map(a => '<button class="assort' + (a.id === state.assortment ? ' is-active' : '') + '" data-assort="' + a.id + '" title="' + esc(a.desc) + '">' + esc(a.name) + '</button>').join('') +
-          '<span class="assort-sep"></span>' +
-          '<a class="acat" href="home-sima.html">Главная · слайдер</a>' +
-          '<a class="acat" href="pricing.html">Прайс-лист</a>' +
-          '<a class="acat" href="suppliers.html#tenders">Тендеры</a>' +
-          '<a class="acat" href="account.html">Кабинет</a>' +
+          '<a class="cstrip-cat is-all" href="pricing.html">Прайс-лист</a>' +
         '</div>' +
       '</div>' +
 
@@ -466,6 +473,7 @@
         '<nav class="mobmenu-nav">' +
           '<a href="catalog.html">Каталог</a>' +
           '<a href="pricing.html">Прайс-лист B2B</a>' +
+          '<a href="home-sima.html">Главная со слайдером</a>' +
           '<a href="market.html">Наурыз 2027</a>' +
           '<a href="blog.html">Блог B2B</a>' +
           '<a href="about.html">О компании</a>' +
@@ -482,24 +490,16 @@
         '</div>' +
       '</div>' +
 
-      '<div class="servicerow">' +
-        '<div class="wrap servicerow-in">' +
-          '<a href="suppliers.html#tenders">Для тендеров и госзакупок</a>' +
-          '<a href="account.html#docs">ЭСФ и документы</a>' +
-          '<a href="account.html#terms">Отсрочка платежа до 30 дней</a>' +
-          '<a href="cart.html#delivery">Доставка по Казахстану от 100 000 ₸</a>' +
-          '<a href="pricing.html">Выгрузка прайса в CSV</a>' +
-        '</div>' +
-      '</div>';
+      '';
 
     const footer =
       '<footer class="footer">' +
         '<div class="wrap footer-in">' +
           '<div class="fcol"><b>Пирамида B2B</b><p>Оптовый поставщик упаковки, трикотажа, новогоднего ассортимента, спорт- и хозтоваров по Казахстану. Работаем с юридическими лицами и ИП.</p>' +
-            '<p class="fmono">БИН 120 480 011 921 · ТОО «Пирамида Трейдинг»</p></div>' +
+            '<p class="fmono">ТОО «Пирамида Трейдинг» · демонстрационный прототип: цены, остатки и коды ТН ВЭД ориентировочные</p></div>' +
           '<div class="fcol"><b>Каталог</b>' + cats.slice(0, 6).map(c => '<a href="catalog.html?cat=' + c.slug + '">' + esc(c.name) + '</a>').join('') + '</div>' +
           '<div class="fcol"><b>Закупщику</b><a href="pricing.html">Прайс-лист B2B</a><a href="catalog.html">Каталог</a><a href="cart.html">Корзина и заказ</a><a href="compare.html">Сравнение позиций</a><a href="account.html">Личный кабинет</a></div>' +
-          '<div class="fcol"><b>Партнёрам</b><a href="about.html">О компании</a><a href="suppliers.html">Поставщикам</a><a href="suppliers.html#tenders">Госзакупки и тендеры</a><a href="market.html">Наурыз 2027</a><a href="blog.html">Блог и гайды</a><a href="account.html#terms">Отсрочка платежа</a></div>' +
+          '<div class="fcol"><b>Партнёрам</b><a href="about.html">О компании</a><a href="home-sima.html">Главная со слайдером</a><a href="suppliers.html">Поставщикам</a><a href="suppliers.html#tenders">Госзакупки и тендеры</a><a href="market.html">Наурыз 2027</a><a href="blog.html">Блог и гайды</a><a href="account.html#terms">Отсрочка платежа</a></div>' +
           '<div class="fcol"><b><a href="contacts.html" style="color:inherit">Контакты</a></b><p class="fmono">8 800 555-07-07<br>b2b@piramida.kz</p><p class="fmono">Алматы, пр. Рыскова 12<br>Пн–Сб 09:00–19:00</p></div>' +
         '</div>' +
         '<div class="wrap footer-bot"><span>© 2026 ТОО «Пирамида Трейдинг». Прототип интерфейса.</span><span>Цены на сайте не являются публичной офертой.</span></div>' +
@@ -541,7 +541,7 @@
         if (!q) { sug.hidden = true; return; }
         const hit = P.filter(p => p.name.toLowerCase().includes(q) || (p.ean || '').includes(q) || String(p.sku || '').toLowerCase().includes(q)).slice(0, 8);
         sug.hidden = false;
-        sug.innerHTML = hit.length ? hit.map(p => '<a href="product.html?id=' + p.id + '"><span>' + esc(p.name.slice(0, 54)) + '</span><i class="mono">' + esc(p.sku) + ' · ' + money(p.p1) + '</i></a>').join('') : '<div class="sug-empty">Ничего не найдено. Проверьте артикул или EAN-13.</div>';
+        sug.innerHTML = hit.length ? hit.map(p => '<a href="product.html?id=' + p.id + '"><span>' + esc(p.name.slice(0, 54)) + '</span><i class="mono">' + esc(p.sku) + ' · ' + money(p.p10) + '</i></a>').join('') : '<div class="sug-empty">Ничего не найдено. Проверьте артикул или EAN-13.</div>';
       });
       gs.addEventListener('keydown', e => {
         if (e.key === 'Enter') { location.href = 'catalog.html?q=' + encodeURIComponent(gs.value.trim()); }
@@ -594,9 +594,22 @@
     if (q) updateCardPrice(q.closest('.mkcard'));
   });
 
+  /* ------------------------------------------- запасное фото при ошибке загрузки */
+  // Внешняя ссылка могла устареть: подставляем заглушку раздела вместо сломанной картинки.
+  document.addEventListener('error', e => {
+    const img = e.target;
+    if (!img || img.tagName !== 'IMG' || img.dataset.fb === '2') return;
+    const holder = img.closest('[data-id]');
+    const item = holder && byId(holder.dataset.id);
+    const second = img.dataset.fb === '1';
+    img.dataset.fb = second ? '2' : '1';
+    img.classList.add('img-ph');
+    img.src = (!second && item && item.l2Slug) ? 'assets/placeholder/' + item.l2Slug + '.svg' : 'assets/placeholder/category.svg';
+  }, true);
+
   /* -------------------------------------------------------- глобальные клики */
   document.addEventListener('click', e => {
-    // порог 1 / 10 / 50 упаковок — рабочие кнопки
+    // порог 10 / 20 / 50 упаковок — рабочие кнопки
     const tb = e.target.closest('.mk-tier');
     if (tb) {
       const card = tb.closest('.mkcard');
@@ -625,8 +638,8 @@
       const card = step.closest('.mkcard');
       const input = card && card.querySelector('[data-qty]');
       if (input) {
-        const cur = Math.max(1, parseInt(input.value, 10) || 1);
-        const next = Math.max(1, cur + (+step.dataset.step));
+        const cur = Math.max(MIN_PACKS, parseInt(input.value, 10) || MIN_PACKS);
+        const next = Math.max(MIN_PACKS, cur + (+step.dataset.step));
         input.value = next;
         input.setAttribute('value', next);
         updateCardPrice(card);
@@ -637,7 +650,7 @@
     if (add) {
       const id = add.dataset.add;
       const qtyInput = document.querySelector('[data-qty="' + id + '"]');
-      const packs = qtyInput ? Math.max(1, parseInt(qtyInput.value, 10) || 1) : 1;
+      const packs = qtyInput ? Math.max(MIN_PACKS, parseInt(qtyInput.value, 10) || MIN_PACKS) : MIN_PACKS;
       addToCart(id, packs);
       add.textContent = '✓ В заказе';
       setTimeout(() => { add.textContent = 'В заказ'; }, 1600);
@@ -753,7 +766,7 @@
   window.PYRA = {
     D, P, state, save,
     $, $$, esc, money, byId, cityName, currentCity,
-    toast, tier, tierLabel, perPiece, discountOf, packQty,
+    toast, tier, tierLabel, perPiece, discountOf, packQty, MIN_PACKS,
     stockOf, stockLabel, stockAcross,
     ean13Svg, ean13Bits, downloadEanLabel, exportCsv,
     cartRows, cartTotals, addToCart, setCartQty, inCart,

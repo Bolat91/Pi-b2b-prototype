@@ -1,7 +1,7 @@
 /* check-links.js — статическая проверка внутренних ссылок и параметров. */
 const fs = require('fs');
 const path = require('path');
-const DIR = 'C:/Dev/Horeca/prototypes-3';
+const DIR = __dirname;
 
 // подгружаем данные
 const dataSrc = fs.readFileSync(path.join(DIR, 'data.js'), 'utf8');

@@ -4,9 +4,15 @@
 const fs = require('fs');
 const path = require('path');
 
-const SRC = 'C:/Dev/Horeca/prototypes-2/products_parsed.json';
-const OUT = 'C:/Dev/Horeca/prototypes-3';
-const SRC_ASSETS = 'C:/Dev/Horeca/prototypes-2/assets/products';
+const OUT = __dirname;
+// Источник можно переопределить: PYRA_SRC_DIR=/путь/к/prototypes-2 node build-data.js
+const SRC_DIR = process.env.PYRA_SRC_DIR || path.join(__dirname, '..', 'prototypes-2');
+const SRC = path.join(SRC_DIR, 'products_parsed.json');
+const SRC_ASSETS = path.join(SRC_DIR, 'assets', 'products');
+if (!fs.existsSync(SRC)) {
+  console.error('Не найден источник: ' + SRC + '\nУкажите папку prototypes-2 через PYRA_SRC_DIR.');
+  process.exit(1);
+}
 
 const src = JSON.parse(fs.readFileSync(SRC, 'utf8'));
 const P = src.products;
@@ -404,9 +410,9 @@ fs.writeFileSync(OUT_DATA,
 /* ------------------------------------------------------- ассеты и заглушки */
 const OUT_ASSETS = path.join(OUT, 'assets/products');
 fs.mkdirSync(OUT_ASSETS, { recursive: true });
-fs.readdirSync(SRC_ASSETS).forEach(f => fs.copyFileSync(path.join(SRC_ASSETS, f), path.join(OUT_ASSETS, f)));
+(fs.existsSync(SRC_ASSETS) ? fs.readdirSync(SRC_ASSETS) : []).forEach(f => fs.copyFileSync(path.join(SRC_ASSETS, f), path.join(OUT_ASSETS, f)));
 ['banner-main.jpg', 'banner-bags.jpg', 'banner-nauryz.jpg', 'logo-piramida.svg'].forEach(f => {
-  const s = path.join('C:/Dev/Horeca/prototypes-2/assets', f);
+  const s = path.join(SRC_DIR, 'assets', f);
   if (fs.existsSync(s)) fs.copyFileSync(s, path.join(OUT, 'assets', f));
 });
 

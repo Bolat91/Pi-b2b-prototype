@@ -45,11 +45,10 @@
 
   var company = JSON.parse(localStorage.getItem('pyra3.company') || 'null');
   var orders = JSON.parse(localStorage.getItem('pyra3.orders') || '[]');
-  var termsOn = localStorage.getItem('pyra3.terms') === 'defer';
 
   var TABS = [
     {id:'orders', label:'Заказы'},
-    {id:'terms', label:'Договор и отсрочка'},
+    {id:'terms', label:'Условия заказа'},
     {id:'docs', label:'Документы ЭСФ'},
     {id:'wish', label:'Избранное'},
     {id:'profile', label:'Реквизиты'}
@@ -111,24 +110,21 @@
     }
 
     if (tab === 'terms'){
-      h = '<div class="callout ok"><b>Отсрочка платежа до 30 дней</b>Доступна юридическим лицам и ИП сmonthly оборотом от 500 000 ₸. Лимит закупки рассчитывается по обороту за последние 3 месяца.</div>' +
+      h = '<div class="callout ok"><b>Опт от 10 упаковок</b>Цена зависит от объёма: от 10, от 20 и от 50 упаковок. Оплата по счёту, отгрузка после оплаты.</div>' +
         '<div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px">' +
-          '<div class="callout"><b>Что входит</b><ul style="margin:8px 0 0;padding-left:18px;font-size:13.8px;color:var(--ink2)">' +
-            '<li>Счёт с отсрочкой 30 дней на весь заказ, а не на каждую позицию</li>' +
-            '<li>Фиксированная цена на момент оформления — не пересчитывается при курсе</li>' +
-            '<li>ЭСФ выставляется в день отгрузки, УПД — по факту приёмки</li>' +
-            '<li>Отсрочка суммируется с скидкой за объём: они не исключают друг друга</li></ul></div>' +
-          '<div class="callout"><b>Как включить</b><p style="margin:8px 0 0;font-size:13.8px;color:var(--ink2)">Включается при оформлении заказа — переключатель «Отсрочка до 30 дней». После первого заказа доступна автоматически, если оборот подтверждён.</p>' +
-            '<label style="display:flex;gap:9px;align-items:center;margin-top:14px;font-size:13.5px;cursor:pointer">' +
-              '<input type="checkbox" id="terms-toggle"'+(termsOn?' checked':'')+'> <span>Включать отсрочку по умолчанию</span></label></div>' +
+          '<div class="callout"><b>Как оформить заказ</b><ul style="margin:8px 0 0;padding-left:18px;font-size:13.8px;color:var(--ink2)">' +
+            '<li>Соберите заказ в каталоге или загрузите список из Excel</li>' +
+            '<li>Менеджер подтвердит наличие и срок по позициям «под заказ»</li>' +
+            '<li>Счёт на оплату придёт в кабинет и в WhatsApp</li>' +
+            '<li>Цена фиксируется на момент подтверждения заказа</li></ul></div>' +
+          '<div class="callout"><b>Доставка</b><p style="margin:8px 0 0;font-size:13.8px;color:var(--ink2)">По Алматы — собственным транспортом. В другие города — курьерскими службами, трек-номер приходит после передачи заказа.</p></div>' +
         '</div>' +
-        '<div style="margin-top:18px"><h3 class="serif" style="font-size:22px;margin:0 0 12px">Ограничения</h3>' +
+        '<div style="margin-top:18px"><h3 class="serif" style="font-size:22px;margin:0 0 12px">Условия</h3>' +
         '<table class="ptable" style="min-width:auto"><tbody>' +
           '<tr><td>Минимальный заказ</td><td class="mono">30 000 ₸</td></tr>' +
-          '<tr><td>Максимальный заказ при отсрочке</td><td class="mono">500 000 ₸</td></tr>' +
-          '<tr><td>Бесплатная доставка по Казахстану</td><td class="mono">от 100 000 ₸</td></tr>' +
-          '<tr><td>Отгрузка из Алматы</td><td class="mono">1–2 рабочих дня</td></tr>' +
-          '<tr><td>Отсрочка</td><td class="mono">до 30 календарных дней</td></tr>' +
+          '<tr><td>Минимальная партия по позиции</td><td class="mono">10 упаковок</td></tr>' +
+          '<tr><td>Оплата</td><td class="mono">по счёту, до отгрузки</td></tr>' +
+          '<tr><td>Бесплатная доставка</td><td class="mono">от 100 000 ₸ (условие уточняется)</td></tr>' +
         '</tbody></table></div>';
     }
 
@@ -168,7 +164,7 @@
             '<dt>БИН</dt><dd class="mono">'+(company?company.bin:'—')+'</dd>' +
             '<dt>ИИН / ИП</dt><dd class="mono">'+(company?company.inn:'—')+'</dd>' +
             '<dt>Отгрузка</dt><dd>'+Y.esc(Y.cityName(Y.currentCity()))+'</dd>' +
-            '<dt>Оплата</dt><dd>'+(termsOn?'Отсрочка до 30 дней':'Предоплата')+'</dd>' +
+            '<dt>Оплата</dt><dd>По счёту, до отгрузки</dd>' +
           '</div>' +
           '<a class="btn btn-ghost btn-sm" href="cart.html" style="margin-top:14px">Изменить в заказе</a></div>' +
         '<div class="callout"><b>Данные для маркетплейсов</b>' +
@@ -183,12 +179,6 @@
     /* обработчики вкладок */
     Y.$$('#acc-nav a').forEach(function(a){
       a.addEventListener('click', function(e){ e.preventDefault(); tab = a.getAttribute('href').replace('#',''); location.hash = tab; render(); });
-    });
-
-    var tt = document.getElementById('terms-toggle');
-    if (tt) tt.addEventListener('change', function(){
-      localStorage.setItem('pyra3.terms', tt.checked ? 'defer' : 'prepay');
-      termsOn = tt.checked; render();
     });
 
     Y.$$('[data-repeat]').forEach(function(b){

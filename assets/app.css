@@ -984,3 +984,57 @@ body.is-locked{overflow:hidden}
 .ct-form input:focus,.ct-form select:focus,.ct-form textarea:focus{border-color:var(--accent); background:#fff}
 @media(max-width:960px){.ct-cards{grid-template-columns:repeat(2,1fr)} .ct-wh{grid-template-columns:repeat(2,1fr)} .ct-split{grid-template-columns:1fr}}
 @media(max-width:620px){.ct-cards,.ct-wh,.ct-form-row{grid-template-columns:1fr} .ct-box{padding:18px}}
+
+/* ================================================================
+   Ревизия дизайна 11.12: компактная шапка, одна лента категорий,
+   акцент вместо красного бейджа, запасное фото, контраст
+   ================================================================ */
+:root{ --muted:#6B685F; }                                   /* контраст ≥ 4.5:1 на кремовом и белом */
+.cstrip-cat.is-active{background:var(--ink); border-color:var(--ink); color:#fff}
+.cstrip-cat.is-all{background:transparent; border-color:var(--line); color:var(--ink)}
+.cstrip-cat.is-all:hover{border-color:var(--ink); color:var(--ink)}
+
+/* заголовок каталога: обычный регистр, вдвое меньше по высоте */
+.cat-h1{font-family:'DM Serif Display',Georgia,serif; font-weight:400; text-transform:none;
+  font-size:clamp(26px,3vw,34px); letter-spacing:-.01em; margin:4px 0 2px}
+
+/* бейдж скидки: не красный, в палитре */
+.mk-off{background:var(--ink); color:#fff; font-weight:600; border-radius:6px; padding:3px 8px}
+.mk-badge.is-disc{background:var(--accent-soft); color:#A93E12; border:1px solid var(--accent-line)}
+.pill-disc{background:var(--accent-soft); color:#A93E12; border:1px solid var(--accent-line)}
+.mk-off.is-out{background:var(--ink2)}
+
+/* фото: фиксированная рамка, заглушка тише */
+.mk-imglink,.card-media{aspect-ratio:1/1; height:auto; max-height:240px}
+.mk-img,.card-media img{width:100%; height:100%; max-height:none; object-fit:contain}
+img.img-ph{opacity:.55; filter:grayscale(.4)}
+.mk-img-ph{opacity:.55}
+
+/* плитки подкатегорий — только внутри раздела, компактнее */
+.subtiles{margin-bottom:14px}
+.subtiles:empty{display:none}
+.subtile{min-height:56px; padding:9px 12px}
+
+@media (max-width:640px){
+  .topbar .util-links a:nth-child(n+4){display:none}        /* на телефоне оставляем две ссылки */
+  .cat-h1{font-size:26px}
+}
+.mk-off{transform:none; rotate:0deg; left:10px; top:10px; border-radius:6px}
+
+/* мобильная вёрстка: сетки с жёсткими колонками и flex-блоки не раздвигают страницу */
+@media (max-width:760px){
+  .feature{grid-template-columns:1fr}
+  .feature-body{padding:24px 20px}
+  .feature,.feature-body,.feature-img,.callout{min-width:0}
+  [style*="grid-template-columns:1fr 1fr"],[style*="grid-template-columns: 1fr 1fr"]{grid-template-columns:1fr !important}
+  [style*="repeat(4,1fr)"],[style*="repeat(3,1fr)"]{grid-template-columns:1fr 1fr !important}
+  main,.wrap{min-width:0}
+  .shelf .mkcard,.shelf .card{flex-shrink:0}
+}
+html,body{max-width:100%; overflow-x:clip}
+@media (max-width:760px){
+  #acc-layout{grid-template-columns:1fr !important; gap:16px !important}
+  #acc-nav{position:static !important; flex-direction:row !important; overflow-x:auto; gap:6px !important; padding-bottom:4px}
+  #acc-nav a{white-space:nowrap; flex:none}
+  #acc-body{min-width:0}
+}
