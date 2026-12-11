@@ -1038,3 +1038,6 @@ html,body{max-width:100%; overflow-x:clip}
   #acc-nav a{white-space:nowrap; flex:none}
   #acc-body{min-width:0}
 }
+/* кнопка «В заказ» не меняет раскладку при смене текста на «✓ В заказе» */
+.mk-add{flex:1 1 0; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:clip}
+.mk-buy .mk-qty{flex:0 0 auto}
