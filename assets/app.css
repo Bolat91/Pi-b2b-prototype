@@ -1075,3 +1075,11 @@ html,body{max-width:100%; overflow-x:clip}
 main{display:block}
 
 .wa-fab.wa-high{bottom:92px}
+
+/* ---- карточка товара: левая колонка ---- */
+.pconds{border:1px solid var(--line); border-radius:var(--r); background:var(--card); padding:16px 18px; margin-top:16px; display:flex; flex-direction:column; gap:10px; align-items:flex-start}
+.pconds b{font-size:14.5px}
+.pconds ul{margin:0; padding-left:18px; display:flex; flex-direction:column; gap:6px; font-size:13.5px; color:var(--ink2)}
+.pconds a:not(.btn){color:var(--accent); font-weight:600}
+@media (max-width:860px){ .pgallery .barcodebox,.pconds{margin-top:14px} }
+.pgallery{position:static}

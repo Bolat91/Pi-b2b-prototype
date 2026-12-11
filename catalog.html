@@ -260,7 +260,7 @@
 
     /* маркетплейс */
     h += '<div class="cf-group"><div class="cf-title">Данные для маркетплейса</div>' +
-         opt('photo','Есть фото') + opt('ready','Фото + EAN-13') + opt('tnved','ТН ВЭД из источника') + '</div>';
+         opt('photo','Есть фото') + opt('ready','Фото + EAN-13') + opt('tnved','Есть код ТН ВЭД') + '</div>';
 
     /* все разделы */
     h += '<div class="cf-group"><div class="cf-title">Разделы</div>';
@@ -472,9 +472,9 @@
       box.innerHTML = renderTable(slice);
       var ex = document.getElementById('export-csv');
       if (ex) ex.addEventListener('click', function(){
-        var rowsCsv = [['Артикул','Наименование','Бренд','Категория','Единица','EAN-13','ТН ВД','Цена от 10 уп','Цена от 20 уп','Цена от 50 уп','Цена за единицу','Наличие']];
+        var rowsCsv = [['Артикул','Наименование','Бренд','Категория','Единица','EAN-13','ТН ВЭД','Цена от 10 уп','Цена от 20 уп','Цена от 50 уп','Цена за единицу','Наличие']];
         sortRows(pool()).forEach(function(p){
-          rowsCsv.push([p.sku,p.name,p.brand,p.l1Name+' / '+p.l2Name,p.unit,p.ean||'нет данных',(p.tnved?p.tnved+(p.tnvedEstimated?' (оценка)':''):'не задан'),
+          rowsCsv.push([p.sku,p.name,p.brand,p.l1Name+' / '+p.l2Name,p.unit,p.ean||'нет данных',(p.tnved && !p.tnvedEstimated ? p.tnved : ''),
             p.p10,p.p20,p.p50,Y.unitPrice(p.p50,p),Y.stockLabel(p).text]);
         });
         Y.exportCsv(rowsCsv, 'piramida-price-' + Y.cityName(Y.currentCity()) + '.csv');
@@ -524,7 +524,7 @@
     document.getElementById('chips').innerHTML = h;
     function chip(label, href){ return '<a class="chip" href="'+href+'">'+Y.esc(label)+' <b>×</b></a>'; }
     function availLabel(v){
-      return {low:'Мало', out:'Под заказ', photo:'Есть фото', ready:'Фото + EAN-13', tnved:'ТН ВЭД из источника'}[v] || v;
+      return {low:'Мало', out:'Под заказ', photo:'Есть фото', ready:'Фото + EAN-13', tnved:'Есть код ТН ВЭД'}[v] || v;
     }
   }
 

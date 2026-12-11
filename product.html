@@ -107,7 +107,7 @@
   html += '<div class="codes mono">' +
       '<span>Артикул: '+Y.esc(item.sku)+'</span>' +
       '<span>EAN-13: '+(item.ean?Y.esc(item.ean):'<b style="color:var(--err)">не предоставлен</b>')+'</span>' +
-      '<span>ТН ВД: '+(item.tnved?Y.esc(item.tnved)+(item.tnvedEstimated?' <b style="color:var(--warn)" title="Код подобран по категории, не подтверждён поставщиком — проверьте перед оформлением документов">(оценка)</b>':''):'<b style="color:var(--warn)">не задан</b>')+'</span>' +
+      (item.tnved && !item.tnvedEstimated ? '<span>ТН ВЭД: '+Y.esc(item.tnved)+'</span>' : '') +
       '<span>Бренд: '+Y.esc(item.brand)+'</span>' +
     '</div>';
 
@@ -134,14 +134,6 @@
  html += '<div style="font-size:13px;margin-top:8px"><a href="samples.html?sku='+encodeURIComponent(item.sku)+'" style="color:var(--accent);font-weight:600">Заказать образец →</a> <span style="color:var(--muted)">платно, по счёту</span></div>';
   html += '<div id="qty-sum" style="font-size:13.5px;color:var(--ink2);margin-top:10px"></div>';
 
-  /* Готовность к выгрузке */
-  var mediaReady = item.hasPhoto && item.ean;
-  html += '<div class="mediaready"><b>'+(mediaReady?'Готово к выгрузке на маркетплейсы':'Не готово к выгрузке на маркетплейс')+'</b>';
-  html += mediaReady
-    ? '<p style="margin:6px 0 0;font-size:13.5px">Есть фото, EAN-13 и характеристики. Нажмите «Медиа-кит» — соберём карточку с фото, описанием и ценой для трёх порогов опта.</p><a class="btn btn-sm" id="media-kit" style="margin-top:10px">Собрать медиа-кит</a>'
-    : '<p style="margin:6px 0 0;font-size:13.5px">'+(item.hasPhoto?'':'Нет фотографии. ')+(item.ean?'':'Штрихкод не предоставлен. ')+'Маркетплейс требует оба пункта — закажите фото и штрихкод у поставщика.</p>';
-  html += '</div>';
-
   /* штрихкод */
   html += '<div class="barcodebox">';
   if (item.ean){
@@ -159,6 +151,7 @@
   html += '<dl class="specs">';
   Object.keys(item.specs).forEach(function(k){
     var v = item.specs[k];
+    if (/^ТН ВЭД$|^ТН ВД$/.test(k) && item.tnvedEstimated) return;   // неподтверждённые коды клиенту не показываем
     html += '<div><dt>'+Y.esc(k)+'</dt><dd>'+Y.esc(v)+'</dd></div>';
   });
   html += '</dl>';
@@ -171,6 +164,21 @@
 
   html += '</div>';
   document.getElementById('playout').innerHTML = html;
+
+  /* под фото: штрихкод, условия оптового заказа, связь — левая колонка не пустая */
+  (function(){
+    var g = document.querySelector('#playout .pgallery'); if (!g) return;
+    var bc = document.querySelector('#playout .barcodebox');
+    if (bc) { bc.style.marginTop = '16px'; g.appendChild(bc); }
+    var c = document.createElement('div'); c.className = 'pconds';
+    c.innerHTML = '<b>Условия оптового заказа</b><ul>' +
+      '<li>Минимальный заказ — '+Y.money(Y.MIN_ORDER)+', по позиции — от 10 упаковок</li>' +
+      '<li>Оплата по счёту до отгрузки</li>' +
+      '<li>Алматы — своя доставка, другие города — курьерская служба</li>' +
+      '<li>Образцы — платно, <a href="samples.html?sku='+encodeURIComponent(item.sku)+'">заказать образец</a></li></ul>' +
+      '<a class="btn btn-ghost btn-sm" href="'+Y.WA_LINK+'" target="_blank" rel="noopener">Уточнить наличие в WhatsApp</a>';
+    g.appendChild(c);
+  })();
 
   document.getElementById('crumb').innerHTML =
     '<a href="index.html">Главная</a><span>/</span>' +
@@ -237,27 +245,6 @@
       navigator.clipboard ? navigator.clipboard.writeText(item.ean).then(function(){ Y.toast('EAN скопирован'); }, function(){ Y.toast('EAN: ' + item.ean); }) : Y.toast('EAN: ' + item.ean);
     });
   }
-
-  var mk = document.getElementById('media-kit');
-  if (mk) mk.addEventListener('click', function(){
-    var lines = [
-      'Пирамида B2B — медиа-кит для маркетплейса',
-      'Наименование: ' + item.name,
-      'Артикул: ' + item.sku,
-      'EAN-13: ' + item.ean,
-      'Бренд: ' + item.brand,
-      'Категория: ' + item.l1Name + ' / ' + item.l2Name,
-      'ТН ВД: ' + (item.tnved ? item.tnved + (item.tnvedEstimated ? ' (оценка)' : '') : 'не задан'),
-      'Единица поставки: ' + item.unit,
-      'Цена от 10 уп: ' + item.p10 + ' ₸',
-      'Цена от 20 уп: ' + item.p20 + ' ₸',
-      'Цена от 50 уп: ' + item.p50 + ' ₸',
-      'Наличие: ' + Y.stockLabel(item).text,
-      '',
-      item.specs['Описание'] || ('Материал: ' + item.specs['Материал'] + '; Цвет: ' + item.specs['Цвет'] + '; Размер: ' + item.specs['Размер / габарит'])
-    ];
-    Y.exportCsv([lines], 'media-kit-' + (item.sku||item.id) + '.csv');
-  });
 
   /* похожие */
   var ids = Y.assortmentIds();

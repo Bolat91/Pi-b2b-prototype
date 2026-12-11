@@ -320,7 +320,7 @@
     const specs = [
       '<span class="mk-spec">' + esc(item.brand) + '</span>',
             '<span class="mk-spec">' + (item.perUnitCount > 1 ? 'В упаковке ' + item.perUnitCount + ' ' + esc(item.perUnitLabel) : 'Продаётся поштучно') + '</span>',
-      '<span class="mk-spec">ТН ВД: ' + (item.tnved ? esc(item.tnved) + (item.tnvedEstimated ? ' (оценка)' : '') : 'не задан') + '</span>'
+      (item.tnved && !item.tnvedEstimated ? '<span class="mk-spec">ТН ВЭД: ' + esc(item.tnved) + '</span>' : '')
     ].join('');
 
     const tierBtns = TIERS.map(function(t, i){
@@ -574,7 +574,7 @@
       '<footer class="footer">' +
         '<div class="wrap footer-in">' +
           '<div class="fcol"><b>Пирамида B2B</b><p>Оптовый поставщик упаковки, трикотажа, новогоднего ассортимента, спорт- и хозтоваров по Казахстану. Работаем с юридическими лицами и ИП.</p>' +
-            '<p class="fmono">ТОО «Пирамида Трейдинг» · демонстрационный прототип: цены, остатки и коды ТН ВЭД ориентировочные</p></div>' +
+            '<p class="fmono">ТОО «Пирамида Трейдинг» · демонстрационный прототип: цены и остатки ориентировочные</p></div>' +
           '<div class="fcol"><b>Каталог</b>' + cats.slice(0, 6).map(c => '<a href="catalog.html?cat=' + c.slug + '">' + esc(c.name) + '</a>').join('') + '</div>' +
           '<div class="fcol"><b>Закупщику</b><a href="pricing.html">Прайс-лист B2B</a><a href="catalog.html">Каталог</a><a href="cart.html">Корзина и заказ</a><a href="compare.html">Сравнение позиций</a><a href="account.html">Личный кабинет</a></div>' +
           '<div class="fcol"><b>Партнёрам</b><a href="about.html">О компании</a><a href="home-sima.html">Главная со слайдером</a><a href="suppliers.html">Поставщикам</a><a href="samples.html">Заказать образцы</a><a href="suppliers.html#tenders">Госзакупки и тендеры</a><a href="market.html">Наурыз 2027</a><a href="blog.html">Блог и гайды</a></div>' +

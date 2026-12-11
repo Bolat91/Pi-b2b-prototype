@@ -148,11 +148,11 @@
   }
 
   function exportCsv(name, list){
-    var r = [['Артикул','Наименование','Бренд','Категория','Подкатегория','Единица','EAN-13','ТН ВД',
+    var r = [['Артикул','Наименование','Бренд','Категория','Подкатегория','Единица','EAN-13','ТН ВЭД',
       'Цена от 10 уп, ₸','Цена от 20 уп, ₸','Цена от 50 уп, ₸','Цена за единицу от 50 уп, ₸',
       'Скидка 20 уп, %','Скидка 50 уп, %','Наличие']];
     (list || rows()).forEach(function(p){
-      r.push([p.sku,p.name,p.brand,p.l1Name,p.l2Name,p.unit,p.ean||'нет данных',(p.tnved?p.tnved+(p.tnvedEstimated?' (оценка)':''):'не задан'),
+      r.push([p.sku,p.name,p.brand,p.l1Name,p.l2Name,p.unit,p.ean||'нет данных',(p.tnved && !p.tnvedEstimated ? p.tnved : ''),
         p.p10,p.p20,p.p50,Y.unitPrice(p.p50,p),p.d20,p.d50,Y.stockLabel(p).text]);
     });
     Y.exportCsv(r, name);

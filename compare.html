@@ -75,7 +75,7 @@
       })},
       {label:'Артикул', cells: items.map(function(p){ return '<span class="mono">'+Y.esc(p.sku)+'</span>'; })},
       {label:'EAN-13', cells: items.map(function(p){ return p.ean ? '<span class="mono">'+p.ean+'</span>' : '<span style="color:var(--err)">не предоставлен</span>'; })},
-      {label:'ТН ВД', cells: items.map(function(p){ return p.tnved ? '<span class="mono">'+p.tnved+'</span>' : '<span style="color:var(--warn)">не задан</span>'; })},
+      {label:'ТН ВЭД', cells: items.map(function(p){ return (p.tnved && !p.tnvedEstimated) ? '<span class="mono">'+p.tnved+'</span>' : '—'; })},
       {label:'Бренд', cells: items.map(function(p){ return Y.esc(p.brand); })},
       {label:'Категория', cells: items.map(function(p){ return Y.esc(p.l1Name)+'<br><span style="font-size:12px;color:var(--muted)">'+Y.esc(p.l2Name)+'</span>'; })},
       {label:'Материал', cells: items.map(function(p){ return Y.esc(p.specs['Материал']); })},
