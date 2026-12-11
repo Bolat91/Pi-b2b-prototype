@@ -103,20 +103,37 @@ if (require.main === module) {
     p._n = normalizeName(raw, { sku: p.sku });
     seen[p._n.toLowerCase()] = (seen[p._n.toLowerCase()] || 0) + 1;
   });
-  let changed = 0, deduped = 0;
+  let changed = 0, deduped = 0, descDropped = 0;
   P.forEach(p => {
     const raw = p.nameRaw || p.name;
     let n = p._n; delete p._n;
     if (seen[n.toLowerCase()] > 1) { n = n + ', арт. ' + p.sku; deduped++; }
     if (n !== raw) changed++;
     p.nameRaw = raw; p.name = n;
+    // «Описание» из источника часто мусор (цена «900 тг», штрихкод, вес, таблица чисел) — оставляем только связный текст
+    if (p.specs && p.specs['Описание'] != null) {
+      // иероглифы в скобках и строки с названием китайского производителя — не публикуем (коммерческая информация поставщика)
+      p.specs['Описание'] = String(p.specs['Описание'])
+        .replace(/\s*[（(][^)）]*[\u3400-\u9fff][^)）]*[)）]/g, '')
+        .split(/\n/).filter(l => !/(Co\.?\s*,?\s*Ltd|Адрес|фабрик|Hosiery|Trading|Factory|Manufactur|Textile|Garment|Knitting|Import|Export|City)/i.test(l) && !/[\u3400-\u9fff]/.test(l)).join('\n')
+        .replace(/[ \t]+\n/g, '\n').trim();
+    }
+    const d = p.specs && p.specs['Описание'];
+    if (d != null) {
+      const words = (String(d).match(/[А-Яа-яЁёA-Za-z]{3,}/g) || []).length;
+      const digits = (String(d).match(/\d/g) || []).length;
+      if (!(String(d).length >= 25 && words >= 4 && digits < String(d).length * 0.3)) { delete p.specs['Описание']; descDropped++; }
+    }
+    // откуда фото: cdn.yans.kz (чужой CDN), своя база или заглушка
+    p.imgSource = (p.imgs || []).some(u => /cdn\.yans\.kz/.test(u)) ? 'yans' : ((p.imgs || []).some(u => /supabase|assets\/products/.test(u)) ? 'own' : 'none');
     p.slug = slugify(n, 70) + '-' + slugify(String(p.sku), 20);
     (p.variants || []).forEach(v => { v.nameRaw = v.nameRaw || v.name; v.name = normalizeName(v.nameRaw); });
     rows.push([p.id, p.sku, raw, n, n !== raw ? 'да' : '', p.slug]);
   });
   const slugs = {}; P.forEach(p => { slugs[p.slug] = (slugs[p.slug] || 0) + 1; });
   const badSlugs = Object.values(slugs).filter(v => v > 1).length;
-  console.log('товаров:', P.length, '| изменено:', changed, '| дубли с припиской арт.:', deduped, '| конфликтов slug:', badSlugs);
+  console.log('товаров:', P.length, '| изменено:', changed, '| дубли с припиской арт.:', deduped, '| конфликтов slug:', badSlugs, '| мусорных описаний убрано:', descDropped);
+  const cnt = {}; P.forEach(p => { cnt[p.imgSource] = (cnt[p.imgSource] || 0) + 1; }); console.log('источник фото:', cnt);
   if (!dry) {
     fs.writeFileSync(file, '/* Сгенерировано build-data.js; названия приведены normalize-names.js — не редактировать руками. */\nwindow.PYRA3 = ' + JSON.stringify(D, null, 1) + ';\n');
     const csv = rows.map(r => r.map(c => '"' + String(c).replace(/"/g, '""') + '"').join(';')).join('\n');

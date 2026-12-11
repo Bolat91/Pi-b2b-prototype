@@ -4751,7 +4751,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "0630СУППОРТ СПОРТМ ЛОКТЕВОГО СУСТАВА 2265 ДЛЯ",
-   "slug": "support-sportivnyy-loktevogo-sustava-art-0630-0630"
+   "slug": "support-sportivnyy-loktevogo-sustava-art-0630-0630",
+   "imgSource": "own"
   },
   {
    "id": "ef2db335",
@@ -4807,7 +4808,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "0875ШЕЙКЕР СПОРТМ С КОНТЕЙНЕРАМИ 500МЛ 8019 ПА",
-   "slug": "sheyker-sportivnyy-s-konteynerami-500-ml-art-0875-0875"
+   "slug": "sheyker-sportivnyy-s-konteynerami-500-ml-art-0875-0875",
+   "imgSource": "own"
   },
   {
    "id": "39bc5822",
@@ -4863,7 +4865,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "0990ФИТНЕС-РЕЗИНКА СПОРТМ 5УРОВНЕЙ НАГРУЗКИ Ц",
-   "slug": "fitnes-rezinka-5-urovney-nagruzki-0990"
+   "slug": "fitnes-rezinka-5-urovney-nagruzki-0990",
+   "imgSource": "own"
   },
   {
    "id": "39bacb12",
@@ -4919,7 +4922,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "1080 ПЕРЧАТКИ СПОРТМ С ЗАЩИТОЙ ЛАДОНИ И ФИКСАЦ",
-   "slug": "perchatki-sportivnye-s-zaschitoy-ladoni-1080"
+   "slug": "perchatki-sportivnye-s-zaschitoy-ladoni-1080",
+   "imgSource": "own"
   },
   {
    "id": "7714b843",
@@ -4975,7 +4979,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "1080СУППОРТ СПОРТМ ЗАПЯСТЬЕ И БОЛЬШОЙ ПАЛЕЦ 9",
-   "slug": "support-sportivnyy-zapyaste-i-bolshoy-palets-1080-7714"
+   "slug": "support-sportivnyy-zapyaste-i-bolshoy-palets-1080-7714",
+   "imgSource": "own"
   },
   {
    "id": "cf4595fc",
@@ -5031,7 +5036,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "1080СУППОРТ СПОРТМ ЛОКТЕВОГО СУСТАВА С РЕЗИНК",
-   "slug": "support-sportivnyy-loktevogo-sustava-art-1080-cf45-1080-cf45"
+   "slug": "support-sportivnyy-loktevogo-sustava-art-1080-cf45-1080-cf45",
+   "imgSource": "own"
   },
   {
    "id": "29ab51f2",
@@ -5087,7 +5093,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "1260СУППОРТ СПОРТМ КОЛЕННОГО СУСТАВА 1357 КОР",
-   "slug": "support-sportivnyy-kolennogo-sustava-1260"
+   "slug": "support-sportivnyy-kolennogo-sustava-1260",
+   "imgSource": "own"
   },
   {
    "id": "9750e6d8",
@@ -5143,7 +5150,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "1410ШЕЙКЕР СПОРТМ 600МЛ 7411 В АССОРТИМЕНТЕ ПА",
-   "slug": "sheyker-sportivnyy-600-ml-art-1410-1410"
+   "slug": "sheyker-sportivnyy-600-ml-art-1410-1410",
+   "imgSource": "own"
   },
   {
    "id": "f867a331",
@@ -5199,7 +5207,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "1440ШЕЙКЕР СПОРТМ С КОНТЕЙНЕРАМИ 500МЛ 1047 АС",
-   "slug": "sheyker-sportivnyy-s-konteynerami-500-ml-art-1440-1440"
+   "slug": "sheyker-sportivnyy-s-konteynerami-500-ml-art-1440-1440",
+   "imgSource": "own"
   },
   {
    "id": "d09f3d15",
@@ -5255,7 +5264,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "1620ПЕРЧАТКИ СПОРТМ СТАНДАРТ 3578 В АССОРТИМЕН",
-   "slug": "perchatki-sportivnye-standart-1620"
+   "slug": "perchatki-sportivnye-standart-1620",
+   "imgSource": "own"
   },
   {
    "id": "acf51622",
@@ -5311,7 +5321,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "1720ШЕЙКЕР СПОРТМ 700МЛ 5572 В АССОРТИМЕНТЕ ПА",
-   "slug": "sheyker-sportivnyy-700-ml-1720"
+   "slug": "sheyker-sportivnyy-700-ml-1720",
+   "imgSource": "own"
   },
   {
    "id": "54370d77",
@@ -5367,7 +5378,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "1980 ПЕРЧАТКИ СПОРТМ ДЛЯ ФИТНЕСА И ТРЕНАЖЕРНОГ",
-   "slug": "perchatki-sportivnye-dlya-fitnesa-1980"
+   "slug": "perchatki-sportivnye-dlya-fitnesa-1980",
+   "imgSource": "own"
   },
   {
    "id": "fc5961ea",
@@ -5423,7 +5435,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "2160 БУТЫЛКА СПОРТМ С ЕМКОСТЬЮ 500МЛ 5541 В АССО",
-   "slug": "butylka-sportivnaya-s-emkostyu-500-ml-2160"
+   "slug": "butylka-sportivnaya-s-emkostyu-500-ml-2160",
+   "imgSource": "own"
   },
   {
    "id": "9a393863",
@@ -5479,7 +5492,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "2340 ПЕРЧАТКИ СПОРТМ ПРОРЕЗИНЕННЫЕ 3639 В АССО",
-   "slug": "perchatki-sportivnye-prorezinennye-2340"
+   "slug": "perchatki-sportivnye-prorezinennye-2340",
+   "imgSource": "own"
   },
   {
    "id": "caf54fbe",
@@ -5535,7 +5549,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "2340ШЕЙКЕР СПОРТМ 600МЛ 8023 В АССОРТИМЕНТЕ ПА",
-   "slug": "sheyker-sportivnyy-600-ml-art-2340-caf5-2340-caf5"
+   "slug": "sheyker-sportivnyy-600-ml-art-2340-caf5-2340-caf5",
+   "imgSource": "own"
   },
   {
    "id": "f3213230",
@@ -5591,7 +5606,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "2700 ПЕРЧАТКИ СПОРТМ С МЯГКИМИ ПОДУШЕЧКАМИ 686",
-   "slug": "perchatki-sportivnye-s-myagkimi-podushechkami-2700"
+   "slug": "perchatki-sportivnye-s-myagkimi-podushechkami-2700",
+   "imgSource": "own"
   },
   {
    "id": "06e23d75",
@@ -5638,7 +5654,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "6902409110042",
     "Назначение": "Головоломки и календари",
-    "Описание": "900 тг",
     "ТН ВЭД": "9503004100"
    },
    "imgs": [
@@ -5649,7 +5664,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Cквиш манта",
-   "slug": "skvish-manta-0042"
+   "slug": "skvish-manta-0042",
+   "imgSource": "own"
   },
   {
    "id": "e3b3ffb0",
@@ -5696,7 +5712,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4061458108096",
     "Назначение": "Головоломки и календари",
-    "Описание": "3999 тг",
     "ТН ВЭД": "9505900000"
    },
    "imgs": [
@@ -5706,7 +5721,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Адвент календарь 35*30 см 12 кубиков",
-   "slug": "advent-kalendar-35x30-sm-12-kubikov-8096"
+   "slug": "advent-kalendar-35x30-sm-12-kubikov-8096",
+   "imgSource": "own"
   },
   {
    "id": "01b92833",
@@ -5753,7 +5769,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4056489516965",
     "Назначение": "Головоломки и календари",
-    "Описание": "4500 тг",
     "ТН ВЭД": "9505900000"
    },
    "imgs": [
@@ -5763,7 +5778,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Адвент календарь 65*70 см 24 кубика",
-   "slug": "advent-kalendar-65x70-sm-24-kubika-6965"
+   "slug": "advent-kalendar-65x70-sm-24-kubika-6965",
+   "imgSource": "own"
   },
   {
    "id": "b37a1180",
@@ -5810,7 +5826,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4690390066289",
     "Назначение": "Праздничные мелочи",
-    "Описание": "653 тг",
     "ТН ВЭД": "9505900000"
    },
    "imgs": [
@@ -5827,7 +5842,8 @@ window.PYRA3 = {
     }
    ],
    "nameRaw": "Антенки-ободок карнавальный 1501-0988",
-   "slug": "antenki-obodok-karnavalnyy-1501-0988"
+   "slug": "antenki-obodok-karnavalnyy-1501-0988",
+   "imgSource": "own"
   },
   {
    "id": "7f4d63ae",
@@ -5874,7 +5890,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4870001000011",
     "Назначение": "Праздничные мелочи",
-    "Описание": "0200090369180",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -5884,7 +5899,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бант 60см",
-   "slug": "bant-60-sm-p3-mel-001"
+   "slug": "bant-60-sm-p3-mel-001",
+   "imgSource": "own"
   },
   {
    "id": "7da38886",
@@ -5931,7 +5947,6 @@ window.PYRA3 = {
     "В единице": "2 шт",
     "EAN-13": "7443003051618",
     "Назначение": "Праздничные мелочи",
-    "Описание": "0.27\t0.19\t0.01",
     "ТН ВЭД": "9505900000"
    },
    "imgs": [
@@ -5941,7 +5956,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бумага РОЙЕ упаковочная Герой 70*100 2шт/уп 1618",
-   "slug": "bumaga-roye-upakovochnaya-geroy-70x100-2-sht-up-1618"
+   "slug": "bumaga-roye-upakovochnaya-geroy-70x100-2-sht-up-1618",
+   "imgSource": "own"
   },
   {
    "id": "f93d5d9c",
@@ -5988,7 +6004,6 @@ window.PYRA3 = {
     "В единице": "2 шт",
     "EAN-13": "4870207681878",
     "Назначение": "Праздничные мелочи",
-    "Описание": "0.35\t0.25\t0.01",
     "ТН ВЭД": "9505900000"
    },
    "imgs": [
@@ -5998,7 +6013,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бумага РОЙЕ упаковочная Праздник 70*100 2шт/уп 1878",
-   "slug": "bumaga-roye-upakovochnaya-prazdnik-70x100-2-sht-up-1878"
+   "slug": "bumaga-roye-upakovochnaya-prazdnik-70x100-2-sht-up-1878",
+   "imgSource": "own"
   },
   {
    "id": "e959290f",
@@ -6045,7 +6061,6 @@ window.PYRA3 = {
     "В единице": "2 шт",
     "EAN-13": "4603008368163",
     "Назначение": "Праздничные мелочи",
-    "Описание": "0.27\t0.15\t0.01",
     "ТН ВЭД": "9505900000"
    },
    "imgs": [
@@ -6055,7 +6070,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бумага РОЙЕ упаковочная Узоры 70*100 2шт/уп 8163",
-   "slug": "bumaga-roye-upakovochnaya-uzory-70x100-2-sht-up-8163"
+   "slug": "bumaga-roye-upakovochnaya-uzory-70x100-2-sht-up-8163",
+   "imgSource": "own"
   },
   {
    "id": "a95c3ce5",
@@ -6102,7 +6118,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4870001000028",
     "Назначение": "Ёлочные украшения и игрушки",
-    "Описание": "0200110450997",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -6112,7 +6127,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Венок из шаров красный 80см",
-   "slug": "venok-iz-sharov-krasnyy-80-sm-p3-ukr-001"
+   "slug": "venok-iz-sharov-krasnyy-80-sm-p3-ukr-001",
+   "imgSource": "own"
   },
   {
    "id": "f3c08da8",
@@ -6159,7 +6175,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4033339711282",
     "Назначение": "Праздничные мелочи",
-    "Описание": "6000",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -6169,7 +6184,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Венок РОЙЕ рождественский 60см 1282",
-   "slug": "venok-roye-rozhdestvenskiy-60-sm-1282"
+   "slug": "venok-roye-rozhdestvenskiy-60-sm-1282",
+   "imgSource": "own"
   },
   {
    "id": "30b12931",
@@ -6216,7 +6232,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "5689529180032",
     "Назначение": "Праздничные мелочи",
-    "Описание": "9000",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -6226,7 +6241,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Венок РОЙЕ с украшением 80см 0032",
-   "slug": "venok-roye-s-ukrasheniem-80-sm-0032"
+   "slug": "venok-roye-s-ukrasheniem-80-sm-0032",
+   "imgSource": "own"
   },
   {
    "id": "f6e13813",
@@ -6273,7 +6289,6 @@ window.PYRA3 = {
     "В единице": "5 шт",
     "EAN-13": "6928649900243",
     "Назначение": "Вешалки и хранение",
-    "Описание": "45см\n700гр",
     "ТН ВЭД": "7326909807"
    },
    "imgs": [
@@ -6283,7 +6298,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Вешалка--плечики 45 см антискользящие 5 шт/уп 0243",
-   "slug": "veshalka-plechiki-45-sm-antiskolzyaschie-5-sht-up-0243-189"
+   "slug": "veshalka-plechiki-45-sm-antiskolzyaschie-5-sht-up-0243-189",
+   "imgSource": "own"
   },
   {
    "id": "163f276d",
@@ -6330,7 +6346,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4690363071579",
     "Назначение": "Вешалки и хранение",
-    "Описание": "47х25",
     "ТН ВЭД": "4421100000"
    },
    "imgs": [
@@ -6341,7 +6356,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Вешалка-плечики VIP дерев. с широкими плечами 1579",
-   "slug": "veshalka-plechiki-vip-derev-s-shirokimi-plechami-1579-a-36"
+   "slug": "veshalka-plechiki-vip-derev-s-shirokimi-plechami-1579-a-36",
+   "imgSource": "own"
   },
   {
    "id": "a6034b2c",
@@ -6388,7 +6404,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "6912016053717",
     "Назначение": "Вешалки и хранение",
-    "Описание": "42х24см",
     "ТН ВЭД": "4421100000"
    },
    "imgs": [
@@ -6398,7 +6413,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Вешалка-плечики дер. с силиконом 39 см 3717",
-   "slug": "veshalka-plechiki-der-s-silikonom-39-sm-3717-1103"
+   "slug": "veshalka-plechiki-der-s-silikonom-39-sm-3717-1103",
+   "imgSource": "own"
   },
   {
    "id": "7c29985b",
@@ -6445,7 +6461,6 @@ window.PYRA3 = {
     "В единице": "5 шт",
     "EAN-13": "6928649988067",
     "Назначение": "Вешалки и хранение",
-    "Описание": "42 см",
     "ТН ВЭД": "4421100000"
    },
    "imgs": [
@@ -6455,7 +6470,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Вешалка-плечики дерев. с перекладиной и выемками для бретелей, 5 шт/уп 8067",
-   "slug": "veshalka-plechiki-derev-s-perekladinoy-i-vyemkami-dlya-breteley-5-sht-8067-1095"
+   "slug": "veshalka-plechiki-derev-s-perekladinoy-i-vyemkami-dlya-breteley-5-sht-8067-1095",
+   "imgSource": "own"
   },
   {
    "id": "7b5d022e",
@@ -6502,7 +6518,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "6946660700536",
     "Назначение": "Вешалки и хранение",
-    "Описание": "37 см",
     "ТН ВЭД": "4421100000"
    },
    "imgs": [
@@ -6512,7 +6527,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Вешалка-плечики для брюк и юбок дерев. 0536",
-   "slug": "veshalka-plechiki-dlya-bryuk-i-yubok-derev-0536-1104"
+   "slug": "veshalka-plechiki-dlya-bryuk-i-yubok-derev-0536-1104",
+   "imgSource": "own"
   },
   {
    "id": "ea28471d",
@@ -6559,7 +6575,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4690398034266",
     "Назначение": "Вешалки и хранение",
-    "Описание": "37х24см",
     "ТН ВЭД": "4421100000"
    },
    "imgs": [
@@ -6570,7 +6585,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Вешалка-плечики с зажимами VIP 4266",
-   "slug": "veshalka-plechiki-s-zazhimami-vip-4266-a-37"
+   "slug": "veshalka-plechiki-s-zazhimami-vip-4266-a-37",
+   "imgSource": "own"
   },
   {
    "id": "409922ca",
@@ -6617,7 +6633,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4870001000035",
     "Назначение": "Гирлянды и иллюминация",
-    "Описание": "0200108918843",
     "ТН ВЭД": "9405310000"
    },
    "imgs": [
@@ -6627,7 +6642,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гирлянда 100м",
-   "slug": "girlyanda-100-m-p3-gir-001"
+   "slug": "girlyanda-100-m-p3-gir-001",
+   "imgSource": "own"
   },
   {
    "id": "32020a7d",
@@ -6674,7 +6690,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4870001000042",
     "Назначение": "Гирлянды и иллюминация",
-    "Описание": "0200136162638",
     "ТН ВЭД": "9405310000"
    },
    "imgs": [
@@ -6684,7 +6699,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гирлянда 50м",
-   "slug": "girlyanda-50-m-p3-gir-002"
+   "slug": "girlyanda-50-m-p3-gir-002",
+   "imgSource": "own"
   },
   {
    "id": "293dd27a",
@@ -6731,7 +6747,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4870001000059",
     "Назначение": "Гирлянды и иллюминация",
-    "Описание": "0200108918843",
     "ТН ВЭД": "9405310000"
    },
    "imgs": [
@@ -6741,7 +6756,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гирлянда бахрома улица 50м",
-   "slug": "girlyanda-bakhroma-ulitsa-50-m-art-p3-gir-003-p3-gir-003"
+   "slug": "girlyanda-bakhroma-ulitsa-50-m-art-p3-gir-003-p3-gir-003",
+   "imgSource": "own"
   },
   {
    "id": "0ac8c7e4",
@@ -6788,7 +6804,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4870001000066",
     "Назначение": "Гирлянды и иллюминация",
-    "Описание": "0200417700146",
     "ТН ВЭД": "9405310000"
    },
    "imgs": [
@@ -6798,7 +6813,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гирлянда бахрома улица 50м",
-   "slug": "girlyanda-bakhroma-ulitsa-50-m-art-p3-gir-004-p3-gir-004"
+   "slug": "girlyanda-bakhroma-ulitsa-50-m-art-p3-gir-004-p3-gir-004",
+   "imgSource": "own"
   },
   {
    "id": "ecadb46a",
@@ -6845,7 +6861,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4870001000073",
     "Назначение": "Гирлянды и иллюминация",
-    "Описание": "0200230500220",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -6855,7 +6870,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гирлянда еловая с шишками 120 см",
-   "slug": "girlyanda-elovaya-s-shishkami-120-sm-p3-gir-005"
+   "slug": "girlyanda-elovaya-s-shishkami-120-sm-p3-gir-005",
+   "imgSource": "own"
   },
   {
    "id": "8eee2794",
@@ -6902,7 +6918,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4870001000080",
     "Назначение": "Гирлянды и иллюминация",
-    "Описание": "0200417697705",
     "ТН ВЭД": "9405310000"
    },
    "imgs": [
@@ -6912,7 +6927,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гирлянда занавес 3х3м",
-   "slug": "girlyanda-zanaves-3x3-m-p3-gir-006"
+   "slug": "girlyanda-zanaves-3x3-m-p3-gir-006",
+   "imgSource": "own"
   },
   {
    "id": "cff8311a",
@@ -6959,7 +6975,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "6901022235231",
     "Назначение": "Гирлянды и иллюминация",
-    "Описание": "4000",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -6969,7 +6984,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гирлянда РОЙЕ бахрома улица 12м теплый 5231",
-   "slug": "girlyanda-roye-bakhroma-ulitsa-12-m-teplyy-5231"
+   "slug": "girlyanda-roye-bakhroma-ulitsa-12-m-teplyy-5231",
+   "imgSource": "own"
   },
   {
    "id": "3fa8b434",
@@ -7016,7 +7032,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4680203002481",
     "Назначение": "Гирлянды и иллюминация",
-    "Описание": "4000",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -7026,7 +7041,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гирлянда РОЙЕ бахрома улица 12м холодный 2481",
-   "slug": "girlyanda-roye-bakhroma-ulitsa-12-m-kholodnyy-2481"
+   "slug": "girlyanda-roye-bakhroma-ulitsa-12-m-kholodnyy-2481",
+   "imgSource": "own"
   },
   {
    "id": "1a486d2c",
@@ -7073,7 +7089,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4690219146659",
     "Назначение": "Гирлянды и иллюминация",
-    "Описание": "6600",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -7083,7 +7098,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гирлянда РОЙЕ ежик теплый 50м 6659",
-   "slug": "girlyanda-roye-ezhik-teplyy-50-m-6659"
+   "slug": "girlyanda-roye-ezhik-teplyy-50-m-6659",
+   "imgSource": "own"
   },
   {
    "id": "06f03d66",
@@ -7130,7 +7146,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4690219146635",
     "Назначение": "Гирлянды и иллюминация",
-    "Описание": "6600",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -7141,7 +7156,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гирлянда РОЙЕ ежик холодный 50м 6635",
-   "slug": "girlyanda-roye-ezhik-kholodnyy-50-m-6635"
+   "slug": "girlyanda-roye-ezhik-kholodnyy-50-m-6635",
+   "imgSource": "own"
   },
   {
    "id": "5f1e5288",
@@ -7188,7 +7204,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4690259522345",
     "Назначение": "Гирлянды и иллюминация",
-    "Описание": "3800",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -7199,7 +7214,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гирлянда РОЙЕ Роса 8 режимов 50м теплый 2345",
-   "slug": "girlyanda-roye-rosa-8-rezhimov-50-m-teplyy-2345"
+   "slug": "girlyanda-roye-rosa-8-rezhimov-50-m-teplyy-2345",
+   "imgSource": "own"
   },
   {
    "id": "12d51e7c",
@@ -7246,7 +7262,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4650074618241",
     "Назначение": "Гирлянды и иллюминация",
-    "Описание": "3800",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -7257,7 +7272,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гирлянда РОЙЕ Роса 8 режимов 50м холодный 8241",
-   "slug": "girlyanda-roye-rosa-8-rezhimov-50-m-kholodnyy-8241"
+   "slug": "girlyanda-roye-rosa-8-rezhimov-50-m-kholodnyy-8241",
+   "imgSource": "own"
   },
   {
    "id": "c3c9f2f7",
@@ -7304,7 +7320,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4690219146598",
     "Назначение": "Гирлянды и иллюминация",
-    "Описание": "4800",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -7314,7 +7329,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гирлянда РОЙЕ теплый 100м 6598",
-   "slug": "girlyanda-roye-teplyy-100-m-6598"
+   "slug": "girlyanda-roye-teplyy-100-m-6598",
+   "imgSource": "own"
   },
   {
    "id": "4242647b",
@@ -7361,7 +7377,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4650074618067",
     "Назначение": "Гирлянды и иллюминация",
-    "Описание": "4800",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -7371,7 +7386,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гирлянда РОЙЕ холодный 100м 8067",
-   "slug": "girlyanda-roye-kholodnyy-100-m-8067"
+   "slug": "girlyanda-roye-kholodnyy-100-m-8067",
+   "imgSource": "own"
   },
   {
    "id": "36030696",
@@ -7418,7 +7434,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4870001000097",
     "Назначение": "Гирлянды и иллюминация",
-    "Описание": "4300",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -7428,7 +7443,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гирлянда РОЙЕ штора 3х2м теплый 7270",
-   "slug": "girlyanda-roye-shtora-3x2-m-teplyy-7270"
+   "slug": "girlyanda-roye-shtora-3x2-m-teplyy-7270",
+   "imgSource": "own"
   },
   {
    "id": "2d7413b4",
@@ -7475,7 +7491,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4650074618272",
     "Назначение": "Гирлянды и иллюминация",
-    "Описание": "4300",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -7486,7 +7501,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гирлянда РОЙЕ штора 3х2м холодный 8272",
-   "slug": "girlyanda-roye-shtora-3x2-m-kholodnyy-8272"
+   "slug": "girlyanda-roye-shtora-3x2-m-kholodnyy-8272",
+   "imgSource": "own"
   },
   {
    "id": "e81ef36f",
@@ -7541,7 +7557,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Декор для бутылки Roye",
-   "slug": "dekor-dlya-butylki-roye-p3-kuh-001"
+   "slug": "dekor-dlya-butylki-roye-p3-kuh-001",
+   "imgSource": "none"
   },
   {
    "id": "adb1a333",
@@ -7597,7 +7614,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Держатель для полотенец Волна",
-   "slug": "derzhatel-dlya-polotenets-volna-p3-pol-001"
+   "slug": "derzhatel-dlya-polotenets-volna-p3-pol-001",
+   "imgSource": "own"
   },
   {
    "id": "7d909740",
@@ -7652,7 +7670,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Доска разделочная деревянная бук 30*20*2см 430-113",
-   "slug": "doska-razdelochnaya-derevyannaya-buk-30x20x2-sm-p3-kuh-002"
+   "slug": "doska-razdelochnaya-derevyannaya-buk-30x20x2-sm-p3-kuh-002",
+   "imgSource": "none"
   },
   {
    "id": "dc2cf5e1",
@@ -7708,7 +7727,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Зонт Складной Трость в асс",
-   "slug": "zont-skladnoy-trost-v-ass-e7932"
+   "slug": "zont-skladnoy-trost-v-ass-e7932",
+   "imgSource": "own"
   },
   {
    "id": "33c42218",
@@ -7763,7 +7783,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Игрушка Йо-йо на веревке d-7см",
-   "slug": "igrushka-yo-yo-na-verevke-d-7-sm-p3-pdn-001"
+   "slug": "igrushka-yo-yo-na-verevke-d-7-sm-p3-pdn-001",
+   "imgSource": "none"
   },
   {
    "id": "079e32c5",
@@ -7810,7 +7831,6 @@ window.PYRA3 = {
     "В единице": "4 шт",
     "EAN-13": "6909179250817",
     "Назначение": "Ёлочные украшения и игрушки",
-    "Описание": "680",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -7820,7 +7840,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Игрушки РОЙЕ елочные Золотой шар d7см 4 шт/уп 0817",
-   "slug": "igrushki-roye-elochnye-zolotoy-shar-d-7-sm-4-sht-up-0817"
+   "slug": "igrushki-roye-elochnye-zolotoy-shar-d-7-sm-4-sht-up-0817",
+   "imgSource": "own"
   },
   {
    "id": "a4afa4a2",
@@ -7867,7 +7888,6 @@ window.PYRA3 = {
     "В единице": "4 шт",
     "EAN-13": "6909179250640",
     "Назначение": "Ёлочные украшения и игрушки",
-    "Описание": "680",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -7877,7 +7897,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Игрушки РОЙЕ елочные Красный шар d7см 4 шт/уп 0640",
-   "slug": "igrushki-roye-elochnye-krasnyy-shar-d-7-sm-4-sht-up-0640"
+   "slug": "igrushki-roye-elochnye-krasnyy-shar-d-7-sm-4-sht-up-0640",
+   "imgSource": "own"
   },
   {
    "id": "877a01fa",
@@ -7924,7 +7945,6 @@ window.PYRA3 = {
     "В единице": "16 шт",
     "EAN-13": "4690483019925",
     "Назначение": "Подарочные наборы",
-    "Описание": "3900",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -7935,7 +7955,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Игрушки РОЙЕ елочные Новогодние шарики 16шт 9925/уп",
-   "slug": "igrushki-roye-elochnye-novogodnie-shariki-16-sht-9925-up-9925"
+   "slug": "igrushki-roye-elochnye-novogodnie-shariki-16-sht-9925-up-9925",
+   "imgSource": "own"
   },
   {
    "id": "923bf6d6",
@@ -7982,7 +8003,6 @@ window.PYRA3 = {
     "В единице": "16 шт",
     "EAN-13": "4870028009240",
     "Назначение": "Подарочные наборы",
-    "Описание": "1600",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -7992,7 +8012,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Игрушки РОЙЕ елочные с блеском d5см 16шт/уп 9240",
-   "slug": "igrushki-roye-elochnye-s-bleskom-d-5-sm-16-sht-up-9240"
+   "slug": "igrushki-roye-elochnye-s-bleskom-d-5-sm-16-sht-up-9240",
+   "imgSource": "own"
   },
   {
    "id": "96373c98",
@@ -8039,7 +8060,6 @@ window.PYRA3 = {
     "В единице": "4 шт",
     "EAN-13": "6909179261035",
     "Назначение": "Ёлочные украшения и игрушки",
-    "Описание": "680",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -8049,7 +8069,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Игрушки РОЙЕ елочные Серебряный шар d7см 4 шт/уп 1035",
-   "slug": "igrushki-roye-elochnye-serebryanyy-shar-d-7-sm-4-sht-up-1035"
+   "slug": "igrushki-roye-elochnye-serebryanyy-shar-d-7-sm-4-sht-up-1035",
+   "imgSource": "own"
   },
   {
    "id": "7e809584",
@@ -8096,7 +8117,6 @@ window.PYRA3 = {
     "В единице": "4 шт",
     "EAN-13": "4630020630084",
     "Назначение": "Подарочные наборы",
-    "Описание": "1300",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -8106,7 +8126,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Игрушки РОЙЕ елочные Снежинки 4шт/уп 0084",
-   "slug": "igrushki-roye-elochnye-snezhinki-4-sht-up-0084"
+   "slug": "igrushki-roye-elochnye-snezhinki-4-sht-up-0084",
+   "imgSource": "own"
   },
   {
    "id": "edaecc14",
@@ -8153,7 +8174,6 @@ window.PYRA3 = {
     "В единице": "6 шт",
     "EAN-13": "6909179261479",
     "Назначение": "Ёлочные украшения и игрушки",
-    "Описание": "490",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -8163,7 +8183,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Игрушки РОЙЕ елочные Сосульки 11см 6шт/уп 1479",
-   "slug": "igrushki-roye-elochnye-sosulki-11-sm-6-sht-up-1479"
+   "slug": "igrushki-roye-elochnye-sosulki-11-sm-6-sht-up-1479",
+   "imgSource": "own"
   },
   {
    "id": "2c0fb568",
@@ -8210,7 +8231,6 @@ window.PYRA3 = {
     "В единице": "6 шт",
     "EAN-13": "6909179261486",
     "Назначение": "Ёлочные украшения и игрушки",
-    "Описание": "670",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -8220,7 +8240,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Игрушки РОЙЕ елочные Сосульки 17см 6шт/уп 1486",
-   "slug": "igrushki-roye-elochnye-sosulki-17-sm-6-sht-up-1486"
+   "slug": "igrushki-roye-elochnye-sosulki-17-sm-6-sht-up-1486",
+   "imgSource": "own"
   },
   {
    "id": "10554f15",
@@ -8267,7 +8288,6 @@ window.PYRA3 = {
     "В единице": "6 шт",
     "EAN-13": "6909179261509",
     "Назначение": "Ёлочные украшения и игрушки",
-    "Описание": "780",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -8277,7 +8297,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Игрушки РОЙЕ елочные Сосульки 21см 6шт/уп 1509",
-   "slug": "igrushki-roye-elochnye-sosulki-21-sm-6-sht-up-1509"
+   "slug": "igrushki-roye-elochnye-sosulki-21-sm-6-sht-up-1509",
+   "imgSource": "own"
   },
   {
    "id": "82ec12c9",
@@ -8332,7 +8353,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Капсулы для стирки SolaFresh Lime аромат свежих трав 30шт Zip 1стирка=7 кг",
-   "slug": "kapsuly-dlya-stirki-solafresh-lime-aromat-svezhikh-trav-30-sht-zip-p3-uhd-001"
+   "slug": "kapsuly-dlya-stirki-solafresh-lime-aromat-svezhikh-trav-30-sht-zip-p3-uhd-001",
+   "imgSource": "none"
   },
   {
    "id": "2bb3d1dc",
@@ -8387,7 +8409,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Капсулы для стирки SolaFresh Lime аромат свежих трав 30шт бокс.1стирка=7 кг",
-   "slug": "kapsuly-dlya-stirki-solafresh-lime-aromat-svezhikh-trav-30-sht-boks-p3-uhd-002"
+   "slug": "kapsuly-dlya-stirki-solafresh-lime-aromat-svezhikh-trav-30-sht-boks-p3-uhd-002",
+   "imgSource": "none"
   },
   {
    "id": "9369c178",
@@ -8442,7 +8465,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Капсулы для стирки SolaFresh Lime аромат цветов 30шт Zip 1стирка=4 кг",
-   "slug": "kapsuly-dlya-stirki-solafresh-lime-aromat-tsvetov-30-sht-zip-1stirka-p3-uhd-003"
+   "slug": "kapsuly-dlya-stirki-solafresh-lime-aromat-tsvetov-30-sht-zip-1stirka-p3-uhd-003",
+   "imgSource": "none"
   },
   {
    "id": "34edfaca",
@@ -8489,7 +8513,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "7850725210429",
     "Назначение": "Ёлочные украшения и игрушки",
-    "Описание": "580 тг",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -8506,7 +8529,8 @@ window.PYRA3 = {
     }
    ],
    "nameRaw": "Колпак новогодний",
-   "slug": "kolpak-novogodniy-0429"
+   "slug": "kolpak-novogodniy-0429",
+   "imgSource": "own"
   },
   {
    "id": "cd620f75",
@@ -8553,7 +8577,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "7865656569737",
     "Назначение": "Ёлочные украшения и игрушки",
-    "Описание": "2100",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -8563,7 +8586,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Колпак РОЙЕ красный 1шт 9737",
-   "slug": "kolpak-roye-krasnyy-1-sht-9737"
+   "slug": "kolpak-roye-krasnyy-1-sht-9737",
+   "imgSource": "own"
   },
   {
    "id": "27af3bb7",
@@ -8610,7 +8634,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4630005140171",
     "Назначение": "Ёлочные украшения и игрушки",
-    "Описание": "1700",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -8620,7 +8643,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Колпак РОЙЕ снежинка 1шт 0171",
-   "slug": "kolpak-roye-snezhinka-1-sht-0171"
+   "slug": "kolpak-roye-snezhinka-1-sht-0171",
+   "imgSource": "own"
   },
   {
    "id": "9e82b95c",
@@ -8667,7 +8691,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4061458197908",
     "Назначение": "Праздничные мелочи",
-    "Описание": "3500 тг",
     "ТН ВЭД": "9505900000"
    },
    "imgs": [
@@ -8677,7 +8700,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Коробочка сюрприз для подарков 30*30 см",
-   "slug": "korobochka-syurpriz-dlya-podarkov-30x30-sm-7908"
+   "slug": "korobochka-syurpriz-dlya-podarkov-30x30-sm-7908",
+   "imgSource": "own"
   },
   {
    "id": "3f020e5f",
@@ -8733,7 +8757,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Лента РОЙЕ зеленая 1шт 5821",
-   "slug": "lenta-roye-zelenaya-1-sht-5821"
+   "slug": "lenta-roye-zelenaya-1-sht-5821",
+   "imgSource": "own"
   },
   {
    "id": "a3ebd678",
@@ -8789,7 +8814,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Лента РОЙЕ золотая 1шт 9163",
-   "slug": "lenta-roye-zolotaya-1-sht-9163"
+   "slug": "lenta-roye-zolotaya-1-sht-9163",
+   "imgSource": "own"
   },
   {
    "id": "afb1d7a9",
@@ -8845,7 +8871,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Лента РОЙЕ красная 1шт 8089",
-   "slug": "lenta-roye-krasnaya-1-sht-8089"
+   "slug": "lenta-roye-krasnaya-1-sht-8089",
+   "imgSource": "own"
   },
   {
    "id": "dd77552a",
@@ -8900,7 +8927,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Мешок для подарков от Деда Мороза Хлопковый 15*20см",
-   "slug": "meshok-dlya-podarkov-ot-deda-moroza-khlopkovyy-15x20-sm-p3-upk-001"
+   "slug": "meshok-dlya-podarkov-ot-deda-moroza-khlopkovyy-15x20-sm-p3-upk-001",
+   "imgSource": "none"
   },
   {
    "id": "1ce11c6a",
@@ -8955,7 +8983,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Мешок для подарков от Деда Мороза Хлопковый 25*30см",
-   "slug": "meshok-dlya-podarkov-ot-deda-moroza-khlopkovyy-25x30-sm-p3-upk-002"
+   "slug": "meshok-dlya-podarkov-ot-deda-moroza-khlopkovyy-25x30-sm-p3-upk-002",
+   "imgSource": "none"
   },
   {
    "id": "30f2e6f9",
@@ -9010,7 +9039,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Мешок для подарков от Деда Мороза Хлопковый 30*40см",
-   "slug": "meshok-dlya-podarkov-ot-deda-moroza-khlopkovyy-30x40-sm-p3-upk-003"
+   "slug": "meshok-dlya-podarkov-ot-deda-moroza-khlopkovyy-30x40-sm-p3-upk-003",
+   "imgSource": "none"
   },
   {
    "id": "626744b9",
@@ -9057,7 +9087,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4601614018328",
     "Назначение": "Пакеты и подарочная упаковка",
-    "Описание": "490 тг",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -9068,7 +9097,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Мешок для подарков с ручками 25х35 асс 8328",
-   "slug": "meshok-dlya-podarkov-s-ruchkami-25x35-ass-8328"
+   "slug": "meshok-dlya-podarkov-s-ruchkami-25x35-ass-8328",
+   "imgSource": "own"
   },
   {
    "id": "27881569",
@@ -9115,7 +9145,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "6922000600636",
     "Назначение": "Пакеты и подарочная упаковка",
-    "Описание": "520 тг",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -9125,7 +9154,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Мешок для подарков ТВ6, Золотой 25х35 0629",
-   "slug": "meshok-dlya-podarkov-tv6-zolotoy-25x35-0629"
+   "slug": "meshok-dlya-podarkov-tv6-zolotoy-25x35-0629",
+   "imgSource": "own"
   },
   {
    "id": "716011b3",
@@ -9180,7 +9210,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Мешок для стирки 30*40см",
-   "slug": "meshok-dlya-stirki-30x40-sm-p3-uhd-004"
+   "slug": "meshok-dlya-stirki-30x40-sm-p3-uhd-004",
+   "imgSource": "none"
   },
   {
    "id": "827ce45e",
@@ -9235,7 +9266,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Мешок новогдний Сапог",
-   "slug": "meshok-novogdniy-sapog-p3-upk-004"
+   "slug": "meshok-novogdniy-sapog-p3-upk-004",
+   "imgSource": "none"
   },
   {
    "id": "12e7ed6e",
@@ -9291,7 +9323,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Мочалка Roye для тела с ручками 0811",
-   "slug": "mochalka-roye-dlya-tela-s-ruchkami-0811"
+   "slug": "mochalka-roye-dlya-tela-s-ruchkami-0811",
+   "imgSource": "own"
   },
   {
    "id": "dd12a0a4",
@@ -9353,7 +9386,8 @@ window.PYRA3 = {
     }
    ],
    "nameRaw": "Мочалка массажная 0724",
-   "slug": "mochalka-massazhnaya-0724"
+   "slug": "mochalka-massazhnaya-0724",
+   "imgSource": "own"
   },
   {
    "id": "f802795a",
@@ -9408,7 +9442,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Мочалка Морская пена шахтерская 38см",
-   "slug": "mochalka-morskaya-pena-shakhterskaya-38-sm-p3-moc-001"
+   "slug": "mochalka-morskaya-pena-shakhterskaya-38-sm-p3-moc-001",
+   "imgSource": "none"
   },
   {
    "id": "9c05876a",
@@ -9475,7 +9510,8 @@ window.PYRA3 = {
     }
    ],
    "nameRaw": "Мочалка Нейлон",
-   "slug": "mochalka-neylon-0463"
+   "slug": "mochalka-neylon-0463",
+   "imgSource": "own"
   },
   {
    "id": "8abd7f9a",
@@ -9531,7 +9567,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Мочалка-перчатка Roye для бани 7061",
-   "slug": "mochalka-perchatka-roye-dlya-bani-7061"
+   "slug": "mochalka-perchatka-roye-dlya-bani-7061",
+   "imgSource": "own"
   },
   {
    "id": "cf42608e",
@@ -9587,7 +9624,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Мочалка-скраб для тела бамбук черная 0613",
-   "slug": "mochalka-skrab-dlya-tela-bambuk-chernaya-0613"
+   "slug": "mochalka-skrab-dlya-tela-bambuk-chernaya-0613",
+   "imgSource": "own"
   },
   {
    "id": "8da6a7b4",
@@ -9643,7 +9681,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "МЯЧ С ПУПЫРЫШКАМИ D7CM",
-   "slug": "myach-s-pupyryshkami-d-7-sm-p3-gen-001"
+   "slug": "myach-s-pupyryshkami-d-7-sm-p3-gen-001",
+   "imgSource": "own"
   },
   {
    "id": "6c02ec7e",
@@ -9699,7 +9738,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "МЯЧ С ПУПЫРЫШКАМИ МАССАЖНЫЙ D9",
-   "slug": "myach-s-pupyryshkami-massazhnyy-d-9-sm-p3-gen-002"
+   "slug": "myach-s-pupyryshkami-massazhnyy-d-9-sm-p3-gen-002",
+   "imgSource": "own"
   },
   {
    "id": "346fcb75",
@@ -9754,7 +9794,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Набор кухонных полотенец Roye муслиновые 35*35см 4шт. 5884",
-   "slug": "nabor-kukhonnykh-polotenets-roye-muslinovye-35x35-sm-4-sht-5884"
+   "slug": "nabor-kukhonnykh-polotenets-roye-muslinovye-35x35-sm-4-sht-5884",
+   "imgSource": "none"
   },
   {
    "id": "564fa3bf",
@@ -9809,7 +9850,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Набор путешественника Roye флаконов 5 предметов 5012",
-   "slug": "nabor-puteshestvennika-roye-flakonov-5-predmetov-5012"
+   "slug": "nabor-puteshestvennika-roye-flakonov-5-predmetov-5012",
+   "imgSource": "none"
   },
   {
    "id": "967a6c1b",
@@ -9864,7 +9906,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Набор столовый одноразовый Искринка (вилка, ложка, нож, салфетка)",
-   "slug": "nabor-stolovyy-odnorazovyy-iskrinka-vilka-lozhka-nozh-salfetka-p3-sal-001"
+   "slug": "nabor-stolovyy-odnorazovyy-iskrinka-vilka-lozhka-nozh-salfetka-p3-sal-001",
+   "imgSource": "none"
   },
   {
    "id": "b989ae08",
@@ -9919,7 +9962,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Набор шаров Roye мини 10шт/уп",
-   "slug": "nabor-sharov-roye-mini-10-sht-up-p3-ukr-002"
+   "slug": "nabor-sharov-roye-mini-10-sht-up-p3-ukr-002",
+   "imgSource": "none"
   },
   {
    "id": "fda0fa0c",
@@ -9974,7 +10018,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Набор шаров Roye с рисунком в асс 30см 5 шт",
-   "slug": "nabor-sharov-roye-s-risunkom-v-ass-30-sm-5-sht-p3-ukr-003"
+   "slug": "nabor-sharov-roye-s-risunkom-v-ass-30-sm-5-sht-p3-ukr-003",
+   "imgSource": "none"
   },
   {
    "id": "628ed08f",
@@ -10021,7 +10066,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4870001000103",
     "Назначение": "Праздничные мелочи",
-    "Описание": "0200393609945",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -10032,7 +10076,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Наклейка макси",
-   "slug": "nakleyka-maksi-p3-mel-002"
+   "slug": "nakleyka-maksi-p3-mel-002",
+   "imgSource": "own"
   },
   {
    "id": "bd5ff40d",
@@ -10079,7 +10124,6 @@ window.PYRA3 = {
     "В единице": "10 шт",
     "EAN-13": "6985246987220",
     "Назначение": "Праздничные мелочи",
-    "Описание": "480",
     "ТН ВЭД": "9505900000"
    },
    "imgs": [
@@ -10089,7 +10133,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Наклейки РОЙЕ Дед мороз 7220",
-   "slug": "nakleyki-roye-ded-moroz-7220"
+   "slug": "nakleyki-roye-ded-moroz-7220",
+   "imgSource": "own"
   },
   {
    "id": "eb7f165d",
@@ -10136,7 +10181,6 @@ window.PYRA3 = {
     "В единице": "10 шт",
     "EAN-13": "6931994155657",
     "Назначение": "Праздничные мелочи",
-    "Описание": "380",
     "ТН ВЭД": "9505900000"
    },
    "imgs": [
@@ -10146,7 +10190,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Наклейки РОЙЕ Новый год 5657",
-   "slug": "nakleyki-roye-novyy-god-5657"
+   "slug": "nakleyki-roye-novyy-god-5657",
+   "imgSource": "own"
   },
   {
    "id": "43816eeb",
@@ -10193,7 +10238,6 @@ window.PYRA3 = {
     "В единице": "10 шт",
     "EAN-13": "6990251000116",
     "Назначение": "Праздничные мелочи",
-    "Описание": "320",
     "ТН ВЭД": "9505900000"
    },
    "imgs": [
@@ -10203,7 +10247,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Наклейки РОЙЕ Послание от Деда мороза 0116",
-   "slug": "nakleyki-roye-poslanie-ot-deda-moroza-0116"
+   "slug": "nakleyki-roye-poslanie-ot-deda-moroza-0116",
+   "imgSource": "own"
   },
   {
    "id": "808b8971",
@@ -10258,7 +10303,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Насадка на швабру из микрофибры 40*12см",
-   "slug": "nasadka-na-shvabru-iz-mikrofibry-40x12-sm-p3-kuh-003"
+   "slug": "nasadka-na-shvabru-iz-mikrofibry-40x12-sm-p3-kuh-003",
+   "imgSource": "none"
   },
   {
    "id": "6177d24a",
@@ -10313,7 +10359,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Насадка на швабру из микрофибры с ворсом 40*12см",
-   "slug": "nasadka-na-shvabru-iz-mikrofibry-s-vorsom-40x12-sm-p3-kuh-004"
+   "slug": "nasadka-na-shvabru-iz-mikrofibry-s-vorsom-40x12-sm-p3-kuh-004",
+   "imgSource": "none"
   },
   {
    "id": "10c0c13b",
@@ -10360,7 +10407,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "6938339127935",
     "Назначение": "Праздничные мелочи",
-    "Описание": "900 тг",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -10370,7 +10416,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Новогодний носок",
-   "slug": "novogodniy-nosok-7935"
+   "slug": "novogodniy-nosok-7935",
+   "imgSource": "own"
   },
   {
    "id": "f920d9de",
@@ -10425,7 +10472,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Носки Vinconte 36-40 VN3356 Ройе2696",
-   "slug": "noski-vinconte-36-40-vn3356-roye2696-p3-nos-001"
+   "slug": "noski-vinconte-36-40-vn3356-roye2696-p3-nos-001",
+   "imgSource": "none"
   },
   {
    "id": "adc367b6",
@@ -10480,7 +10528,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Носки Vinconte детские5-7 VN4110 Ройе1941",
-   "slug": "noski-vinconte-detskie5-7-vn4110-roye1941-p3-nos-002"
+   "slug": "noski-vinconte-detskie5-7-vn4110-roye1941-p3-nos-002",
+   "imgSource": "none"
   },
   {
    "id": "d0a4c5bf",
@@ -10535,7 +10584,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Носки Vinconte капроновые Glace 8031 2385",
-   "slug": "noski-vinconte-kapronovye-glace-8031"
+   "slug": "noski-vinconte-kapronovye-glace-8031",
+   "imgSource": "none"
   },
   {
    "id": "a61b3f8c",
@@ -10590,7 +10640,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Носки Vinconte капроновые Naturel 37-40 8031 2378",
-   "slug": "noski-vinconte-kapronovye-naturel-37-40-8031-8031-a61b"
+   "slug": "noski-vinconte-kapronovye-naturel-37-40-8031-8031-a61b",
+   "imgSource": "none"
   },
   {
    "id": "3491c5f9",
@@ -10645,7 +10696,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Носки Vinconte капроновые Nero 8031 2408",
-   "slug": "noski-vinconte-kapronovye-nero-8031-8031-3491"
+   "slug": "noski-vinconte-kapronovye-nero-8031-8031-3491",
+   "imgSource": "none"
   },
   {
    "id": "b32bcfe2",
@@ -10700,7 +10752,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Носки Vinconte короткие колосок 36-40 VN3376 7769",
-   "slug": "noski-vinconte-korotkie-kolosok-36-40-vn3376-7769"
+   "slug": "noski-vinconte-korotkie-kolosok-36-40-vn3376-7769",
+   "imgSource": "none"
   },
   {
    "id": "f36e1d0d",
@@ -10755,7 +10808,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Носки Vinconte короткие Лето 36-40 VN3325 5508",
-   "slug": "noski-vinconte-korotkie-leto-36-40-vn3325-5508"
+   "slug": "noski-vinconte-korotkie-leto-36-40-vn3325-5508",
+   "imgSource": "none"
   },
   {
    "id": "0032bb9d",
@@ -10810,7 +10864,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Носки Vinconte короткие минирисунок VN3370 7707",
-   "slug": "noski-vinconte-korotkie-minirisunok-vn3370-7707"
+   "slug": "noski-vinconte-korotkie-minirisunok-vn3370-7707",
+   "imgSource": "none"
   },
   {
    "id": "b34f7b48",
@@ -10865,7 +10920,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Носки Vinconte короткие стразы 36-40 VN3199 9916",
-   "slug": "noski-vinconte-korotkie-strazy-36-40-vn3199-9916"
+   "slug": "noski-vinconte-korotkie-strazy-36-40-vn3199-9916",
+   "imgSource": "none"
   },
   {
    "id": "906dd955",
@@ -10920,7 +10976,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Носки Vinconte короткие40-44 CL020 Ройе6525",
-   "slug": "noski-vinconte-korotkie40-44-cl020-roye6525-p3-nos-003"
+   "slug": "noski-vinconte-korotkie40-44-cl020-roye6525-p3-nos-003",
+   "imgSource": "none"
   },
   {
    "id": "6891fe6b",
@@ -10975,7 +11032,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Носки Vinconte с рисунком36-40 VN3177 Ройе7133",
-   "slug": "noski-vinconte-s-risunkom36-40-vn3177-roye7133-p3-nos-004"
+   "slug": "noski-vinconte-s-risunkom36-40-vn3177-roye7133-p3-nos-004",
+   "imgSource": "none"
   },
   {
    "id": "dd37554c",
@@ -11030,7 +11088,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Носки Vinconte с рисунком36-40 VN3245 Ройе2359",
-   "slug": "noski-vinconte-s-risunkom36-40-vn3245-roye2359-p3-nos-005"
+   "slug": "noski-vinconte-s-risunkom36-40-vn3245-roye2359-p3-nos-005",
+   "imgSource": "none"
   },
   {
    "id": "93c5c889",
@@ -11077,7 +11136,7 @@ window.PYRA3 = {
     "В единице": "1 пар",
     "EAN-13": "6973377650335",
     "Назначение": "Носки",
-    "Описание": "Кашемир (羊绒) — 65%  \n• Полиэфирное волокно / полиэстер (聚酯纤维) — 30%  \n• Спандекс / эластан (氨纶) — 5%\n(Northeast Hosiery Textile Industrial Park, Liaoyuan City, Jilin Province) (указан как локация/промышленный парк на бирке)",
+    "Описание": "Кашемир — 65% \n• Полиэфирное волокно / полиэстер — 30% \n• Спандекс / эластан — 5%",
     "ТН ВЭД": "6115969900"
    },
    "imgs": [
@@ -11088,7 +11147,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Носки жен. кашемировые ЗИМА 0335",
-   "slug": "noski-zhen-kashemirovye-zima-0335-24-9-121"
+   "slug": "noski-zhen-kashemirovye-zima-0335-24-9-121",
+   "imgSource": "own"
   },
   {
    "id": "2f74ab37",
@@ -11135,7 +11195,6 @@ window.PYRA3 = {
     "В единице": "1 пар",
     "EAN-13": "6972044987682",
     "Назначение": "Носки",
-    "Описание": "95% полиэстер, 5% спандекс",
     "ТН ВЭД": "6115969900"
    },
    "imgs": [
@@ -11146,7 +11205,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Носки жен. пенка с мордочками 7682",
-   "slug": "noski-zhen-penka-s-mordochkami-7682-26-9-145"
+   "slug": "noski-zhen-penka-s-mordochkami-7682-26-9-145",
+   "imgSource": "own"
   },
   {
    "id": "c054e9da",
@@ -11193,7 +11253,7 @@ window.PYRA3 = {
     "В единице": "1 пар",
     "EAN-13": "6975960430621",
     "Назначение": "Носки",
-    "Описание": "95,2% хлопок (棉), 2,8% нейлон/полиамид (锦纶), 2% спандекс (氨纶)\nр. 35–39",
+    "Описание": "95,2% хлопок, 2,8% нейлон/полиамид, 2% спандекс\nр. 35–39",
     "ТН ВЭД": "6115969900"
    },
    "imgs": [
@@ -11204,7 +11264,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Носки жен. хлопок >95% 0621",
-   "slug": "noski-zhen-khlopok-95-0621-25-8-65-5345-1"
+   "slug": "noski-zhen-khlopok-95-0621-25-8-65-5345-1",
+   "imgSource": "own"
   },
   {
    "id": "f7b8ad09",
@@ -11251,7 +11312,7 @@ window.PYRA3 = {
     "В единице": "1 пар",
     "EAN-13": "6972180782387",
     "Назначение": "Носки",
-    "Описание": "Полиэфирное волокно / полиэстер (聚酯纤维) — 33,3%  \n• Нейлон / полиамид (锦纶) — 31,7%  \n• Акрил (腈纶) — 28,9%  \n• Шерсть (绵羊毛) — 4,0%  \n• Спандекс / эластан (氨纶) — 2,1%",
+    "Описание": "Полиэфирное волокно / полиэстер — 33,3% \n• Нейлон / полиамид — 31,7% \n• Акрил — 28,9% \n• Шерсть — 4,0% \n• Спандекс / эластан — 2,1%",
     "ТН ВЭД": "6115969900"
    },
    "imgs": [
@@ -11262,7 +11323,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Носки жен. шерсть 2387",
-   "slug": "noski-zhen-sherst-2387-v9955-5"
+   "slug": "noski-zhen-sherst-2387-v9955-5",
+   "imgSource": "own"
   },
   {
    "id": "9f4f3a0c",
@@ -11317,7 +11379,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Носки женские Vinconte VN2045/0709",
-   "slug": "noski-zhenskie-vinconte-vn2045-0709-0709"
+   "slug": "noski-zhenskie-vinconte-vn2045-0709-0709",
+   "imgSource": "none"
   },
   {
    "id": "75f3404b",
@@ -11372,7 +11435,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Носки женские Vinconte VN3005/2177",
-   "slug": "noski-zhenskie-vinconte-vn3005-2177-2177"
+   "slug": "noski-zhenskie-vinconte-vn3005-2177-2177",
+   "imgSource": "none"
   },
   {
    "id": "871038eb",
@@ -11427,7 +11491,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Носки женские Vinconte вязка с рисунками VN3249 Ройе2397",
-   "slug": "noski-zhenskie-vinconte-vyazka-s-risunkami-vn3249-roye2397-p3-nos-006"
+   "slug": "noski-zhenskie-vinconte-vyazka-s-risunkami-vn3249-roye2397-p3-nos-006",
+   "imgSource": "none"
   },
   {
    "id": "f53287fa",
@@ -11482,7 +11547,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Носки женские Vinconte классика 30 Den 8031",
-   "slug": "noski-zhenskie-vinconte-klassika-30-den-8031-f532"
+   "slug": "noski-zhenskie-vinconte-klassika-30-den-8031-f532",
+   "imgSource": "none"
   },
   {
    "id": "b43d7e2f",
@@ -11537,7 +11603,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Носки женские Vinconte с тормозами классика 20 Den 8031-C",
-   "slug": "noski-zhenskie-vinconte-s-tormozami-klassika-20-den-8031-c-8031-b43d"
+   "slug": "noski-zhenskie-vinconte-s-tormozami-klassika-20-den-8031-c-8031-b43d",
+   "imgSource": "none"
   },
   {
    "id": "18f7e193",
@@ -11584,7 +11651,7 @@ window.PYRA3 = {
     "В единице": "1 пар",
     "EAN-13": "6977674095295",
     "Назначение": "Носки",
-    "Описание": "Хлопок (棉) — 70%  \n• Полиэфирное волокно / полиэстер (聚酯纤维) — 27%  \n• Спандекс / эластан (氨纶) — 3%\nLiaoyuan City Bainana Hosiery Co., Ltd.)\n吉林省辽源市经济开发区东北袜业工业园区E2#楼506号 (Room 506, Building E2, Northeast Hosiery Industrial Park, Economic Development Zone, Liaoyuan City, Jilin Province)",
+    "Описание": "Хлопок — 70% \n• Полиэфирное волокно / полиэстер — 27% \n• Спандекс / эластан — 3%",
     "ТН ВЭД": "6115969900"
    },
    "imgs": [
@@ -11595,7 +11662,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Носки женские ЗИМА 5295",
-   "slug": "noski-zhenskie-zima-5295-n1208-12"
+   "slug": "noski-zhenskie-zima-5295-n1208-12",
+   "imgSource": "own"
   },
   {
    "id": "4502845d",
@@ -11642,7 +11710,7 @@ window.PYRA3 = {
     "В единице": "1 пар",
     "EAN-13": "6975960439303",
     "Назначение": "Носки",
-    "Описание": "Хлопок (棉) — 62,3%, полиэфирное волокно / полиэстер (聚酯纤维) — 34,6%, спандекс / эластан (氨纶) — 3,1%.\n35–39\nYiwu Xiangxi Trading Co., Ltd. (义乌翔希贸易有限公司).  \n• Адрес фабрики (厂址): Китай, г. Иу, район Чоуцзян, ул. Хэнтун, 750, Индустриальный парк Цяньцан, корпус 11, 7-й этаж",
+    "Описание": "Хлопок — 62,3%, полиэфирное волокно / полиэстер — 34,6%, спандекс / эластан — 3,1%.\n35–39",
     "ТН ВЭД": "6115969900"
    },
    "imgs": [
@@ -11653,7 +11721,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Носки женские с рисунком 9303",
-   "slug": "noski-zhenskie-s-risunkom-9303-26-9-77-sy9303"
+   "slug": "noski-zhenskie-s-risunkom-9303-26-9-77-sy9303",
+   "imgSource": "own"
   },
   {
    "id": "8d67d273",
@@ -11700,7 +11769,7 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "6972180782356",
     "Назначение": "Носки",
-    "Описание": "Хлопок (棉) — 69,0%  \n• Нейлон / полиамид (锦纶) — 26,8%  \n• Спандекс / эластан (氨纶) — 4,2%\nLiaoyuan Weizhi Hosiery Co., Ltd.)  \n• Адрес производителя: 辽源市东北袜业纺织工业园（一厂一品楼） (Northeast Hosiery Textile Industrial Park, Liaoyuan City, Jilin Province - Building \"One Factory, One Product\")",
+    "Описание": "Хлопок — 69,0% \n• Нейлон / полиамид — 26,8% \n• Спандекс / эластан — 4,2%",
     "ТН ВЭД": "6110200000"
    },
    "imgs": [
@@ -11711,7 +11780,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Носки из длинноволокнистого хлопка",
-   "slug": "noski-iz-dlinnovoloknistogo-khlopka-n6768-1"
+   "slug": "noski-iz-dlinnovoloknistogo-khlopka-n6768-1",
+   "imgSource": "own"
   },
   {
    "id": "44e7abf1",
@@ -11758,7 +11828,7 @@ window.PYRA3 = {
     "В единице": "1 пар",
     "EAN-13": "6977383744071",
     "Назначение": "Носки",
-    "Описание": "• Вискоза / штапель (粘纤) — 54%  \n• Полиэфирное волокно / полиэстер (聚酯纤维) — 22%  \n• Нейлон / полиамид (锦纶) — 20%  \n• Спандекс / эластан (氨纶) — 4%\nZhuji Youna Hosiery Co., Ltd.)  \n• Адрес производителя: 浙江省诸暨市大唐街道 (Datang Street, Zhuji City, Zhejiang Province)",
+    "Описание": "• Вискоза / штапель — 54% \n• Полиэфирное волокно / полиэстер — 22% \n• Нейлон / полиамид — 20% \n• Спандекс / эластан — 4%",
     "ТН ВЭД": "6115969900"
    },
    "imgs": [
@@ -11769,7 +11839,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Носки из кашемира ЗИМА 4071",
-   "slug": "noski-iz-kashemira-zima-4071-25-10-30"
+   "slug": "noski-iz-kashemira-zima-4071-25-10-30",
+   "imgSource": "own"
   },
   {
    "id": "f95733e3",
@@ -11827,7 +11898,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Носки из норки с мордочками 1338",
-   "slug": "noski-iz-norki-s-mordochkami-1338-26-9-147"
+   "slug": "noski-iz-norki-s-mordochkami-1338-26-9-147",
+   "imgSource": "own"
   },
   {
    "id": "25da6d9f",
@@ -11874,7 +11946,7 @@ window.PYRA3 = {
     "В единице": "1 пар",
     "EAN-13": "6977383744118",
     "Назначение": "Носки",
-    "Описание": "кашемир  — 41,9%  \n• Акрил (腈纶) — 20,1%  \n• Регенерированное целлюлозное волокно / модал или вискоза (再生纤维素纤维) — 20,1%  \n• Нейлон / полиамид (锦纶) — 16,3%  \n• Спандекс / эластан (氨纶) — 1,6%\n\nZhuji Youna Hosiery Co., Ltd.)  \n• Адрес производителя: 浙江省诸暨市大唐街道 (Datang Street, Zhuji City, Zhejiang Provinc",
+    "Описание": "кашемир  — 41,9% \n• Акрил — 20,1% \n• Регенерированное целлюлозное волокно / модал или вискоза — 20,1% \n• Нейлон / полиамид — 16,3% \n• Спандекс / эластан — 1,6%",
     "ТН ВЭД": "6115969900"
    },
    "imgs": [
@@ -11885,7 +11957,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Носки муж (двойная вязка) ЗИМА 4118",
-   "slug": "noski-muzh-dvoynaya-vyazka-zima-4118-26-9-106"
+   "slug": "noski-muzh-dvoynaya-vyazka-zima-4118-26-9-106",
+   "imgSource": "own"
   },
   {
    "id": "b22a0c4e",
@@ -11932,7 +12005,7 @@ window.PYRA3 = {
     "В единице": "1 пар",
     "EAN-13": "6975138515563",
     "Назначение": "Носки",
-    "Описание": "Хлопок — 76,9%, полиэфирное волокно — 21%, спандекс / эластан — 2,1%.\nБренд: Baina / 百纳 (Байна).  \n• Размер (规格): 26-28cm (соответствует стандартному мужскому размеру ноги 41–44).\nBaina Hosiery Co., Ltd. (百纳袜业有限公司).  \n• Адрес производства (地址): Китай, провинция Гирин (Цзилинь), г. Ляоюань, Зона экономического развития, Индустриальный парк чулочно-носочной промышленности Дунбэй",
+    "Описание": "Хлопок — 76,9%, полиэфирное волокно — 21%, спандекс / эластан — 2,1%.\n• Размер: 26-28cm (соответствует стандартному мужскому размеру ноги 41–44).",
     "ТН ВЭД": "6115969900"
    },
    "imgs": [
@@ -11943,7 +12016,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Носки муж. в рубчик из длинноволокнистого хлопка 5563",
-   "slug": "noski-muzh-v-rubchik-iz-dlinnovoloknistogo-khlopka-5563-b802"
+   "slug": "noski-muzh-v-rubchik-iz-dlinnovoloknistogo-khlopka-5563-b802",
+   "imgSource": "own"
   },
   {
    "id": "b3a1ad6d",
@@ -11990,7 +12064,7 @@ window.PYRA3 = {
     "В единице": "1 пар",
     "EAN-13": "6975960431451",
     "Назначение": "Носки",
-    "Описание": "Вискоза (黏胶) — 35%  \n• Полиамид / Нейлон (锦纶) — 15,4%  \n• Полиэфирное волокно / Полиэстер (聚酯纤维) — 47,6%  \n• Спандекс / Эластан (резинка / 橡胶) — 2%\nYiwu City Yunhao Industry and Trade Co., Ltd., Сделано в Китае / Made in China)",
+    "Описание": "Вискоза — 35% \n• Полиамид / Нейлон — 15,4% \n• Полиэфирное волокно / Полиэстер — 47,6% \n• Спандекс / Эластан — 2%",
     "ТН ВЭД": "6115969900"
    },
    "imgs": [
@@ -12001,7 +12075,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Носки муж. свободна резинка 1451",
-   "slug": "noski-muzh-svobodna-rezinka-1451-25-8-69-8007-2"
+   "slug": "noski-muzh-svobodna-rezinka-1451-25-8-69-8007-2",
+   "imgSource": "own"
   },
   {
    "id": "c77f97ce",
@@ -12048,7 +12123,7 @@ window.PYRA3 = {
     "В единице": "1 пар",
     "EAN-13": "6942492203696",
     "Назначение": "Носки",
-    "Описание": "Хлопок— 71%, полиэфирное волокно — 26%, спандекс / эластан — 3%.\nПроизводитель  Zhuji Youna Knitting Co., Ltd. Китай, провинция Чжэцзян, г. Чжуцзи",
+    "Описание": "Хлопок— 71%, полиэфирное волокно — 26%, спандекс / эластан — 3%.",
     "ТН ВЭД": "6115950000"
    },
    "imgs": [
@@ -12059,7 +12134,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Носки муж. укороченные 3696 ЗИМА",
-   "slug": "noski-muzh-ukorochennye-3696-zima-3696-26-9-13-yn369"
+   "slug": "noski-muzh-ukorochennye-3696-zima-3696-26-9-13-yn369",
+   "imgSource": "own"
   },
   {
    "id": "e001a5af",
@@ -12106,7 +12182,7 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "6975960430836",
     "Назначение": "Носки",
-    "Описание": "Хлопок (棉) — 95,2%  \n• Нейлон / полиамид (锦纶) — 2,8%  \n• Спандекс / эластан (氨纶) — 2%\nYiwu Xiangxi Trading Co., Ltd.)  \n• Адрес производителя: 义乌腊佳电子商务商行 (Yiwu Lajia E-commerce Business)",
+    "Описание": "Хлопок — 95,2% \n• Нейлон / полиамид — 2,8% \n• Спандекс / эластан — 2%",
     "ТН ВЭД": "6115969900"
    },
    "imgs": [
@@ -12117,7 +12193,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Носки муж. Хлопок >95% 0836",
-   "slug": "noski-muzh-khlopok-95-0836-24-9-113-7342-1"
+   "slug": "noski-muzh-khlopok-95-0836-24-9-113-7342-1",
+   "imgSource": "own"
   },
   {
    "id": "5a41878c",
@@ -12172,7 +12249,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Носки мужские Vinconte VN2027 9671",
-   "slug": "noski-muzhskie-vinconte-vn2027-9671"
+   "slug": "noski-muzhskie-vinconte-vn2027-9671",
+   "imgSource": "none"
   },
   {
    "id": "a19cbc3b",
@@ -12227,7 +12305,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Носки мужские Vinconte в полоску VN2204 Ройе 2007",
-   "slug": "noski-muzhskie-vinconte-v-polosku-vn2204-roye-2007"
+   "slug": "noski-muzhskie-vinconte-v-polosku-vn2204-roye-2007",
+   "imgSource": "none"
   },
   {
    "id": "233f25e9",
@@ -12274,7 +12353,7 @@ window.PYRA3 = {
     "В единице": "1 пар",
     "EAN-13": "6977383745894",
     "Назначение": "Носки",
-    "Описание": "86,2% хлопок (棉 86.2%)  \n• 10,6% полиэстер / полиэфирное волокно (聚酯纤维 10.6%)  \n• 3,2% спандекс (氨纶 3.2%)\n( р. 36–41",
+    "Описание": "86,2% хлопок \n• 10,6% полиэстер / полиэфирное волокно \n• 3,2% спандекс\n( р. 36–41",
     "ТН ВЭД": "6115969900"
    },
    "imgs": [
@@ -12285,7 +12364,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Носки НГ жен. махровые с принтом 8904",
-   "slug": "noski-ng-zhen-makhrovye-s-printom-5894-25-8-152"
+   "slug": "noski-ng-zhen-makhrovye-s-printom-5894-25-8-152",
+   "imgSource": "own"
   },
   {
    "id": "487a9c07",
@@ -12332,7 +12412,7 @@ window.PYRA3 = {
     "В единице": "1 пар",
     "EAN-13": "6974974021832",
     "Назначение": "Носки",
-    "Описание": "42,4% полиэстер (聚酯纤维 42.4%), 39,2% хлопок (棉 39.2%), 16,7% нейлон/полиамид (锦纶 16.7%), 1,7% спандекс (氨纶 1.7%)\nазмер: 35–39",
+    "Описание": "42,4% полиэстер, 39,2% хлопок, 16,7% нейлон/полиамид, 1,7% спандекс\nазмер: 35–39",
     "ТН ВЭД": "6115969900"
    },
    "imgs": [
@@ -12343,7 +12423,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Носки НГ жен. фактурной вязки 1832",
-   "slug": "noski-ng-zhen-fakturnoy-vyazki-1832-26-9-91-ym3807"
+   "slug": "noski-ng-zhen-fakturnoy-vyazki-1832-26-9-91-ym3807",
+   "imgSource": "own"
   },
   {
    "id": "daed4e81",
@@ -12390,7 +12471,7 @@ window.PYRA3 = {
     "В единице": "1 пар",
     "EAN-13": "6942492235406",
     "Назначение": "Носки",
-    "Описание": "78% хлопок (棉 78%), 19% полиэстер / полиэфирное волокно (聚酯纤维 19%), 3% спандекс (氨纶 3%)\nПроизводитель и страна: Zhuji Youna Knitting Co., Ltd. (诸暨市柚那针织有限公司), г. Чжуцзи, пров. Чжэцзян, Китай",
+    "Описание": "78% хлопок, 19% полиэстер / полиэфирное волокно, 3% спандекс",
     "ТН ВЭД": "6115969900"
    },
    "imgs": [
@@ -12401,7 +12482,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Носки НГ жен.хлопок в рубчик с декором и бубенчиками 5406",
-   "slug": "noski-ng-zhen-khlopok-v-rubchik-s-dekorom-i-bubenchikami-5406-27-9-89-yn354"
+   "slug": "noski-ng-zhen-khlopok-v-rubchik-s-dekorom-i-bubenchikami-5406-27-9-89-yn354",
+   "imgSource": "own"
   },
   {
    "id": "936232ff",
@@ -12448,7 +12530,7 @@ window.PYRA3 = {
     "В единице": "1 пар",
     "EAN-13": "6937895900020",
     "Назначение": "Носки",
-    "Описание": "80% акрил (Acrylic), 20% полиэстер (Polyester)  \n• Размер: 35–41 (на розовом ярлычке указано SIZE 35-41)",
+    "Описание": "80% акрил (Acrylic), 20% полиэстер (Polyester) \n• Размер: 35–41 (на розовом ярлычке указано SIZE 35-41)",
     "ТН ВЭД": "6115969900"
    },
    "imgs": [
@@ -12459,7 +12541,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Носки НГ утепленные с опушкой 0037",
-   "slug": "noski-ng-uteplennye-s-opushkoy-0020-termopenka"
+   "slug": "noski-ng-uteplennye-s-opushkoy-0020-termopenka",
+   "imgSource": "own"
   },
   {
    "id": "61e9f18b",
@@ -12515,7 +12598,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Носки ЧУНИ жен.короткие с этническим принтом 0529",
-   "slug": "noski-chuni-zhen-korotkie-s-etnicheskim-printom-0529-chuni"
+   "slug": "noski-chuni-zhen-korotkie-s-etnicheskim-printom-0529-chuni",
+   "imgSource": "own"
   },
   {
    "id": "ee583e7a",
@@ -12562,7 +12646,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4680203023400",
     "Назначение": "Праздничные мелочи",
-    "Описание": "1230",
     "ТН ВЭД": "9505109000"
    },
    "imgs": [
@@ -12572,7 +12655,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ободок РОЙЕ Фигурка 1шт",
-   "slug": "obodok-roye-figurka-1-sht-3400"
+   "slug": "obodok-roye-figurka-1-sht-3400",
+   "imgSource": "own"
   },
   {
    "id": "b9f0d738",
@@ -12627,7 +12711,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Орехокол Roye для фундука и грецкого ореха 0071",
-   "slug": "orekhokol-roye-dlya-funduka-i-gretskogo-orekha-0071"
+   "slug": "orekhokol-roye-dlya-funduka-i-gretskogo-orekha-0071",
+   "imgSource": "none"
   },
   {
    "id": "4bde120b",
@@ -12674,7 +12759,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4690390110296",
     "Назначение": "Праздничные мелочи",
-    "Описание": "762 тг",
     "ТН ВЭД": "9505900000"
    },
    "imgs": [
@@ -12685,7 +12769,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Очки фигурные 1501-0581",
-   "slug": "ochki-figurnye-1501-0581"
+   "slug": "ochki-figurnye-1501-0581",
+   "imgSource": "own"
   },
   {
    "id": "77961da4",
@@ -12740,7 +12825,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Пакет Roye полиэтиленовый с рисунком 7606",
-   "slug": "paket-roye-polietilenovyy-s-risunkom-7606"
+   "slug": "paket-roye-polietilenovyy-s-risunkom-7606",
+   "imgSource": "none"
   },
   {
    "id": "e7c95061",
@@ -12795,7 +12881,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Пакет крафт с ручками цвет микс малый 15см*20см*8см",
-   "slug": "paket-kraft-s-ruchkami-tsvet-miks-malyy-15-sm-20-sm-8-sm-p3-upk-005"
+   "slug": "paket-kraft-s-ruchkami-tsvet-miks-malyy-15-sm-20-sm-8-sm-p3-upk-005",
+   "imgSource": "none"
   },
   {
    "id": "e887fd13",
@@ -12850,7 +12937,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Пакет пластиковый матовый 15х20х7см",
-   "slug": "paket-plastikovyy-matovyy-15x20x7-sm-p3-upk-006"
+   "slug": "paket-plastikovyy-matovyy-15x20x7-sm-p3-upk-006",
+   "imgSource": "none"
   },
   {
    "id": "24afe590",
@@ -12905,7 +12993,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Пакет пластиковый матовый 20х25х8см",
-   "slug": "paket-plastikovyy-matovyy-20x25x8-sm-p3-upk-007"
+   "slug": "paket-plastikovyy-matovyy-20x25x8-sm-p3-upk-007",
+   "imgSource": "none"
   },
   {
    "id": "42cf3c67",
@@ -12960,7 +13049,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Пакет пластиковый матовый 32х25х14см",
-   "slug": "paket-plastikovyy-matovyy-32x25x14-sm-p3-upk-008"
+   "slug": "paket-plastikovyy-matovyy-32x25x14-sm-p3-upk-008",
+   "imgSource": "none"
   },
   {
    "id": "78552373",
@@ -13015,7 +13105,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Пакет пластиковый матовый с круглыми ручками 16х19х8см",
-   "slug": "paket-plastikovyy-matovyy-s-kruglymi-ruchkami-16x19x8-sm-p3-upk-009"
+   "slug": "paket-plastikovyy-matovyy-s-kruglymi-ruchkami-16x19x8-sm-p3-upk-009",
+   "imgSource": "none"
   },
   {
    "id": "4a735ae8",
@@ -13076,7 +13167,8 @@ window.PYRA3 = {
     }
    ],
    "nameRaw": "Пакет под бутылку Люкс 36 х 12 х 8.5см",
-   "slug": "paket-pod-butylku-lyuks-36x12x8-5-sm-p3-upk-010"
+   "slug": "paket-pod-butylku-lyuks-36x12x8-5-sm-p3-upk-010",
+   "imgSource": "none"
   },
   {
    "id": "6106c7cb",
@@ -13131,7 +13223,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Пакет под бутылку подарочный 35*17*9см 2JD-257",
-   "slug": "paket-pod-butylku-podarochnyy-35x17x9-sm-2jd-257-p3-upk-011"
+   "slug": "paket-pod-butylku-podarochnyy-35x17x9-sm-2jd-257-p3-upk-011",
+   "imgSource": "none"
   },
   {
    "id": "a5c9ab6e",
@@ -13192,7 +13285,8 @@ window.PYRA3 = {
     }
    ],
    "nameRaw": "Пакет подарочн Веселая затея 42*31*12см картон апликация",
-   "slug": "paket-podarochn-veselaya-zateya-42x31x12-sm-karton-aplikatsiya-p3-upk-012"
+   "slug": "paket-podarochn-veselaya-zateya-42x31x12-sm-karton-aplikatsiya-p3-upk-012",
+   "imgSource": "none"
   },
   {
    "id": "2d109022",
@@ -13247,7 +13341,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Пакет подарочный Искринка 18*24*8 см Маленький",
-   "slug": "paket-podarochnyy-iskrinka-18x24x8-sm-malenkiy-p3-upk-013"
+   "slug": "paket-podarochnyy-iskrinka-18x24x8-sm-malenkiy-p3-upk-013",
+   "imgSource": "none"
   },
   {
    "id": "e9c861bb",
@@ -13302,7 +13397,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Пакет подарочный Искринка 26*32*12см Средний",
-   "slug": "paket-podarochnyy-iskrinka-26x32x12-sm-sredniy-p3-upk-014"
+   "slug": "paket-podarochnyy-iskrinka-26x32x12-sm-sredniy-p3-upk-014",
+   "imgSource": "none"
   },
   {
    "id": "8a615e00",
@@ -13357,7 +13453,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Пакет полиэтиленовый прозрачный 25*42см с ручками 100шт/рул",
-   "slug": "paket-polietilenovyy-prozrachnyy-25x42-sm-s-ruchkami-100-sht-rul-p3-upk-015"
+   "slug": "paket-polietilenovyy-prozrachnyy-25x42-sm-s-ruchkami-100-sht-rul-p3-upk-015",
+   "imgSource": "none"
   },
   {
    "id": "7b7bb5a4",
@@ -13404,7 +13501,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4002911164150",
     "Назначение": "Пакеты и подарочная упаковка",
-    "Описание": "204",
     "ТН ВЭД": "4819400000"
    },
    "imgs": [
@@ -13414,7 +13510,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет РОЙЕ подарочный 23х18х10см",
-   "slug": "paket-roye-podarochnyy-23x18x10-sm-4150"
+   "slug": "paket-roye-podarochnyy-23x18x10-sm-4150",
+   "imgSource": "own"
   },
   {
    "id": "6bc87c65",
@@ -13461,7 +13558,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4002372434403",
     "Назначение": "Пакеты и подарочная упаковка",
-    "Описание": "285",
     "ТН ВЭД": "4819400000"
    },
    "imgs": [
@@ -13471,7 +13567,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет РОЙЕ подарочный 38х28х12см 4403",
-   "slug": "paket-roye-podarochnyy-38x28x12-sm-4403"
+   "slug": "paket-roye-podarochnyy-38x28x12-sm-4403",
+   "imgSource": "own"
   },
   {
    "id": "ff135509",
@@ -13526,7 +13623,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Палочка Веселая затея светящ.15см на шнурке",
-   "slug": "palochka-veselaya-zateya-svetyasch-15-sm-na-shnurke-p3-kuh-005"
+   "slug": "palochka-veselaya-zateya-svetyasch-15-sm-na-shnurke-p3-kuh-005",
+   "imgSource": "none"
   },
   {
    "id": "37392a58",
@@ -13581,7 +13679,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Перчатки для праздника (сеточные)",
-   "slug": "perchatki-dlya-prazdnika-setochnye-p3-kuh-006"
+   "slug": "perchatki-dlya-prazdnika-setochnye-p3-kuh-006",
+   "imgSource": "none"
   },
   {
    "id": "34dd8ce1",
@@ -13636,7 +13735,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Перчатки Лиао 1 пара 3140",
-   "slug": "perchatki-liao-1-para-3140"
+   "slug": "perchatki-liao-1-para-3140",
+   "imgSource": "none"
   },
   {
    "id": "65eb4fda",
@@ -13691,7 +13791,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Подвеска плюшевая Roye Party Зайка в шляпке (с ароматом) Ройе26-13",
-   "slug": "podveska-plyushevaya-roye-party-zayka-v-shlyapke-s-aromatom-roye26-13-p3-ukr-004"
+   "slug": "podveska-plyushevaya-roye-party-zayka-v-shlyapke-s-aromatom-roye26-13-p3-ukr-004",
+   "imgSource": "none"
   },
   {
    "id": "6d783fad",
@@ -13746,7 +13847,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Подвеска плюшевая Roye Party Зайка с бантом(с ароматом) Ройе2612",
-   "slug": "podveska-plyushevaya-roye-party-zayka-s-bantom-s-aromatom-roye2612-p3-ukr-005"
+   "slug": "podveska-plyushevaya-roye-party-zayka-s-bantom-s-aromatom-roye2612-p3-ukr-005",
+   "imgSource": "none"
   },
   {
    "id": "bc274ca8",
@@ -13801,7 +13903,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Подвеска плюшевая Roye Party мишка Мальчишка (с ароматом) Ройе261",
-   "slug": "podveska-plyushevaya-roye-party-mishka-malchishka-s-aromatom-roye261-p3-ukr-006"
+   "slug": "podveska-plyushevaya-roye-party-mishka-malchishka-s-aromatom-roye261-p3-ukr-006",
+   "imgSource": "none"
   },
   {
    "id": "0483b9b6",
@@ -13856,7 +13959,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Полотенце Roye Пештемаль Турецкое банное для хамам,сауны и пляжа 170*100см",
-   "slug": "polotentse-roye-peshtemal-turetskoe-bannoe-dlya-khamam-sauny-i-p3-pol-002"
+   "slug": "polotentse-roye-peshtemal-turetskoe-bannoe-dlya-khamam-sauny-i-p3-pol-002",
+   "imgSource": "none"
   },
   {
    "id": "736c4325",
@@ -13911,7 +14015,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Полумаска праздничная",
-   "slug": "polumaska-prazdnichnaya-p3-mel-003"
+   "slug": "polumaska-prazdnichnaya-p3-mel-003",
+   "imgSource": "none"
   },
   {
    "id": "4d4dd6c9",
@@ -13966,7 +14071,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Рюмка Pasabahce Side стеклянная матовый градиент",
-   "slug": "ryumka-pasabahce-side-steklyannaya-matovyy-gradient-p3-pos-001"
+   "slug": "ryumka-pasabahce-side-steklyannaya-matovyy-gradient-p3-pos-001",
+   "imgSource": "none"
   },
   {
    "id": "6cb6c7d7",
@@ -14021,7 +14127,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Салфетка Green Day микрофибра 30*30см для стекла 5шт",
-   "slug": "salfetka-green-day-mikrofibra-30x30-sm-dlya-stekla-5-sht-p3-sal-002"
+   "slug": "salfetka-green-day-mikrofibra-30x30-sm-dlya-stekla-5-sht-p3-sal-002",
+   "imgSource": "none"
   },
   {
    "id": "b6bb955d",
@@ -14076,7 +14183,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Салфетка Green Day микрофибра 30*40см 3шт",
-   "slug": "salfetka-green-day-mikrofibra-30x40-sm-3-sht-p3-sal-003"
+   "slug": "salfetka-green-day-mikrofibra-30x40-sm-3-sht-p3-sal-003",
+   "imgSource": "none"
   },
   {
    "id": "8b13fe90",
@@ -14131,7 +14239,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Салфетка Green Day микрофибра 40*40см 1шт",
-   "slug": "salfetka-green-day-mikrofibra-40x40-sm-1-sht-p3-sal-004"
+   "slug": "salfetka-green-day-mikrofibra-40x40-sm-1-sht-p3-sal-004",
+   "imgSource": "none"
   },
   {
    "id": "2d1b254a",
@@ -14186,7 +14295,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Салфетки Bouquet Colour Круглые в ассортименте 3 слоя d-32см 12 шт/уп",
-   "slug": "salfetki-bouquet-colour-kruglye-v-assortimente-3-sloya-d-32-sm-12-sht-p3-sal-005"
+   "slug": "salfetki-bouquet-colour-kruglye-v-assortimente-3-sloya-d-32-sm-12-sht-p3-sal-005",
+   "imgSource": "none"
   },
   {
    "id": "ac1dfd54",
@@ -14241,7 +14351,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Салфетки Bouquet Colour Фрукты в ассортименте 3 слоя 33х33см 20шт/уп",
-   "slug": "salfetki-bouquet-colour-frukty-v-assortimente-3-sloya-33x33-sm-20-sht-p3-sal-006"
+   "slug": "salfetki-bouquet-colour-frukty-v-assortimente-3-sloya-33x33-sm-20-sht-p3-sal-006",
+   "imgSource": "none"
   },
   {
    "id": "71f83c84",
@@ -14288,7 +14399,6 @@ window.PYRA3 = {
     "В единице": "20 шт",
     "EAN-13": "4670226255957",
     "Назначение": "Салфетки и расходники",
-    "Описание": "730",
     "ТН ВЭД": "4818300000"
    },
    "imgs": [
@@ -14298,7 +14408,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки РОЙЕ Волшебная овечка 33х33см 20шт/уп 5957",
-   "slug": "salfetki-roye-volshebnaya-ovechka-33x33-sm-20-sht-up-5957"
+   "slug": "salfetki-roye-volshebnaya-ovechka-33x33-sm-20-sht-up-5957",
+   "imgSource": "own"
   },
   {
    "id": "f6435fb4",
@@ -14345,7 +14456,6 @@ window.PYRA3 = {
     "В единице": "20 шт",
     "EAN-13": "4670226251249",
     "Назначение": "Салфетки и расходники",
-    "Описание": "730",
     "ТН ВЭД": "4818300000"
    },
    "imgs": [
@@ -14355,7 +14465,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки РОЙЕ Золотые украшения на зеленом 33х33см 20шт/уп 1249",
-   "slug": "salfetki-roye-zolotye-ukrasheniya-na-zelenom-33x33-sm-20-sht-up-1249"
+   "slug": "salfetki-roye-zolotye-ukrasheniya-na-zelenom-33x33-sm-20-sht-up-1249",
+   "imgSource": "own"
   },
   {
    "id": "1e6004bc",
@@ -14402,7 +14513,6 @@ window.PYRA3 = {
     "В единице": "20 шт",
     "EAN-13": "4670226251232",
     "Назначение": "Салфетки и расходники",
-    "Описание": "730",
     "ТН ВЭД": "4818300000"
    },
    "imgs": [
@@ -14412,7 +14522,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки РОЙЕ Золотые украшения на красном 33х33см 20шт/уп 1232",
-   "slug": "salfetki-roye-zolotye-ukrasheniya-na-krasnom-33x33-sm-20-sht-up-1232"
+   "slug": "salfetki-roye-zolotye-ukrasheniya-na-krasnom-33x33-sm-20-sht-up-1232",
+   "imgSource": "own"
   },
   {
    "id": "afca8f32",
@@ -14459,7 +14570,6 @@ window.PYRA3 = {
     "В единице": "20 шт",
     "EAN-13": "4670226252000",
     "Назначение": "Салфетки и расходники",
-    "Описание": "730",
     "ТН ВЭД": "4818300000"
    },
    "imgs": [
@@ -14469,7 +14579,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки РОЙЕ Новогоднее представление 33х33см 20шт/уп 2000",
-   "slug": "salfetki-roye-novogodnee-predstavlenie-33x33-sm-20-sht-up-2000"
+   "slug": "salfetki-roye-novogodnee-predstavlenie-33x33-sm-20-sht-up-2000",
+   "imgSource": "own"
   },
   {
    "id": "791648e6",
@@ -14516,7 +14627,6 @@ window.PYRA3 = {
     "В единице": "20 шт",
     "EAN-13": "4610122570853",
     "Назначение": "Салфетки и расходники",
-    "Описание": "730",
     "ТН ВЭД": "4818300000"
    },
    "imgs": [
@@ -14526,7 +14636,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки РОЙЕ Три красных шара 33х33см 20шт/уп 0853",
-   "slug": "salfetki-roye-tri-krasnykh-shara-33x33-sm-20-sht-up-0853"
+   "slug": "salfetki-roye-tri-krasnykh-shara-33x33-sm-20-sht-up-0853",
+   "imgSource": "own"
   },
   {
    "id": "55fd3ed1",
@@ -14573,7 +14684,6 @@ window.PYRA3 = {
     "В единице": "20 шт",
     "EAN-13": "4610122574929",
     "Назначение": "Салфетки и расходники",
-    "Описание": "730",
     "ТН ВЭД": "4818300000"
    },
    "imgs": [
@@ -14583,7 +14693,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки РОЙЕ Чудесная елочка 33х33см 20шт/уп 4929",
-   "slug": "salfetki-roye-chudesnaya-elochka-33x33-sm-20-sht-up-4929"
+   "slug": "salfetki-roye-chudesnaya-elochka-33x33-sm-20-sht-up-4929",
+   "imgSource": "own"
   },
   {
    "id": "efe216ee",
@@ -14644,7 +14755,8 @@ window.PYRA3 = {
     }
    ],
    "nameRaw": "Свеча античная витая белая",
-   "slug": "svecha-antichnaya-vitaya-belaya-p3-stl-001"
+   "slug": "svecha-antichnaya-vitaya-belaya-p3-stl-001",
+   "imgSource": "none"
   },
   {
    "id": "bd208438",
@@ -14699,7 +14811,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Свеча для торта Весёлая затея Цифра \"2\" 1 шт",
-   "slug": "svecha-dlya-torta-veselaya-zateya-tsifra-2-1-sht-p3-stl-002"
+   "slug": "svecha-dlya-torta-veselaya-zateya-tsifra-2-1-sht-p3-stl-002",
+   "imgSource": "none"
   },
   {
    "id": "db885ed8",
@@ -14754,7 +14867,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Свеча для торта Веселая Затея Цифра \"5\" Золотая 8см бл/у",
-   "slug": "svecha-dlya-torta-veselaya-zateya-tsifra-5-zolotaya-8-sm-bl-u-p3-stl-003"
+   "slug": "svecha-dlya-torta-veselaya-zateya-tsifra-5-zolotaya-8-sm-bl-u-p3-stl-003",
+   "imgSource": "none"
   },
   {
    "id": "1d1a175a",
@@ -14809,7 +14923,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Свеча для торта Веселая Затея Цифра \"7\" Золотая 8см бл/у",
-   "slug": "svecha-dlya-torta-veselaya-zateya-tsifra-7-zolotaya-8-sm-bl-u-p3-stl-004"
+   "slug": "svecha-dlya-torta-veselaya-zateya-tsifra-7-zolotaya-8-sm-bl-u-p3-stl-004",
+   "imgSource": "none"
   },
   {
    "id": "6bfeaea2",
@@ -14856,7 +14971,6 @@ window.PYRA3 = {
     "В единице": "6 шт",
     "EAN-13": "5558111777243",
     "Назначение": "Праздничный стол",
-    "Описание": "360 тг",
     "ТН ВЭД": "9505900000"
    },
    "imgs": [
@@ -14866,7 +14980,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Свечи бенгальские 6 шт",
-   "slug": "svechi-bengalskie-6-sht-7243"
+   "slug": "svechi-bengalskie-6-sht-7243",
+   "imgSource": "own"
   },
   {
    "id": "ebdeab42",
@@ -14921,7 +15036,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Свечи для торта с подстав Весёлая затея 8,5см 12шт. 1502-0182",
-   "slug": "svechi-dlya-torta-s-podstav-veselaya-zateya-8-5-sm-12-sht-1502"
+   "slug": "svechi-dlya-torta-s-podstav-veselaya-zateya-8-5-sm-12-sht-1502",
+   "imgSource": "none"
   },
   {
    "id": "132b0479",
@@ -14976,7 +15092,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Свечи для торта с подстав. Весёлая затея 5см 20шт./А 1502-0180",
-   "slug": "svechi-dlya-torta-s-podstav-veselaya-zateya-5-sm-20-sht-a-1502-132b"
+   "slug": "svechi-dlya-torta-s-podstav-veselaya-zateya-5-sm-20-sht-a-1502-132b",
+   "imgSource": "none"
   },
   {
    "id": "b8fe0f3d",
@@ -15031,7 +15148,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Свечи Искринка столовые 3шт/уп",
-   "slug": "svechi-iskrinka-stolovye-3-sht-up-p3-stl-005"
+   "slug": "svechi-iskrinka-stolovye-3-sht-up-p3-stl-005",
+   "imgSource": "none"
   },
   {
    "id": "c3137395",
@@ -15078,7 +15196,6 @@ window.PYRA3 = {
     "В единице": "4 шт",
     "EAN-13": "6851416021318",
     "Назначение": "Праздничный стол",
-    "Описание": "2100",
     "ТН ВЭД": "3406000000"
    },
    "imgs": [
@@ -15088,7 +15205,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Свечи РОЙЕ белые 24см 4шт/уп 1318",
-   "slug": "svechi-roye-belye-24-sm-4-sht-up-1318"
+   "slug": "svechi-roye-belye-24-sm-4-sht-up-1318",
+   "imgSource": "own"
   },
   {
    "id": "d603dab3",
@@ -15135,7 +15253,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "6851416021325",
     "Назначение": "Праздничный стол",
-    "Описание": "442",
     "ТН ВЭД": "3406000000"
    },
    "imgs": [
@@ -15145,7 +15262,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Свечи РОЙЕ золотые 25см 1325",
-   "slug": "svechi-roye-zolotye-25-sm-1325"
+   "slug": "svechi-roye-zolotye-25-sm-1325",
+   "imgSource": "own"
   },
   {
    "id": "82429196",
@@ -15192,7 +15310,6 @@ window.PYRA3 = {
     "В единице": "4 шт",
     "EAN-13": "6851416021332",
     "Назначение": "Праздничный стол",
-    "Описание": "2100",
     "ТН ВЭД": "3406000000"
    },
    "imgs": [
@@ -15202,7 +15319,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Свечи РОЙЕ красные 24см 4шт/уп 1332",
-   "slug": "svechi-roye-krasnye-24-sm-4-sht-up-1332"
+   "slug": "svechi-roye-krasnye-24-sm-4-sht-up-1332",
+   "imgSource": "own"
   },
   {
    "id": "6d54c93f",
@@ -15249,7 +15367,6 @@ window.PYRA3 = {
     "В единице": "1 шт",
     "EAN-13": "4606021101946",
     "Назначение": "Праздничный стол",
-    "Описание": "442",
     "ТН ВЭД": "3406000000"
    },
    "imgs": [
@@ -15259,7 +15376,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Свечи РОЙЕ красные 25см 1946 442",
-   "slug": "svechi-roye-krasnye-25-sm-1946-442-1946"
+   "slug": "svechi-roye-krasnye-25-sm-1946-442-1946",
+   "imgSource": "own"
   },
   {
    "id": "80138775",
@@ -15314,7 +15432,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Свечи электронные большие 2шт",
-   "slug": "svechi-elektronnye-bolshie-2-sht-p3-stl-006"
+   "slug": "svechi-elektronnye-bolshie-2-sht-p3-stl-006",
+   "imgSource": "none"
   },
   {
    "id": "4ac8fc40",
@@ -15369,7 +15488,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Свечи электронные маленькие 2шт",
-   "slug": "svechi-elektronnye-malenkie-2-sht-p3-stl-007"
+   "slug": "svechi-elektronnye-malenkie-2-sht-p3-stl-007",
+   "imgSource": "none"
   },
   {
    "id": "b47c25a8",
@@ -15424,7 +15544,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "СКАКАЛКА СПОРТМ С ДЕРЕВЯННЫМИ РУЧКАМИ 407",
-   "slug": "skakalka-sportivnaya-s-derevyannymi-ruchkami-p3-gen-003"
+   "slug": "skakalka-sportivnaya-s-derevyannymi-ruchkami-p3-gen-003",
+   "imgSource": "none"
   },
   {
    "id": "48620d16",
@@ -15479,7 +15600,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "СКАКАЛКА СПОРТМ С МЯГКИМИ РУЧКАМИ 2113 В АС",
-   "slug": "skakalka-sportivnaya-s-myagkimi-ruchkami-2113"
+   "slug": "skakalka-sportivnaya-s-myagkimi-ruchkami-2113",
+   "imgSource": "none"
   },
   {
    "id": "2f3ad535",
@@ -15534,7 +15656,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Скатерть Весёлая затея празднечная 1 шт",
-   "slug": "skatert-veselaya-zateya-prazdnechnaya-1-sht-p3-stl-008"
+   "slug": "skatert-veselaya-zateya-prazdnechnaya-1-sht-p3-stl-008",
+   "imgSource": "none"
   },
   {
    "id": "f36df842",
@@ -15589,7 +15712,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Следики Vinconte 36-40 CL021 Ройе6532",
-   "slug": "slediki-vinconte-36-40-cl021-roye6532-p3-sld-001"
+   "slug": "slediki-vinconte-36-40-cl021-roye6532-p3-sld-001",
+   "imgSource": "none"
   },
   {
    "id": "b7a32a7b",
@@ -15644,7 +15768,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Следики Vinconte 36-40 VN2020 Ройе7472",
-   "slug": "slediki-vinconte-36-40-vn2020-roye7472-p3-sld-002"
+   "slug": "slediki-vinconte-36-40-vn2020-roye7472-p3-sld-002",
+   "imgSource": "none"
   },
   {
    "id": "9c7e9329",
@@ -15699,7 +15824,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Следики женские Vinconte с силиконовым фиксатором цвет в асс. (классические)",
-   "slug": "slediki-zhenskie-vinconte-s-silikonovym-fiksatorom-tsvet-v-p3-sld-003"
+   "slug": "slediki-zhenskie-vinconte-s-silikonovym-fiksatorom-tsvet-v-p3-sld-003",
+   "imgSource": "none"
   },
   {
    "id": "a233e8a4",
@@ -15754,7 +15880,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Стакан Roye Enjoi крафт картон 8 шт",
-   "slug": "stakan-roye-enjoi-kraft-karton-8-sht-p3-pos-002"
+   "slug": "stakan-roye-enjoi-kraft-karton-8-sht-p3-pos-002",
+   "imgSource": "none"
   },
   {
    "id": "3662f25d",
@@ -15809,7 +15936,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Стакан Искринка картоный 250гр с крышкой",
-   "slug": "stakan-iskrinka-kartonyy-250gr-s-kryshkoy-p3-pos-003"
+   "slug": "stakan-iskrinka-kartonyy-250gr-s-kryshkoy-p3-pos-003",
+   "imgSource": "none"
   },
   {
    "id": "6cd48ce5",
@@ -15864,7 +15992,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Стакан Искринка картоный 250гр с крышкой 5шт/уп",
-   "slug": "stakan-iskrinka-kartonyy-250gr-s-kryshkoy-5-sht-up-p3-pos-004"
+   "slug": "stakan-iskrinka-kartonyy-250gr-s-kryshkoy-5-sht-up-p3-pos-004",
+   "imgSource": "none"
   },
   {
    "id": "8219ef11",
@@ -15919,7 +16048,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Стакан Искринка картоный 330гр с крышкой",
-   "slug": "stakan-iskrinka-kartonyy-330gr-s-kryshkoy-p3-pos-005"
+   "slug": "stakan-iskrinka-kartonyy-330gr-s-kryshkoy-p3-pos-005",
+   "imgSource": "none"
   },
   {
    "id": "d2a567a1",
@@ -15974,7 +16104,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Стакан празд-ый 8шт.Веселая затея 1 упак",
-   "slug": "stakan-prazd-yy-8-sht-veselaya-zateya-1-upak-p3-pos-006"
+   "slug": "stakan-prazd-yy-8-sht-veselaya-zateya-1-upak-p3-pos-006",
+   "imgSource": "none"
   },
   {
    "id": "5178ec92",
@@ -16029,7 +16160,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Сумка Roye Тоут золото 3070",
-   "slug": "sumka-roye-tout-zoloto-3070"
+   "slug": "sumka-roye-tout-zoloto-3070",
+   "imgSource": "none"
   },
   {
    "id": "8cb118f4",
@@ -16084,7 +16216,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Сумка Roye Тоут пудра 3063",
-   "slug": "sumka-roye-tout-pudra-3063"
+   "slug": "sumka-roye-tout-pudra-3063",
+   "imgSource": "none"
   },
   {
    "id": "358bce14",
@@ -16139,7 +16272,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Сумка Roye Тоут серебро 3100",
-   "slug": "sumka-roye-tout-serebro-3100"
+   "slug": "sumka-roye-tout-serebro-3100",
+   "imgSource": "none"
   },
   {
    "id": "72ef938a",
@@ -16194,7 +16328,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Сумка Roye Тоут черная 3087",
-   "slug": "sumka-roye-tout-chernaya-3087"
+   "slug": "sumka-roye-tout-chernaya-3087",
+   "imgSource": "none"
   },
   {
    "id": "e1b6038c",
@@ -16249,7 +16384,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Тарелка Roye красная 17см 10 шт/уп 7469",
-   "slug": "tarelka-roye-krasnaya-17-sm-10-sht-up-7469"
+   "slug": "tarelka-roye-krasnaya-17-sm-10-sht-up-7469",
+   "imgSource": "none"
   },
   {
    "id": "1b2e2d7e",
@@ -16304,7 +16440,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Тарелка Roye праздничная жёлтая 17см 10шт",
-   "slug": "tarelka-roye-prazdnichnaya-zheltaya-17-sm-10-sht-p3-stl-009"
+   "slug": "tarelka-roye-prazdnichnaya-zheltaya-17-sm-10-sht-p3-stl-009",
+   "imgSource": "none"
   },
   {
    "id": "53a0bdec",
@@ -16359,7 +16496,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Тарелка Искринка десертная белая 10шт/уп d-170мм",
-   "slug": "tarelka-iskrinka-desertnaya-belaya-10-sht-up-d-170-mm-p3-stl-010"
+   "slug": "tarelka-iskrinka-desertnaya-belaya-10-sht-up-d-170-mm-p3-stl-010",
+   "imgSource": "none"
   },
   {
    "id": "d2bdabe1",
@@ -16425,7 +16563,8 @@ window.PYRA3 = {
     }
    ],
    "nameRaw": "Тарелка Крафт Roye 17см 10шт",
-   "slug": "tarelka-kraft-roye-17-sm-10-sht-p3-stl-011"
+   "slug": "tarelka-kraft-roye-17-sm-10-sht-p3-stl-011",
+   "imgSource": "none"
   },
   {
    "id": "f949ee95",
@@ -16486,7 +16625,8 @@ window.PYRA3 = {
     }
    ],
    "nameRaw": "Тарелка Крафт Roye 23см 100шт",
-   "slug": "tarelka-kraft-roye-23-sm-100-sht-p3-stl-012"
+   "slug": "tarelka-kraft-roye-23-sm-100-sht-p3-stl-012",
+   "imgSource": "none"
   },
   {
    "id": "ccc00040",
@@ -16541,7 +16681,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Трубочки Roye для Bubble Tea 20шт",
-   "slug": "trubochki-roye-dlya-bubble-tea-20-sht-p3-pos-007"
+   "slug": "trubochki-roye-dlya-bubble-tea-20-sht-p3-pos-007",
+   "imgSource": "none"
   },
   {
    "id": "4469345e",
@@ -16596,7 +16737,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Трубочки Искринка Джамбо",
-   "slug": "trubochki-iskrinka-dzhambo-p3-pos-008"
+   "slug": "trubochki-iskrinka-dzhambo-p3-pos-008",
+   "imgSource": "none"
   },
   {
    "id": "6e4095c9",
@@ -16651,7 +16793,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Трубочки Искринка разноцветные",
-   "slug": "trubochki-iskrinka-raznotsvetnye-p3-pos-009"
+   "slug": "trubochki-iskrinka-raznotsvetnye-p3-pos-009",
+   "imgSource": "none"
   },
   {
    "id": "5af17045",
@@ -16706,7 +16849,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Трубочки Искринка Соломинка 25шт/уп ф8680",
-   "slug": "trubochki-iskrinka-solominka-25-sht-up-f8680-p3-pos-010"
+   "slug": "trubochki-iskrinka-solominka-25-sht-up-f8680-p3-pos-010",
+   "imgSource": "none"
   },
   {
    "id": "4fa44a80",
@@ -16761,7 +16905,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Удлинитель SVC 3м",
-   "slug": "udlinitel-svc-3-m-p3-elc-001"
+   "slug": "udlinitel-svc-3-m-p3-elc-001",
+   "imgSource": "none"
   },
   {
    "id": "f1d2eb51",
@@ -16816,7 +16961,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Удлинитель SVC 5м",
-   "slug": "udlinitel-svc-5-m-p3-elc-002"
+   "slug": "udlinitel-svc-5-m-p3-elc-002",
+   "imgSource": "none"
   },
   {
    "id": "7671d31a",
@@ -16871,7 +17017,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Указка телескопическая Пикми палочка Maxi",
-   "slug": "ukazka-teleskopicheskaya-pikmi-palochka-maxi-p3-gen-004"
+   "slug": "ukazka-teleskopicheskaya-pikmi-palochka-maxi-p3-gen-004",
+   "imgSource": "none"
   },
   {
    "id": "594076c4",
@@ -16926,7 +17073,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Указка телескопическая Пикми палочка Mini",
-   "slug": "ukazka-teleskopicheskaya-pikmi-palochka-mini-p3-gen-005"
+   "slug": "ukazka-teleskopicheskaya-pikmi-palochka-mini-p3-gen-005",
+   "imgSource": "none"
   },
   {
    "id": "7c0b4b71",
@@ -16981,7 +17129,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Украшение для новогоднего интерьера Снеговики",
-   "slug": "ukrashenie-dlya-novogodnego-interera-snegoviki-p3-ukr-007"
+   "slug": "ukrashenie-dlya-novogodnego-interera-snegoviki-p3-ukr-007",
+   "imgSource": "none"
   },
   {
    "id": "78cac98e",
@@ -17036,7 +17185,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Украшение новогоднее Roye Бусы на ёлку",
-   "slug": "ukrashenie-novogodnee-roye-busy-na-elku-p3-ukr-008"
+   "slug": "ukrashenie-novogodnee-roye-busy-na-elku-p3-ukr-008",
+   "imgSource": "none"
   },
   {
    "id": "4b144b52",
@@ -17091,7 +17241,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Устройство зарядное Roye Power bank 10000 мАч портативное 6840",
-   "slug": "ustroystvo-zaryadnoe-roye-power-bank-10000-mach-portativnoe-10000"
+   "slug": "ustroystvo-zaryadnoe-roye-power-bank-10000-mach-portativnoe-10000",
+   "imgSource": "none"
   },
   {
    "id": "87344c98",
@@ -17146,7 +17297,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Фейерверк 10 см д/торта 6шт разноцветные",
-   "slug": "feyerverk-10-sm-d-torta-6-sht-raznotsvetnye-p3-stl-013"
+   "slug": "feyerverk-10-sm-d-torta-6-sht-raznotsvetnye-p3-stl-013",
+   "imgSource": "none"
   },
   {
    "id": "b3ba6a6c",
@@ -17201,7 +17353,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Фейерверк 15см д/торта 6шт разноцветные",
-   "slug": "feyerverk-15-sm-d-torta-6-sht-raznotsvetnye-p3-stl-014"
+   "slug": "feyerverk-15-sm-d-torta-6-sht-raznotsvetnye-p3-stl-014",
+   "imgSource": "none"
   },
   {
    "id": "d497e481",
@@ -17256,7 +17409,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Фейерверк 20см Искринка празд.для торта 6шт",
-   "slug": "feyerverk-20-sm-iskrinka-prazd-dlya-torta-6-sht-p3-stl-015"
+   "slug": "feyerverk-20-sm-iskrinka-prazd-dlya-torta-6-sht-p3-stl-015",
+   "imgSource": "none"
   },
   {
    "id": "8f4a319d",
@@ -17311,7 +17465,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Фейерверк 25 см д/торта 6шт разноцветные",
-   "slug": "feyerverk-25-sm-d-torta-6-sht-raznotsvetnye-p3-stl-016"
+   "slug": "feyerverk-25-sm-d-torta-6-sht-raznotsvetnye-p3-stl-016",
+   "imgSource": "none"
   },
   {
    "id": "2df07a91",
@@ -17366,7 +17521,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Фейерверк 25см Искринка 6шт золот",
-   "slug": "feyerverk-25-sm-iskrinka-6-sht-zolot-p3-stl-017"
+   "slug": "feyerverk-25-sm-iskrinka-6-sht-zolot-p3-stl-017",
+   "imgSource": "none"
   },
   {
    "id": "6f2ea6e5",
@@ -17421,7 +17577,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Фильтр сетевой USB Roye",
-   "slug": "filtr-setevoy-usb-roye-p3-elc-003"
+   "slug": "filtr-setevoy-usb-roye-p3-elc-003",
+   "imgSource": "none"
   },
   {
    "id": "64bf41ff",
@@ -17476,7 +17633,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Формы для выпечки Kitchen пергамент D-16 см",
-   "slug": "formy-dlya-vypechki-kitchen-pergament-d-16-sm-p3-kuh-007"
+   "slug": "formy-dlya-vypechki-kitchen-pergament-d-16-sm-p3-kuh-007",
+   "imgSource": "none"
   },
   {
    "id": "7490f43d",
@@ -17531,7 +17689,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Футляр для зубной щеток",
-   "slug": "futlyar-dlya-zubnoy-schetok-p3-ubr-001"
+   "slug": "futlyar-dlya-zubnoy-schetok-p3-ubr-001",
+   "imgSource": "none"
   },
   {
    "id": "ca912a80",
@@ -17586,7 +17745,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Шампуры деревян Веселая затея бамбуковые 25см 200шт",
-   "slug": "shampury-derevyan-veselaya-zateya-bambukovye-25-sm-200-sht-p3-kuh-008"
+   "slug": "shampury-derevyan-veselaya-zateya-bambukovye-25-sm-200-sht-p3-kuh-008",
+   "imgSource": "none"
   },
   {
    "id": "e47b80a1",
@@ -17641,7 +17801,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Шапка для бани Roye Классика 6012",
-   "slug": "shapka-dlya-bani-roye-klassika-6012"
+   "slug": "shapka-dlya-bani-roye-klassika-6012",
+   "imgSource": "none"
   },
   {
    "id": "69a373b9",
@@ -17696,7 +17857,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Шарики Roye силиконовые для стирки 4шт",
-   "slug": "shariki-roye-silikonovye-dlya-stirki-4-sht-p3-uhd-005"
+   "slug": "shariki-roye-silikonovye-dlya-stirki-4-sht-p3-uhd-005",
+   "imgSource": "none"
   },
   {
    "id": "e10d4f8b",
@@ -17751,7 +17913,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Шпатель Kitchen силиконовый",
-   "slug": "shpatel-kitchen-silikonovyy-p3-kuh-009"
+   "slug": "shpatel-kitchen-silikonovyy-p3-kuh-009",
+   "imgSource": "none"
   },
   {
    "id": "376720cf",
@@ -17806,7 +17969,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Штопор металический 2871",
-   "slug": "shtopor-metalicheskiy-2871"
+   "slug": "shtopor-metalicheskiy-2871",
+   "imgSource": "none"
   },
   {
    "id": "b34318fc",
@@ -17861,7 +18025,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Щетка Roye для сухого массажа мини 2236",
-   "slug": "schetka-roye-dlya-sukhogo-massazha-mini-2236"
+   "slug": "schetka-roye-dlya-sukhogo-massazha-mini-2236",
+   "imgSource": "none"
   },
   {
    "id": "c4146f07",
@@ -17917,7 +18082,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Щётка для мытья посуды с дозатором",
-   "slug": "schetka-dlya-mytya-posudy-s-dozatorom-0224"
+   "slug": "schetka-dlya-mytya-posudy-s-dozatorom-0224",
+   "imgSource": "own"
   },
   {
    "id": "cb66c135",
@@ -17973,7 +18139,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Щётка для уборки",
-   "slug": "schetka-dlya-uborki-1894"
+   "slug": "schetka-dlya-uborki-1894",
+   "imgSource": "own"
   },
   {
    "id": "66fcdac1",
@@ -18028,7 +18195,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Щетка для уборки пыли",
-   "slug": "schetka-dlya-uborki-pyli-p3-ubr-002"
+   "slug": "schetka-dlya-uborki-pyli-p3-ubr-002",
+   "imgSource": "none"
   },
   {
    "id": "y65630",
@@ -18087,7 +18255,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Соусница с совмещенной крышкой, прозрачная, 50 мл",
-   "slug": "sousnitsa-s-sovmeschennoy-kryshkoy-prozrachnaya-50-ml-2301111"
+   "slug": "sousnitsa-s-sovmeschennoy-kryshkoy-prozrachnaya-50-ml-2301111",
+   "imgSource": "yans"
   },
   {
    "id": "y68769",
@@ -18142,7 +18311,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к контейнеру 179*133 мм, Cyclyс",
-   "slug": "kryshka-k-konteyneru-179x133-mm-cyclyc-2103811"
+   "slug": "kryshka-k-konteyneru-179x133-mm-cyclyc-2103811",
+   "imgSource": "yans"
   },
   {
    "id": "y65638",
@@ -18198,7 +18368,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к контейнеру К144, 350, 500 и 750 мл, Cyclyc",
-   "slug": "kryshka-k-konteyneru-k144-350-500-i-750-ml-cyclyc-2111805"
+   "slug": "kryshka-k-konteyneru-k144-350-500-i-750-ml-cyclyc-2111805",
+   "imgSource": "yans"
   },
   {
    "id": "y50659",
@@ -18256,7 +18427,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Уголок для бургера, крафт, 140*140 мм",
-   "slug": "ugolok-dlya-burgera-kraft-140x140-mm-3703002"
+   "slug": "ugolok-dlya-burgera-kraft-140x140-mm-3703002",
+   "imgSource": "yans"
   },
   {
    "id": "y76982",
@@ -18311,7 +18483,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка для крафт салатника 500, 750 и 1000 мл",
-   "slug": "kryshka-dlya-kraft-salatnika-500-750-i-1000-ml-3342404"
+   "slug": "kryshka-dlya-kraft-salatnika-500-750-i-1000-ml-3342404",
+   "imgSource": "yans"
   },
   {
    "id": "y65632",
@@ -18370,7 +18543,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер суповой К144, 500 мл, черный, Cyclyc",
-   "slug": "konteyner-supovoy-k144-500-ml-chernyy-cyclyc-2111615"
+   "slug": "konteyner-supovoy-k144-500-ml-chernyy-cyclyc-2111615",
+   "imgSource": "yans"
   },
   {
    "id": "y68768",
@@ -18427,7 +18601,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер 1000 мл, 179*132*61,9 мм, черный, Cyclyc",
-   "slug": "konteyner-1000-ml-179x132x61-9-mm-chernyy-cyclyc-2103511"
+   "slug": "konteyner-1000-ml-179x132x61-9-mm-chernyy-cyclyc-2103511",
+   "imgSource": "yans"
   },
   {
    "id": "y97239",
@@ -18484,7 +18659,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка для крафт салатницы Pure craft, для 900/1300 мл, прозрачная",
-   "slug": "kryshka-dlya-kraft-salatnitsy-pure-craft-dlya-900-1300-ml-prozrachnaya-3342701"
+   "slug": "kryshka-dlya-kraft-salatnitsy-pure-craft-dlya-900-1300-ml-prozrachnaya-3342701",
+   "imgSource": "yans"
   },
   {
    "id": "y85807",
@@ -18543,7 +18719,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салатник OpSalad без крышки, 500 мл, DoEco",
-   "slug": "salatnik-opsalad-bez-kryshki-500-ml-doeco-3301608"
+   "slug": "salatnik-opsalad-bez-kryshki-500-ml-doeco-3301608",
+   "imgSource": "yans"
   },
   {
    "id": "y85812",
@@ -18599,7 +18776,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка для салатника OpSalad 800 мл, ПЭТ, DoEco",
-   "slug": "kryshka-dlya-salatnika-opsalad-800-ml-pet-doeco-3301713"
+   "slug": "kryshka-dlya-salatnika-opsalad-800-ml-pet-doeco-3301713",
+   "imgSource": "yans"
   },
   {
    "id": "y85808",
@@ -18658,7 +18836,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салатник OpSalad без крышки, 800 мл, DoEco",
-   "slug": "salatnik-opsalad-bez-kryshki-800-ml-doeco-3301712"
+   "slug": "salatnik-opsalad-bez-kryshki-800-ml-doeco-3301712",
+   "imgSource": "yans"
   },
   {
    "id": "y20317",
@@ -18713,7 +18892,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к контейнеру 186*132 мм, прозрачная",
-   "slug": "kryshka-k-konteyneru-186x132-mm-prozrachnaya-2103802"
+   "slug": "kryshka-k-konteyneru-186x132-mm-prozrachnaya-2103802",
+   "imgSource": "yans"
   },
   {
    "id": "y74326",
@@ -18772,7 +18952,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к контейнеру К115К, прозрачная",
-   "slug": "kryshka-k-konteyneru-k115k-prozrachnaya-2111503"
+   "slug": "kryshka-k-konteyneru-k115k-prozrachnaya-2111503",
+   "imgSource": "yans"
   },
   {
    "id": "y65633",
@@ -18831,7 +19012,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер суповой К144, 750 мл, черный",
-   "slug": "konteyner-supovoy-k144-750-ml-chernyy-2111703"
+   "slug": "konteyner-supovoy-k144-750-ml-chernyy-2111703",
+   "imgSource": "yans"
   },
   {
    "id": "y66468",
@@ -18892,7 +19074,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер для салатов Pure craft, 750 мл, без крышки",
-   "slug": "konteyner-dlya-salatov-pure-craft-750-ml-bez-kryshki-3342201"
+   "slug": "konteyner-dlya-salatov-pure-craft-750-ml-bez-kryshki-3342201",
+   "imgSource": "yans"
   },
   {
    "id": "y61346",
@@ -18952,7 +19135,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер алюминиевый С220, 1000 мл, 212*160*51 мм, Lamina",
-   "slug": "konteyner-alyuminievyy-s220-1000-ml-212x160x51-mm-lamina-2907601"
+   "slug": "konteyner-alyuminievyy-s220-1000-ml-212x160x51-mm-lamina-2907601",
+   "imgSource": "yans"
   },
   {
    "id": "y68766",
@@ -19009,7 +19193,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер 750 мл, 179*132*51,8 мм, черный, Cyclyc",
-   "slug": "konteyner-750-ml-179x132x51-8-mm-chernyy-cyclyc-2103311"
+   "slug": "konteyner-750-ml-179x132x51-8-mm-chernyy-cyclyc-2103311",
+   "imgSource": "yans"
   },
   {
    "id": "y86291",
@@ -19064,7 +19249,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка для салатника OpSalad 500 мл, ПЭТ, DoEco",
-   "slug": "kryshka-dlya-salatnika-opsalad-500-ml-pet-doeco-33016091"
+   "slug": "kryshka-dlya-salatnika-opsalad-500-ml-pet-doeco-33016091",
+   "imgSource": "yans"
   },
   {
    "id": "y68531",
@@ -19123,7 +19309,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер РК-15, 1450 мл, прозрачный",
-   "slug": "konteyner-rk-15-1450-ml-prozrachnyy-2108147"
+   "slug": "konteyner-rk-15-1450-ml-prozrachnyy-2108147",
+   "imgSource": "yans"
   },
   {
    "id": "y61351",
@@ -19180,7 +19367,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к алюм. контейнеру С220, 206*154 мм, Lamina",
-   "slug": "kryshka-k-alyum-konteyneru-s220-206x154-mm-lamina-2907701"
+   "slug": "kryshka-k-alyum-konteyneru-s220-206x154-mm-lamina-2907701",
+   "imgSource": "yans"
   },
   {
    "id": "y106099",
@@ -19240,7 +19428,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Упаковка для салатов Pure craft, 900 мл, без крышки",
-   "slug": "upakovka-dlya-salatov-pure-craft-900-ml-bez-kryshki-art-3342501-3342501"
+   "slug": "upakovka-dlya-salatov-pure-craft-900-ml-bez-kryshki-art-3342501-3342501",
+   "imgSource": "yans"
   },
   {
    "id": "y85809",
@@ -19299,7 +19488,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салатник OpSalad без крышки, 400 мл, DoEco",
-   "slug": "salatnik-opsalad-bez-kryshki-400-ml-doeco-3301517"
+   "slug": "salatnik-opsalad-bez-kryshki-400-ml-doeco-3301517",
+   "imgSource": "yans"
   },
   {
    "id": "y61345",
@@ -19359,7 +19549,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер алюминиевый С214, 780 мл, 214*149*50 мм, Lamina",
-   "slug": "konteyner-alyuminievyy-s214-780-ml-214x149x50-mm-lamina-2907401"
+   "slug": "konteyner-alyuminievyy-s214-780-ml-214x149x50-mm-lamina-2907401",
+   "imgSource": "yans"
   },
   {
    "id": "y61310",
@@ -19419,7 +19610,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер алюминиевый, 865 мл, 216*118*59 мм, Lamina",
-   "slug": "konteyner-alyuminievyy-865-ml-216x118x59-mm-lamina-2900502"
+   "slug": "konteyner-alyuminievyy-865-ml-216x118x59-mm-lamina-2900502",
+   "imgSource": "yans"
   },
   {
    "id": "y19415",
@@ -19479,7 +19671,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка для С-12, ПЭТ",
-   "slug": "kryshka-dlya-s-12-pet-2105704"
+   "slug": "kryshka-dlya-s-12-pet-2105704",
+   "imgSource": "yans"
   },
   {
    "id": "y61313",
@@ -19536,7 +19729,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к алюм. контейнеру 865 мл, 210*112 мм, Lamina",
-   "slug": "kryshka-k-alyum-konteyneru-865-ml-210x112-mm-lamina-2900602"
+   "slug": "kryshka-k-alyum-konteyneru-865-ml-210x112-mm-lamina-2900602",
+   "imgSource": "yans"
   },
   {
    "id": "y104665",
@@ -19596,7 +19790,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер овальный для салатов РКС-250, прозрачный",
-   "slug": "konteyner-ovalnyy-dlya-salatov-rks-250-prozrachnyy-2108713"
+   "slug": "konteyner-ovalnyy-dlya-salatov-rks-250-prozrachnyy-2108713",
+   "imgSource": "yans"
   },
   {
    "id": "y64082",
@@ -19656,7 +19851,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Соусница с совмещенной крышкой, прозрачная, 80 мл",
-   "slug": "sousnitsa-s-sovmeschennoy-kryshkoy-prozrachnaya-80-ml-2301206"
+   "slug": "sousnitsa-s-sovmeschennoy-kryshkoy-prozrachnaya-80-ml-2301206",
+   "imgSource": "yans"
   },
   {
    "id": "y61350",
@@ -19713,7 +19909,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к алюм. контейнеру С214, 208*143 мм, Lamina",
-   "slug": "kryshka-k-alyum-konteyneru-s214-208x143-mm-lamina-2907501"
+   "slug": "kryshka-k-alyum-konteyneru-s214-208x143-mm-lamina-2907501",
+   "imgSource": "yans"
   },
   {
    "id": "y11193",
@@ -19768,7 +19965,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к контейнеру прямоугольному, 108*82 мм, Упакс Юнити",
-   "slug": "kryshka-k-konteyneru-pryamougolnomu-108x82-mm-upaks-yuniti-21006"
+   "slug": "kryshka-k-konteyneru-pryamougolnomu-108x82-mm-upaks-yuniti-21006",
+   "imgSource": "yans"
   },
   {
    "id": "y46270",
@@ -19832,7 +20030,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бургер бокс ECO BURGER L, DoECO",
-   "slug": "burger-boks-eco-burger-l-doeco-3303309"
+   "slug": "burger-boks-eco-burger-l-doeco-3303309",
+   "imgSource": "yans"
   },
   {
    "id": "y68767",
@@ -19889,7 +20088,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер 1000 мл, 179*132*61,9 мм, прозрачный, Cyclyc",
-   "slug": "konteyner-1000-ml-179x132x61-9-mm-prozrachnyy-cyclyc-2103411"
+   "slug": "konteyner-1000-ml-179x132x61-9-mm-prozrachnyy-cyclyc-2103411",
+   "imgSource": "yans"
   },
   {
    "id": "y37830",
@@ -19946,7 +20146,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пластиковая крышка для бумажных супниц EcoSoup 250/360 мл, прозрачная, d 90 мм, Verde Vita",
-   "slug": "plastikovaya-kryshka-dlya-bumazhnykh-supnits-ecosoup-250-360-ml-334141"
+   "slug": "plastikovaya-kryshka-dlya-bumazhnykh-supnits-ecosoup-250-360-ml-334141",
+   "imgSource": "yans"
   },
   {
    "id": "y65629",
@@ -20001,7 +20202,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Соусница с совмещенной крышкой, прозрачная, 30 мл, 80 шт/уп",
-   "slug": "sousnitsa-s-sovmeschennoy-kryshkoy-prozrachnaya-30-ml-80-sht-up-2301013"
+   "slug": "sousnitsa-s-sovmeschennoy-kryshkoy-prozrachnaya-30-ml-80-sht-up-2301013",
+   "imgSource": "yans"
   },
   {
    "id": "y104666",
@@ -20062,7 +20264,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер овальный, для салатов РКС-350, прозрачный",
-   "slug": "konteyner-ovalnyy-dlya-salatov-rks-350-prozrachnyy-2108813"
+   "slug": "konteyner-ovalnyy-dlya-salatov-rks-350-prozrachnyy-2108813",
+   "imgSource": "yans"
   },
   {
    "id": "y65639",
@@ -20124,7 +20327,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер для салатов Pure craft, 500 мл, без крышки",
-   "slug": "konteyner-dlya-salatov-pure-craft-500-ml-bez-kryshki-3342101"
+   "slug": "konteyner-dlya-salatov-pure-craft-500-ml-bez-kryshki-3342101",
+   "imgSource": "yans"
   },
   {
    "id": "y111117",
@@ -20177,7 +20381,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бутылка 500 мл, квадратная с широким горлом, с белой крышкой, прозрачная",
-   "slug": "butylka-500-ml-kvadratnaya-s-shirokim-gorlom-s-beloy-kryshkoy-261263"
+   "slug": "butylka-500-ml-kvadratnaya-s-shirokim-gorlom-s-beloy-kryshkoy-261263",
+   "imgSource": "yans"
   },
   {
    "id": "y61803",
@@ -20233,7 +20438,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Уголок для бургера, белый, 175*175 мм, 100 шт/уп",
-   "slug": "ugolok-dlya-burgera-belyy-175x175-mm-100-sht-up-3703103"
+   "slug": "ugolok-dlya-burgera-belyy-175x175-mm-100-sht-up-3703103",
+   "imgSource": "yans"
   },
   {
    "id": "y110096",
@@ -20290,7 +20496,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бутылка круглая 1000 мл. с шир. горлом прозрачная, c белой крышкой (Yans)",
-   "slug": "butylka-kruglaya-1000-ml-s-shir-gorlom-prozrachnaya-s-beloy-kryshkoy-26124201"
+   "slug": "butylka-kruglaya-1000-ml-s-shir-gorlom-prozrachnaya-s-beloy-kryshkoy-26124201",
+   "imgSource": "yans"
   },
   {
    "id": "y85810",
@@ -20346,7 +20553,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка для салатника OpSalad 400 мл, ПЭТ, DoEco",
-   "slug": "kryshka-dlya-salatnika-opsalad-400-ml-pet-doeco-3301518"
+   "slug": "kryshka-dlya-salatnika-opsalad-400-ml-pet-doeco-3301518",
+   "imgSource": "yans"
   },
   {
    "id": "y103728",
@@ -20402,7 +20610,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бутылка круглая 300 мл. с шир. горлом прозрачная, с белой крышкой",
-   "slug": "butylka-kruglaya-300-ml-s-shir-gorlom-prozrachnaya-s-beloy-kryshkoy-26122201"
+   "slug": "butylka-kruglaya-300-ml-s-shir-gorlom-prozrachnaya-s-beloy-kryshkoy-26122201",
+   "imgSource": "yans"
   },
   {
    "id": "y20322",
@@ -20460,7 +20669,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер 750 мл, 186*132 мм, черный",
-   "slug": "konteyner-750-ml-186x132-mm-chernyy-2103302"
+   "slug": "konteyner-750-ml-186x132-mm-chernyy-2103302",
+   "imgSource": "yans"
   },
   {
    "id": "y61312",
@@ -20522,7 +20732,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер алюминиевый С2619, 1900 мл, 260*190*65 мм, Lamina",
-   "slug": "konteyner-alyuminievyy-s2619-1900-ml-260x190x65-mm-lamina-2908201"
+   "slug": "konteyner-alyuminievyy-s2619-1900-ml-260x190x65-mm-lamina-2908201",
+   "imgSource": "yans"
   },
   {
    "id": "y74325",
@@ -20584,7 +20795,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер суповой К115, 500 мл, черный, без крышки",
-   "slug": "konteyner-supovoy-k115-500-ml-chernyy-bez-kryshki-2111402"
+   "slug": "konteyner-supovoy-k115-500-ml-chernyy-bez-kryshki-2111402",
+   "imgSource": "yans"
   },
   {
    "id": "y77080",
@@ -20645,7 +20857,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер суповой К115, 350 мл, черный",
-   "slug": "konteyner-supovoy-k115-350-ml-chernyy-2111302"
+   "slug": "konteyner-supovoy-k115-350-ml-chernyy-2111302",
+   "imgSource": "yans"
   },
   {
    "id": "y61314",
@@ -20702,7 +20915,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к алюм. контейнеру С2619, 254*184 мм, Lamina",
-   "slug": "kryshka-k-alyum-konteyneru-s2619-254x184-mm-lamina-2908301"
+   "slug": "kryshka-k-alyum-konteyneru-s2619-254x184-mm-lamina-2908301",
+   "imgSource": "yans"
   },
   {
    "id": "y101444",
@@ -20762,7 +20976,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Банка с крышкой, прозрачная, d 118 мм, 550 мл",
-   "slug": "banka-s-kryshkoy-prozrachnaya-d-118-mm-550-ml-2605802"
+   "slug": "banka-s-kryshkoy-prozrachnaya-d-118-mm-550-ml-2605802",
+   "imgSource": "yans"
   },
   {
    "id": "y37654",
@@ -20822,7 +21037,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Упаковка для салатов Pure craft, 1000 мл, без крышки",
-   "slug": "upakovka-dlya-salatov-pure-craft-1000-ml-bez-kryshki-33423"
+   "slug": "upakovka-dlya-salatov-pure-craft-1000-ml-bez-kryshki-33423",
+   "imgSource": "yans"
   },
   {
    "id": "y108651",
@@ -20882,7 +21098,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Упак. для хот-догов, картофеля фри, наггетсов ECO HD, 165*70*40 (DOECO)",
-   "slug": "upakovka-dlya-khot-dogov-kartofelya-fri-naggetsov-eco-hd-165x70x40-3302911"
+   "slug": "upakovka-dlya-khot-dogov-kartofelya-fri-naggetsov-eco-hd-165x70x40-3302911",
+   "imgSource": "yans"
   },
   {
    "id": "y68764",
@@ -20939,7 +21156,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер 500 мл, 179*132*34,4 мм, черный, Cyclyc",
-   "slug": "konteyner-500-ml-179x132x34-4-mm-chernyy-cyclyc-2103111"
+   "slug": "konteyner-500-ml-179x132x34-4-mm-chernyy-cyclyc-2103111",
+   "imgSource": "yans"
   },
   {
    "id": "y17267",
@@ -20997,7 +21215,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер прямоугольный, 200 мл, 108*82*40 мм, Упакс Юнити",
-   "slug": "konteyner-pryamougolnyy-200-ml-108x82x40-mm-upaks-yuniti-21002"
+   "slug": "konteyner-pryamougolnyy-200-ml-108x82x40-mm-upaks-yuniti-21002",
+   "imgSource": "yans"
   },
   {
    "id": "y37655",
@@ -21058,7 +21277,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Упаковка для салатов Pure craft, 900 мл, без крышки",
-   "slug": "upakovka-dlya-salatov-pure-craft-900-ml-bez-kryshki-art-33425-33425"
+   "slug": "upakovka-dlya-salatov-pure-craft-900-ml-bez-kryshki-art-33425-33425",
+   "imgSource": "yans"
   },
   {
    "id": "y69729",
@@ -21117,7 +21337,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер РК-11, 650 мл, высокий, прозрачный",
-   "slug": "konteyner-rk-11-650-ml-vysokiy-prozrachnyy-2108045"
+   "slug": "konteyner-rk-11-650-ml-vysokiy-prozrachnyy-2108045",
+   "imgSource": "yans"
   },
   {
    "id": "y61802",
@@ -21173,7 +21394,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Уголок для бургера, белый, 140*140 мм",
-   "slug": "ugolok-dlya-burgera-belyy-140x140-mm-3703004"
+   "slug": "ugolok-dlya-burgera-belyy-140x140-mm-3703004",
+   "imgSource": "yans"
   },
   {
    "id": "y68765",
@@ -21231,7 +21453,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер 750 мл, 179*132*51,8 мм, прозрачный, Cyclyc",
-   "slug": "konteyner-750-ml-179x132x51-8-mm-prozrachnyy-cyclyc-2103211"
+   "slug": "konteyner-750-ml-179x132x51-8-mm-prozrachnyy-cyclyc-2103211",
+   "imgSource": "yans"
   },
   {
    "id": "y10094",
@@ -21290,7 +21513,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Коробка для пиццы, 300*300*40 мм, гофро, крафт",
-   "slug": "korobka-dlya-pitstsy-300x300x40-mm-gofro-kraft-32034"
+   "slug": "korobka-dlya-pitstsy-300x300x40-mm-gofro-kraft-32034",
+   "imgSource": "yans"
   },
   {
    "id": "y37825",
@@ -21352,7 +21576,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Супница крафт без крышки EcoSoup, 360 мл, Verde Vita",
-   "slug": "supnitsa-kraft-bez-kryshki-ecosoup-360-ml-verde-vita-334021"
+   "slug": "supnitsa-kraft-bez-kryshki-ecosoup-360-ml-verde-vita-334021",
+   "imgSource": "yans"
   },
   {
    "id": "y41453",
@@ -21411,7 +21636,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер РКС-350, 350 мл, для салатов, прозрачный",
-   "slug": "konteyner-rks-350-350-ml-dlya-salatov-prozrachnyy-21088112"
+   "slug": "konteyner-rks-350-350-ml-dlya-salatov-prozrachnyy-21088112",
+   "imgSource": "yans"
   },
   {
    "id": "y104667",
@@ -21471,7 +21697,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер овальный для салатов, РКС-500, прозрачный",
-   "slug": "konteyner-ovalnyy-dlya-salatov-rks-500-prozrachnyy-2108914"
+   "slug": "konteyner-ovalnyy-dlya-salatov-rks-500-prozrachnyy-2108914",
+   "imgSource": "yans"
   },
   {
    "id": "y104664",
@@ -21530,7 +21757,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер РК-21, прозрачный",
-   "slug": "konteyner-rk-21-prozrachnyy-2108307"
+   "slug": "konteyner-rk-21-prozrachnyy-2108307",
+   "imgSource": "yans"
   },
   {
    "id": "y72016",
@@ -21586,7 +21814,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к супнице OneBowl 380 и 520 мл, d 100 мм, прозрачная",
-   "slug": "kryshka-k-supnitse-onebowl-380-i-520-ml-d-100-mm-prozrachnaya-334152"
+   "slug": "kryshka-k-supnitse-onebowl-380-i-520-ml-d-100-mm-prozrachnaya-334152",
+   "imgSource": "yans"
   },
   {
    "id": "y10096",
@@ -21645,7 +21874,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Коробка для пиццы, 330*330*40 мм, гофро, крафт",
-   "slug": "korobka-dlya-pitstsy-330x330x40-mm-gofro-kraft-32036"
+   "slug": "korobka-dlya-pitstsy-330x330x40-mm-gofro-kraft-32036",
+   "imgSource": "yans"
   },
   {
    "id": "y78347",
@@ -21706,7 +21936,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер алюминиевый С314, 314*209*48 мм, 2235 мл, Lamina",
-   "slug": "konteyner-alyuminievyy-s314-314x209x48-mm-2235-ml-lamina-2910402"
+   "slug": "konteyner-alyuminievyy-s314-314x209x48-mm-2235-ml-lamina-2910402",
+   "imgSource": "yans"
   },
   {
    "id": "y37861",
@@ -21766,7 +21997,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ланч-бокс самосборный OneBox, 1000 мл, крафт",
-   "slug": "lanch-boks-samosbornyy-onebox-1000-ml-kraft-3301014"
+   "slug": "lanch-boks-samosbornyy-onebox-1000-ml-kraft-3301014",
+   "imgSource": "yans"
   },
   {
    "id": "y110410",
@@ -21822,7 +22054,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Соусница 50 мл., с совмещенной крышкой, черная с упорами",
-   "slug": "sousnitsa-50-ml-s-sovmeschennoy-kryshkoy-chernaya-s-uporami-2301113"
+   "slug": "sousnitsa-50-ml-s-sovmeschennoy-kryshkoy-chernaya-s-uporami-2301113",
+   "imgSource": "yans"
   },
   {
    "id": "y107420",
@@ -21878,7 +22111,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка полимерная на бутылку с широким горлом, Белая 38 мм",
-   "slug": "kryshka-polimernaya-na-butylku-s-shirokim-gorlom-belaya-38-mm-261355"
+   "slug": "kryshka-polimernaya-na-butylku-s-shirokim-gorlom-belaya-38-mm-261355",
+   "imgSource": "yans"
   },
   {
    "id": "y37834",
@@ -21938,7 +22172,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пластиковая крышка для бумажных супниц EcoSoup 760 мл, прозрачная, d 116 мм, Verde Vita",
-   "slug": "plastikovaya-kryshka-dlya-bumazhnykh-supnits-ecosoup-760-ml-334161"
+   "slug": "plastikovaya-kryshka-dlya-bumazhnykh-supnits-ecosoup-760-ml-334161",
+   "imgSource": "yans"
   },
   {
    "id": "y16491",
@@ -21995,7 +22230,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Коробка для пиццы, 300*300*30 мм, гофро, белая",
-   "slug": "korobka-dlya-pitstsy-300x300x30-mm-gofro-belaya-3203302"
+   "slug": "korobka-dlya-pitstsy-300x300x30-mm-gofro-belaya-3203302",
+   "imgSource": "yans"
   },
   {
    "id": "y104737",
@@ -22051,7 +22287,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Соусница с совмещенной крышкой, 50мл, прозрачная",
-   "slug": "sousnitsa-s-sovmeschennoy-kryshkoy-50-ml-prozrachnaya-23011061"
+   "slug": "sousnitsa-s-sovmeschennoy-kryshkoy-50-ml-prozrachnaya-23011061",
+   "imgSource": "yans"
   },
   {
    "id": "y37827",
@@ -22115,7 +22352,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Супница крафт без крышки EcoSoup, 760 мл, Verde Vita",
-   "slug": "supnitsa-kraft-bez-kryshki-ecosoup-760-ml-verde-vita-334041"
+   "slug": "supnitsa-kraft-bez-kryshki-ecosoup-760-ml-verde-vita-334041",
+   "imgSource": "yans"
   },
   {
    "id": "y65631",
@@ -22173,7 +22411,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер суповой К144, 350 мл, черный, Cyclyc",
-   "slug": "konteyner-supovoy-k144-350-ml-chernyy-cyclyc-2111614"
+   "slug": "konteyner-supovoy-k144-350-ml-chernyy-cyclyc-2111614",
+   "imgSource": "yans"
   },
   {
    "id": "y37759",
@@ -22229,7 +22468,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к салатнику OneClick, 500 мл, плоская",
-   "slug": "kryshka-k-salatniku-oneclick-500-ml-ploskaya-33081"
+   "slug": "kryshka-k-salatniku-oneclick-500-ml-ploskaya-33081",
+   "imgSource": "yans"
   },
   {
    "id": "y37653",
@@ -22289,7 +22529,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Упаковка для салатов Pure craft, 750 мл, без крышки",
-   "slug": "upakovka-dlya-salatov-pure-craft-750-ml-bez-kryshki-33422"
+   "slug": "upakovka-dlya-salatov-pure-craft-750-ml-bez-kryshki-33422",
+   "imgSource": "yans"
   },
   {
    "id": "y107935",
@@ -22344,7 +22585,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Соусница 30 мл., с совмещенной крышкой",
-   "slug": "sousnitsa-30-ml-s-sovmeschennoy-kryshkoy-230101"
+   "slug": "sousnitsa-30-ml-s-sovmeschennoy-kryshkoy-230101",
+   "imgSource": "yans"
   },
   {
    "id": "y71821",
@@ -22402,7 +22644,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к алюм. контейнеру C2317, 1100 мл, Lamina",
-   "slug": "kryshka-k-alyum-konteyneru-c2317-1100-ml-lamina-2907902"
+   "slug": "kryshka-k-alyum-konteyneru-c2317-1100-ml-lamina-2907902",
+   "imgSource": "yans"
   },
   {
    "id": "y37757",
@@ -22462,7 +22705,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салатник OneClick, 500 мл, крафт",
-   "slug": "salatnik-oneclick-500-ml-kraft-3308001"
+   "slug": "salatnik-oneclick-500-ml-kraft-3308001",
+   "imgSource": "yans"
   },
   {
    "id": "y16493",
@@ -22519,7 +22763,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Коробка для пиццы, 330*330*30 мм, гофро, белая",
-   "slug": "korobka-dlya-pitstsy-330x330x30-mm-gofro-belaya-3203502"
+   "slug": "korobka-dlya-pitstsy-330x330x30-mm-gofro-belaya-3203502",
+   "imgSource": "yans"
   },
   {
    "id": "y38551",
@@ -22578,7 +22823,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер РКС-500, 500 мл, 145*110*60 мм, для салатов, прозрачный",
-   "slug": "konteyner-rks-500-500-ml-145x110x60-mm-dlya-salatov-prozrachnyy-2108913"
+   "slug": "konteyner-rks-500-500-ml-145x110x60-mm-dlya-salatov-prozrachnyy-2108913",
+   "imgSource": "yans"
   },
   {
    "id": "y78348",
@@ -22637,7 +22883,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка Lamina к алюм. контейнеру  С314, 308*203мм",
-   "slug": "kryshka-lamina-k-alyum-konteyneru-s314-308x203-mm-2910502"
+   "slug": "kryshka-lamina-k-alyum-konteyneru-s314-308x203-mm-2910502",
+   "imgSource": "yans"
   },
   {
    "id": "y56406",
@@ -22696,7 +22943,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер бумажный для сэндвича, с крышкой, 175*70*60 мм, Verde Vita",
-   "slug": "konteyner-bumazhnyy-dlya-sendvicha-s-kryshkoy-175x70x60-mm-verde-vita-3302909"
+   "slug": "konteyner-bumazhnyy-dlya-sendvicha-s-kryshkoy-175x70x60-mm-verde-vita-3302909",
+   "imgSource": "yans"
   },
   {
    "id": "y37826",
@@ -22757,7 +23005,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Супница крафт без крышки EcoSoup, 480 мл, Verde Vita",
-   "slug": "supnitsa-kraft-bez-kryshki-ecosoup-480-ml-verde-vita-334031"
+   "slug": "supnitsa-kraft-bez-kryshki-ecosoup-480-ml-verde-vita-334031",
+   "imgSource": "yans"
   },
   {
    "id": "y61812",
@@ -22815,7 +23064,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер (ланч-бокс) с крышкой 530 мл, 150*150*40 мм, Verde Vita",
-   "slug": "konteyner-lanch-boks-s-kryshkoy-530-ml-150x150x40-mm-verde-vita-42207"
+   "slug": "konteyner-lanch-boks-s-kryshkoy-530-ml-150x150x40-mm-verde-vita-42207",
+   "imgSource": "yans"
   },
   {
    "id": "y28835",
@@ -22874,7 +23124,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер С-12 для холодного, 250 мл, 12*12 см, прозрачный",
-   "slug": "konteyner-s-12-dlya-kholodnogo-250-ml-12x12-sm-prozrachnyy-2105203"
+   "slug": "konteyner-s-12-dlya-kholodnogo-250-ml-12x12-sm-prozrachnyy-2105203",
+   "imgSource": "yans"
   },
   {
    "id": "y37832",
@@ -22933,7 +23184,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пластиковая крышка для бумажных супниц EcoSoup 500 мл, прозрачная, d 97 мм, Verde Vita",
-   "slug": "plastikovaya-kryshka-dlya-bumazhnykh-supnits-ecosoup-500-ml-334151"
+   "slug": "plastikovaya-kryshka-dlya-bumazhnykh-supnits-ecosoup-500-ml-334151",
+   "imgSource": "yans"
   },
   {
    "id": "y16760",
@@ -22994,7 +23246,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Соусница с совмещенной крышкой, черная, 30 мл",
-   "slug": "sousnitsa-s-sovmeschennoy-kryshkoy-chernaya-30-ml-2301006"
+   "slug": "sousnitsa-s-sovmeschennoy-kryshkoy-chernaya-30-ml-2301006",
+   "imgSource": "yans"
   },
   {
    "id": "y37824",
@@ -23056,7 +23309,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Супница крафт без крышки EcoSoup, 250 мл, Verde Vita",
-   "slug": "supnitsa-kraft-bez-kryshki-ecosoup-250-ml-verde-vita-334011"
+   "slug": "supnitsa-kraft-bez-kryshki-ecosoup-250-ml-verde-vita-334011",
+   "imgSource": "yans"
   },
   {
    "id": "y10069",
@@ -23111,7 +23365,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер (ланч-бокс) с крышкой, 247*206*70 мм, белый",
-   "slug": "konteyner-lanch-boks-s-kryshkoy-247x206x70-mm-belyy-2401202"
+   "slug": "konteyner-lanch-boks-s-kryshkoy-247x206x70-mm-belyy-2401202",
+   "imgSource": "yans"
   },
   {
    "id": "y71813",
@@ -23171,7 +23426,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер алюминиевый C2317, 1100 мл, 230*170*44 мм, Lamina",
-   "slug": "konteyner-alyuminievyy-c2317-1100-ml-230x170x44-mm-lamina-2907802"
+   "slug": "konteyner-alyuminievyy-c2317-1100-ml-230x170x44-mm-lamina-2907802",
+   "imgSource": "yans"
   },
   {
    "id": "y10091",
@@ -23231,7 +23487,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Коробка для пиццы, 250*250*40 мм, гофро, белая",
-   "slug": "korobka-dlya-pitstsy-250x250x40-mm-gofro-belaya-32031"
+   "slug": "korobka-dlya-pitstsy-250x250x40-mm-gofro-belaya-32031",
+   "imgSource": "yans"
   },
   {
    "id": "y61349",
@@ -23288,7 +23545,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к алюм. контейнеру С142, 500 мл, 138*113 мм, Lamina",
-   "slug": "kryshka-k-alyum-konteyneru-s142-500-ml-138x113-mm-lamina-2910701"
+   "slug": "kryshka-k-alyum-konteyneru-s142-500-ml-138x113-mm-lamina-2910701",
+   "imgSource": "yans"
   },
   {
    "id": "y109754",
@@ -23347,7 +23605,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Коробка для картофеля фри Eco Fry, L BASE, 132*54*120",
-   "slug": "korobka-dlya-kartofelya-fri-eco-fry-l-base-132x54x120-3300227"
+   "slug": "korobka-dlya-kartofelya-fri-eco-fry-l-base-132x54x120-3300227",
+   "imgSource": "yans"
   },
   {
    "id": "y69920",
@@ -23406,7 +23665,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер РК-11 М, 650 мл, прозрачный",
-   "slug": "konteyner-rk-11-m-650-ml-prozrachnyy-2108034"
+   "slug": "konteyner-rk-11-m-650-ml-prozrachnyy-2108034",
+   "imgSource": "yans"
   },
   {
    "id": "y61328",
@@ -23466,7 +23726,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер алюминиевый С142, 500 мл, 144*119*49 мм, Lamina",
-   "slug": "konteyner-alyuminievyy-s142-500-ml-144x119x49-mm-lamina-2910601"
+   "slug": "konteyner-alyuminievyy-s142-500-ml-144x119x49-mm-lamina-2910601",
+   "imgSource": "yans"
   },
   {
    "id": "y37764",
@@ -23522,7 +23783,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к салатнику OneClick, 800 мл, плоская",
-   "slug": "kryshka-k-salatniku-oneclick-800-ml-ploskaya-33085"
+   "slug": "kryshka-k-salatniku-oneclick-800-ml-ploskaya-33085",
+   "imgSource": "yans"
   },
   {
    "id": "y56893",
@@ -23580,7 +23842,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка для салатника OpSalad 400, прозрачная, Verde Vita",
-   "slug": "kryshka-dlya-salatnika-opsalad-400-prozrachnaya-verde-vita-33015092"
+   "slug": "kryshka-dlya-salatnika-opsalad-400-prozrachnaya-verde-vita-33015092",
+   "imgSource": "yans"
   },
   {
    "id": "y37652",
@@ -23640,7 +23903,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Упаковка для салатов Pure craft, 500 мл, без крышки",
-   "slug": "upakovka-dlya-salatov-pure-craft-500-ml-bez-kryshki-33421"
+   "slug": "upakovka-dlya-salatov-pure-craft-500-ml-bez-kryshki-33421",
+   "imgSource": "yans"
   },
   {
    "id": "y106400",
@@ -23697,7 +23961,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Обертка для бургера/сендвича, белая 390*390 мм (7000 уп/кор)",
-   "slug": "obertka-dlya-burgera-sendvicha-belaya-390x390-mm-7000-up-kor-32012102"
+   "slug": "obertka-dlya-burgera-sendvicha-belaya-390x390-mm-7000-up-kor-32012102",
+   "imgSource": "yans"
   },
   {
    "id": "y20316",
@@ -23755,7 +24020,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер 750 мл, 186*132 мм, прозрачный",
-   "slug": "konteyner-750-ml-186x132-mm-prozrachnyy-2103202"
+   "slug": "konteyner-750-ml-186x132-mm-prozrachnyy-2103202",
+   "imgSource": "yans"
   },
   {
    "id": "y105297",
@@ -23812,7 +24078,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Банка с крышкой и ручкой, прозрачная, d-118, 850 мл",
-   "slug": "banka-s-kryshkoy-i-ruchkoy-prozrachnaya-d-118-850-ml-2605901"
+   "slug": "banka-s-kryshkoy-i-ruchkoy-prozrachnaya-d-118-850-ml-2605901",
+   "imgSource": "yans"
   },
   {
    "id": "y37794",
@@ -23868,7 +24135,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к салатнику OneClick, 400 мл, плоская",
-   "slug": "kryshka-k-salatniku-oneclick-400-ml-ploskaya-33079"
+   "slug": "kryshka-k-salatniku-oneclick-400-ml-ploskaya-33079",
+   "imgSource": "yans"
   },
   {
    "id": "y46273",
@@ -23929,7 +24197,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Упаковка под сендвичи Sandwich 50, 130*130*50 мм, крафт, треугольная, DoECO",
-   "slug": "upakovka-pod-sendvichi-sandwich-50-130x130x50-mm-kraft-treugolnaya-3301204"
+   "slug": "upakovka-pod-sendvichi-sandwich-50-130x130x50-mm-kraft-treugolnaya-3301204",
+   "imgSource": "yans"
   },
   {
    "id": "y75286",
@@ -23988,7 +24257,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер 500 мл, 179*132*34,4 мм, прозрачный, Cyclyc",
-   "slug": "konteyner-500-ml-179x132x34-4-mm-prozrachnyy-cyclyc-2103011"
+   "slug": "konteyner-500-ml-179x132x34-4-mm-prozrachnyy-cyclyc-2103011",
+   "imgSource": "yans"
   },
   {
    "id": "y20738",
@@ -24046,7 +24316,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер 500 мл, 186*132 мм, черный",
-   "slug": "konteyner-500-ml-186x132-mm-chernyy-2103102"
+   "slug": "konteyner-500-ml-186x132-mm-chernyy-2103102",
+   "imgSource": "yans"
   },
   {
    "id": "y52238",
@@ -24106,7 +24377,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ланч-бокс самосборный OneBox, 1450 мл, крафт",
-   "slug": "lanch-boks-samosbornyy-onebox-1450-ml-kraft-3301020"
+   "slug": "lanch-boks-samosbornyy-onebox-1450-ml-kraft-3301020",
+   "imgSource": "yans"
   },
   {
    "id": "y70275",
@@ -24163,7 +24435,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка ПЭТ к контейнеру Pratico, 168*118*17 мм",
-   "slug": "kryshka-pet-k-konteyneru-pratico-168x118x17-mm-33180"
+   "slug": "kryshka-pet-k-konteyneru-pratico-168x118x17-mm-33180",
+   "imgSource": "yans"
   },
   {
    "id": "y46271",
@@ -24226,7 +24499,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бургер бокс ECO BURGER M, DoECO",
-   "slug": "burger-boks-eco-burger-m-doeco-3303308"
+   "slug": "burger-boks-eco-burger-m-doeco-3303308",
+   "imgSource": "yans"
   },
   {
    "id": "y53276",
@@ -24284,7 +24558,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер бумажный EcoFast Food Box, размер S, DoECO",
-   "slug": "konteyner-bumazhnyy-ecofast-food-box-razmer-s-doeco-3310203"
+   "slug": "konteyner-bumazhnyy-ecofast-food-box-razmer-s-doeco-3310203",
+   "imgSource": "yans"
   },
   {
    "id": "y37774",
@@ -24340,7 +24615,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к салатнику OneClick 550 мл, высокая, высота 40 мм",
-   "slug": "kryshka-k-salatniku-oneclick-550-ml-vysokaya-vysota-40-mm-3308301"
+   "slug": "kryshka-k-salatniku-oneclick-550-ml-vysokaya-vysota-40-mm-3308301",
+   "imgSource": "yans"
   },
   {
    "id": "y37792",
@@ -24400,7 +24676,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салатник OneClick, 400 мл, крафт",
-   "slug": "salatnik-oneclick-400-ml-kraft-33078"
+   "slug": "salatnik-oneclick-400-ml-kraft-33078",
+   "imgSource": "yans"
   },
   {
    "id": "y108604",
@@ -24456,7 +24733,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Баскет бумажный 2000 мл, с крышкой, V 85, белый с красной полоской",
-   "slug": "basket-bumazhnyy-2000-ml-s-kryshkoy-v-85-belyy-s-krasnoy-poloskoy-33436"
+   "slug": "basket-bumazhnyy-2000-ml-s-kryshkoy-v-85-belyy-s-krasnoy-poloskoy-33436",
+   "imgSource": "yans"
   },
   {
    "id": "y46274",
@@ -24517,7 +24795,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Упаковка под сендвичи Sandwich 60, 130*130*60 мм, крафт, треугольная, DoECO",
-   "slug": "upakovka-pod-sendvichi-sandwich-60-130x130x60-mm-kraft-treugolnaya-3301306"
+   "slug": "upakovka-pod-sendvichi-sandwich-60-130x130x60-mm-kraft-treugolnaya-3301306",
+   "imgSource": "yans"
   },
   {
    "id": "y61348",
@@ -24579,7 +24858,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Форма алюминиевая \"Кастрюля\" с крышкой Y292, 3800 мл, 294*112 мм, Lamina",
-   "slug": "forma-alyuminievaya-kastryulya-s-kryshkoy-y292-3800-ml-294x112-mm-291102"
+   "slug": "forma-alyuminievaya-kastryulya-s-kryshkoy-y292-3800-ml-294x112-mm-291102",
+   "imgSource": "yans"
   },
   {
    "id": "y24071",
@@ -24638,7 +24918,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер С-12 для холодного, 375 мл, 12*12 см, прозрачный",
-   "slug": "konteyner-s-12-dlya-kholodnogo-375-ml-12x12-sm-prozrachnyy-2105403"
+   "slug": "konteyner-s-12-dlya-kholodnogo-375-ml-12x12-sm-prozrachnyy-2105403",
+   "imgSource": "yans"
   },
   {
    "id": "y37771",
@@ -24697,7 +24978,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салатник OneClick, 550 мл, крафт",
-   "slug": "salatnik-oneclick-550-ml-kraft-3308201"
+   "slug": "salatnik-oneclick-550-ml-kraft-3308201",
+   "imgSource": "yans"
   },
   {
    "id": "y75983",
@@ -24757,7 +25039,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер алюминиевый C185, 700 мл, 184*134*52 мм, Lamina",
-   "slug": "konteyner-alyuminievyy-c185-700-ml-184x134x52-mm-lamina-2906601"
+   "slug": "konteyner-alyuminievyy-c185-700-ml-184x134x52-mm-lamina-2906601",
+   "imgSource": "yans"
   },
   {
    "id": "y72013",
@@ -24818,7 +25101,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Супница OneBowl, 380 мл, крафт",
-   "slug": "supnitsa-onebowl-380-ml-kraft-334023"
+   "slug": "supnitsa-onebowl-380-ml-kraft-334023",
+   "imgSource": "yans"
   },
   {
    "id": "y37608",
@@ -24882,7 +25166,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер для лапши China Box, белый, 750 мл",
-   "slug": "konteyner-dlya-lapshi-china-box-belyy-750-ml-350012"
+   "slug": "konteyner-dlya-lapshi-china-box-belyy-750-ml-350012",
+   "imgSource": "yans"
   },
   {
    "id": "y22001",
@@ -24937,7 +25222,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер (ланч-бокс) с крышкой, 247*206*70 мм, черный, 130 шт/кор",
-   "slug": "konteyner-lanch-boks-s-kryshkoy-247x206x70-mm-chernyy-130-sht-kor-2401203"
+   "slug": "konteyner-lanch-boks-s-kryshkoy-247x206x70-mm-chernyy-130-sht-kor-2401203",
+   "imgSource": "yans"
   },
   {
    "id": "y75288",
@@ -24997,7 +25283,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер 2000 мл, 179*132*125 мм, прозрачный, Cyclyc",
-   "slug": "konteyner-2000-ml-179x132x125-mm-prozrachnyy-cyclyc-2103711"
+   "slug": "konteyner-2000-ml-179x132x125-mm-prozrachnyy-cyclyc-2103711",
+   "imgSource": "yans"
   },
   {
    "id": "y71812",
@@ -25054,7 +25341,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к алюм. контейнеру C205, 650 мл, Lamina",
-   "slug": "kryshka-k-alyum-konteyneru-c205-650-ml-lamina-2907301"
+   "slug": "kryshka-k-alyum-konteyneru-c205-650-ml-lamina-2907301",
+   "imgSource": "yans"
   },
   {
    "id": "y37762",
@@ -25113,7 +25401,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салатник OneClick, 800 мл, крафт",
-   "slug": "salatnik-oneclick-800-ml-kraft-3308401"
+   "slug": "salatnik-oneclick-800-ml-kraft-3308401",
+   "imgSource": "yans"
   },
   {
    "id": "y75984",
@@ -25170,7 +25459,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к алюм. контейнеру C185, 700 мл, 186*137*48 мм",
-   "slug": "kryshka-k-alyum-konteyneru-c185-700-ml-186x137x48-mm-2906701"
+   "slug": "kryshka-k-alyum-konteyneru-c185-700-ml-186x137x48-mm-2906701",
+   "imgSource": "yans"
   },
   {
    "id": "y37057",
@@ -25228,7 +25518,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Банка с крышкой 280 мл, d 95 мм",
-   "slug": "banka-s-kryshkoy-280-ml-d-95-mm-2604401"
+   "slug": "banka-s-kryshkoy-280-ml-d-95-mm-2604401",
+   "imgSource": "yans"
   },
   {
    "id": "y106902",
@@ -25284,7 +25575,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка на бутылку с широким горлом, Черная, 38 мм 2500шт/кор",
-   "slug": "kryshka-na-butylku-s-shirokim-gorlom-chernaya-38-mm-2500-sht-kor-2613303"
+   "slug": "kryshka-na-butylku-s-shirokim-gorlom-chernaya-38-mm-2500-sht-kor-2613303",
+   "imgSource": "yans"
   },
   {
    "id": "y108609",
@@ -25344,7 +25636,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салатник Eco OpSalad 1000 мл., 200*140*45",
-   "slug": "salatnik-eco-opsalad-1000-ml-200x140x45-3301818"
+   "slug": "salatnik-eco-opsalad-1000-ml-200x140x45-3301818",
+   "imgSource": "yans"
   },
   {
    "id": "y45982",
@@ -25403,7 +25696,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер бумажный Eco Fast Food Box, размер L, DoECO",
-   "slug": "konteyner-bumazhnyy-eco-fast-food-box-razmer-l-doeco-3310202"
+   "slug": "konteyner-bumazhnyy-eco-fast-food-box-razmer-l-doeco-3310202",
+   "imgSource": "yans"
   },
   {
    "id": "y13695",
@@ -25466,7 +25760,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к дну для суши, прозрачная, СпК-19, 188*123*35 мм",
-   "slug": "kryshka-k-dnu-dlya-sushi-prozrachnaya-spk-19-188x123x35-mm-2300401"
+   "slug": "kryshka-k-dnu-dlya-sushi-prozrachnaya-spk-19-188x123x35-mm-2300401",
+   "imgSource": "yans"
   },
   {
    "id": "y72015",
@@ -25527,7 +25822,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Супница без крышки OneBowl, 520 мл, крафт",
-   "slug": "supnitsa-bez-kryshki-onebowl-520-ml-kraft-3340303"
+   "slug": "supnitsa-bez-kryshki-onebowl-520-ml-kraft-3340303",
+   "imgSource": "yans"
   },
   {
    "id": "y27104",
@@ -25586,7 +25882,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер С-12 для холодного, 250 мл, 12*12 см, черный",
-   "slug": "konteyner-s-12-dlya-kholodnogo-250-ml-12x12-sm-chernyy-21051022"
+   "slug": "konteyner-s-12-dlya-kholodnogo-250-ml-12x12-sm-chernyy-21051022",
+   "imgSource": "yans"
   },
   {
    "id": "y109329",
@@ -25641,7 +25938,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бутылка круглая 1000 мл. с узким горлом прозрачная, с крышкой (Yans)",
-   "slug": "butylka-kruglaya-1000-ml-s-uzkim-gorlom-prozrachnaya-s-kryshkoy-yans-26142201"
+   "slug": "butylka-kruglaya-1000-ml-s-uzkim-gorlom-prozrachnaya-s-kryshkoy-yans-26142201",
+   "imgSource": "yans"
   },
   {
    "id": "y82002",
@@ -25697,7 +25995,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к контейнеру К144, ВЗЛП",
-   "slug": "kryshka-k-konteyneru-k144-vzlp-2111807"
+   "slug": "kryshka-k-konteyneru-k144-vzlp-2111807",
+   "imgSource": "yans"
   },
   {
    "id": "y93594",
@@ -25756,7 +26055,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Упак. для хот-догов, картофеля фри ECO HD BOX,",
-   "slug": "upakovka-dlya-khot-dogov-kartofelya-fri-eco-hd-box-3302910"
+   "slug": "upakovka-dlya-khot-dogov-kartofelya-fri-eco-hd-box-3302910",
+   "imgSource": "yans"
   },
   {
    "id": "y102446",
@@ -25811,7 +26111,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бутылка квадратная 300 мл. с шир. горлом прозрачная, без крышки (Yans)",
-   "slug": "butylka-kvadratnaya-300-ml-s-shir-gorlom-prozrachnaya-bez-kryshki-yans-261252"
+   "slug": "butylka-kvadratnaya-300-ml-s-shir-gorlom-prozrachnaya-bez-kryshki-yans-261252",
+   "imgSource": "yans"
   },
   {
    "id": "y75287",
@@ -25870,7 +26171,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер 1500 мл, 179*132*89 мм, прозрачный, Cyclyc",
-   "slug": "konteyner-1500-ml-179x132x89-mm-prozrachnyy-cyclyc-2103611"
+   "slug": "konteyner-1500-ml-179x132x89-mm-prozrachnyy-cyclyc-2103611",
+   "imgSource": "yans"
   },
   {
    "id": "y61315",
@@ -25932,7 +26234,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Форма алюминиевая \"Кастрюля\" с крышкой Y252, 2300 мл, 252*160*98 мм, Lamina",
-   "slug": "forma-alyuminievaya-kastryulya-s-kryshkoy-y252-2300-ml-252x160x98-mm-291092"
+   "slug": "forma-alyuminievaya-kastryulya-s-kryshkoy-y252-2300-ml-252x160x98-mm-291092",
+   "imgSource": "yans"
   },
   {
    "id": "y17318",
@@ -25991,7 +26294,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер прямоугольный, 250 мл, 108*82*49 мм, Упакс Юнити",
-   "slug": "konteyner-pryamougolnyy-250-ml-108x82x49-mm-upaks-yuniti-21003"
+   "slug": "konteyner-pryamougolnyy-250-ml-108x82x49-mm-upaks-yuniti-21003",
+   "imgSource": "yans"
   },
   {
    "id": "y111083",
@@ -26047,7 +26351,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бутылка круглая 200 мл, с шир. горлом, прозрачная, c белой крышкой",
-   "slug": "butylka-kruglaya-200-ml-s-shir-gorlom-prozrachnaya-s-beloy-kryshkoy-26121101"
+   "slug": "butylka-kruglaya-200-ml-s-shir-gorlom-prozrachnaya-s-beloy-kryshkoy-26121101",
+   "imgSource": "yans"
   },
   {
    "id": "y61804",
@@ -26103,7 +26408,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тарелка из сахарного тростника d-172, плоская VerdeVita",
-   "slug": "tarelka-iz-sakharnogo-trostnika-d-172-ploskaya-verdevita-42200"
+   "slug": "tarelka-iz-sakharnogo-trostnika-d-172-ploskaya-verdevita-42200",
+   "imgSource": "yans"
   },
   {
    "id": "y27025",
@@ -26162,7 +26468,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер РК-13, 1000 мл, прозрачный",
-   "slug": "konteyner-rk-13-1000-ml-prozrachnyy-2109803"
+   "slug": "konteyner-rk-13-1000-ml-prozrachnyy-2109803",
+   "imgSource": "yans"
   },
   {
    "id": "y107415",
@@ -26216,7 +26523,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к супнице OneBowl 760 мл, прозрачная",
-   "slug": "kryshka-k-supnitse-onebowl-760-ml-prozrachnaya-334154"
+   "slug": "kryshka-k-supnitse-onebowl-760-ml-prozrachnaya-334154",
+   "imgSource": "yans"
   },
   {
    "id": "y107414",
@@ -26274,7 +26582,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Супница крафт без крышки, OneBowl 760 мл",
-   "slug": "supnitsa-kraft-bez-kryshki-onebowl-760-ml-3302102"
+   "slug": "supnitsa-kraft-bez-kryshki-onebowl-760-ml-3302102",
+   "imgSource": "yans"
   },
   {
    "id": "y45985",
@@ -26334,7 +26643,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Коробка для картофеля фри Eco Fry, размер М, DoEco",
-   "slug": "korobka-dlya-kartofelya-fri-eco-fry-razmer-m-doeco-3300224"
+   "slug": "korobka-dlya-kartofelya-fri-eco-fry-razmer-m-doeco-3300224",
+   "imgSource": "yans"
   },
   {
    "id": "y75992",
@@ -26392,7 +26702,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к алюм. контейнеру С320-М, 326*271*12 мм, 100 шт/уп Lamina",
-   "slug": "kryshka-k-alyum-konteyneru-s320-m-326x271x12-mm-100-sht-up-lamina-2908503"
+   "slug": "kryshka-k-alyum-konteyneru-s320-m-326x271x12-mm-100-sht-up-lamina-2908503",
+   "imgSource": "yans"
   },
   {
    "id": "y70273",
@@ -26451,7 +26762,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер Pratico 750 мл, 168*118*58 мм",
-   "slug": "konteyner-pratico-750-ml-168x118x58-mm-33178"
+   "slug": "konteyner-pratico-750-ml-168x118x58-mm-33178",
+   "imgSource": "yans"
   },
   {
    "id": "y70280",
@@ -26510,7 +26822,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер Pratico 1320 мл, 175*175*58 мм",
-   "slug": "konteyner-pratico-1320-ml-175x175x58-mm-33187"
+   "slug": "konteyner-pratico-1320-ml-175x175x58-mm-33187",
+   "imgSource": "yans"
   },
   {
    "id": "y70281",
@@ -26567,7 +26880,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка ПЭТ к контейнеру Pratico, 175*175*18 мм",
-   "slug": "kryshka-pet-k-konteyneru-pratico-175x175x18-mm-33188"
+   "slug": "kryshka-pet-k-konteyneru-pratico-175x175x18-mm-33188",
+   "imgSource": "yans"
   },
   {
    "id": "y75991",
@@ -26627,7 +26941,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер алюминиевый С320-M2, 3180 мл, 320*268*63 мм, Lamina",
-   "slug": "konteyner-alyuminievyy-s320-m2-3180-ml-320x268x63-mm-lamina-2908403"
+   "slug": "konteyner-alyuminievyy-s320-m2-3180-ml-320x268x63-mm-lamina-2908403",
+   "imgSource": "yans"
   },
   {
    "id": "y111240",
@@ -26680,7 +26995,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка для салатницы, ПП, 112мм",
-   "slug": "kryshka-dlya-salatnitsy-pp-112-mm-334155"
+   "slug": "kryshka-dlya-salatnitsy-pp-112-mm-334155",
+   "imgSource": "yans"
   },
   {
    "id": "y27153",
@@ -26736,7 +27052,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к супнице ПР МС, d 130",
-   "slug": "kryshka-k-supnitse-pr-ms-d-130-2110803"
+   "slug": "kryshka-k-supnitse-pr-ms-d-130-2110803",
+   "imgSource": "yans"
   },
   {
    "id": "y10099",
@@ -26795,7 +27112,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Коробка для пиццы, 400*400*40 мм, гофро, белая",
-   "slug": "korobka-dlya-pitstsy-400x400x40-mm-gofro-belaya-32039"
+   "slug": "korobka-dlya-pitstsy-400x400x40-mm-gofro-belaya-32039",
+   "imgSource": "yans"
   },
   {
    "id": "y37056",
@@ -26853,7 +27171,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Банка с крышкой 210 мл, d 95 мм",
-   "slug": "banka-s-kryshkoy-210-ml-d-95-mm-2604301"
+   "slug": "banka-s-kryshkoy-210-ml-d-95-mm-2604301",
+   "imgSource": "yans"
   },
   {
    "id": "y61326",
@@ -26911,7 +27230,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к алюм. контейнеру С320-М, 326*271*12 мм, Lamina",
-   "slug": "kryshka-k-alyum-konteyneru-s320-m-326x271x12-mm-lamina-2908502"
+   "slug": "kryshka-k-alyum-konteyneru-s320-m-326x271x12-mm-lamina-2908502",
+   "imgSource": "yans"
   },
   {
    "id": "y65770",
@@ -26970,7 +27290,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер алюминиевый, 4300 мл, 370*270*80 мм, Lamina",
-   "slug": "konteyner-alyuminievyy-4300-ml-370x270x80-mm-lamina-2908801"
+   "slug": "konteyner-alyuminievyy-4300-ml-370x270x80-mm-lamina-2908801",
+   "imgSource": "yans"
   },
   {
    "id": "y46268",
@@ -27030,7 +27351,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ланч-бокс самосборный OneBox, 350 мл, крафт",
-   "slug": "lanch-boks-samosbornyy-onebox-350-ml-kraft-3301018"
+   "slug": "lanch-boks-samosbornyy-onebox-350-ml-kraft-3301018",
+   "imgSource": "yans"
   },
   {
    "id": "y10092",
@@ -27089,7 +27411,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Коробка для пиццы, 250*250*40 мм, гофро, крафт",
-   "slug": "korobka-dlya-pitstsy-250x250x40-mm-gofro-kraft-32032"
+   "slug": "korobka-dlya-pitstsy-250x250x40-mm-gofro-kraft-32032",
+   "imgSource": "yans"
   },
   {
    "id": "y71818",
@@ -27150,7 +27473,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер алюминиевый C3, с 3 секциями, 900 мл, 225*170*42 мм, Lamina",
-   "slug": "konteyner-alyuminievyy-c3-s-3-sektsiyami-900-ml-225x170x42-mm-lamina-2909801"
+   "slug": "konteyner-alyuminievyy-c3-s-3-sektsiyami-900-ml-225x170x42-mm-lamina-2909801",
+   "imgSource": "yans"
   },
   {
    "id": "y45983",
@@ -27209,7 +27533,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Упаковка для роллов ECO ROLL, 90*50*130 мм, крафт, DoECO",
-   "slug": "upakovka-dlya-rollov-eco-roll-90x50x130-mm-kraft-doeco-3301056"
+   "slug": "upakovka-dlya-rollov-eco-roll-90x50x130-mm-kraft-doeco-3301056",
+   "imgSource": "yans"
   },
   {
    "id": "y37797",
@@ -27266,7 +27591,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к салатнику OneClick, 1000 мл",
-   "slug": "kryshka-k-salatniku-oneclick-1000-ml-33089"
+   "slug": "kryshka-k-salatniku-oneclick-1000-ml-33089",
+   "imgSource": "yans"
   },
   {
    "id": "y107422",
@@ -27322,7 +27648,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка полимерная на бутылку с широким горлом, Черная, 38 мм",
-   "slug": "kryshka-polimernaya-na-butylku-s-shirokim-gorlom-chernaya-38-mm-2613304"
+   "slug": "kryshka-polimernaya-na-butylku-s-shirokim-gorlom-chernaya-38-mm-2613304",
+   "imgSource": "yans"
   },
   {
    "id": "y70265",
@@ -27381,7 +27708,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер Pratico, 221*138*24 мм",
-   "slug": "konteyner-pratico-221x138x24-mm-33170"
+   "slug": "konteyner-pratico-221x138x24-mm-33170",
+   "imgSource": "yans"
   },
   {
    "id": "y65771",
@@ -27439,7 +27767,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к алюм. контейнеру 4300 мл, 370*270*80 мм, Lamina",
-   "slug": "kryshka-k-alyum-konteyneru-4300-ml-370x270x80-mm-lamina-2908901"
+   "slug": "kryshka-k-alyum-konteyneru-4300-ml-370x270x80-mm-lamina-2908901",
+   "imgSource": "yans"
   },
   {
    "id": "y67041",
@@ -27498,7 +27827,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер РК-19, 400 мл, прозрачный",
-   "slug": "konteyner-rk-19-400-ml-prozrachnyy-21082052"
+   "slug": "konteyner-rk-19-400-ml-prozrachnyy-21082052",
+   "imgSource": "yans"
   },
   {
    "id": "y37795",
@@ -27558,7 +27888,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салатник OneClick, 1000 мл, крафт",
-   "slug": "salatnik-oneclick-1000-ml-kraft-33088"
+   "slug": "salatnik-oneclick-1000-ml-kraft-33088",
+   "imgSource": "yans"
   },
   {
    "id": "y89214",
@@ -27621,7 +27952,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бургер бокс ECO BURGER XL, DoECO",
-   "slug": "burger-boks-eco-burger-xl-doeco-3303311"
+   "slug": "burger-boks-eco-burger-xl-doeco-3303311",
+   "imgSource": "yans"
   },
   {
    "id": "y82654",
@@ -27682,7 +28014,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ланч-бокс самосборный OneBox 1200 мл, крафт",
-   "slug": "lanch-boks-samosbornyy-onebox-1200-ml-kraft-3301023"
+   "slug": "lanch-boks-samosbornyy-onebox-1200-ml-kraft-3301023",
+   "imgSource": "yans"
   },
   {
    "id": "y69728",
@@ -27741,7 +28074,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер РК-6Н, 610 мл, низкий, прозрачный",
-   "slug": "konteyner-rk-6n-610-ml-nizkiy-prozrachnyy-art-2107806-2107806"
+   "slug": "konteyner-rk-6n-610-ml-nizkiy-prozrachnyy-art-2107806-2107806",
+   "imgSource": "yans"
   },
   {
    "id": "y61325",
@@ -27800,7 +28134,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер алюминиевый С320-М, 3200 мл, 319*264*63 мм, Lamina",
-   "slug": "konteyner-alyuminievyy-s320-m-3200-ml-319x264x63-mm-lamina-2908402"
+   "slug": "konteyner-alyuminievyy-s320-m-3200-ml-319x264x63-mm-lamina-2908402",
+   "imgSource": "yans"
   },
   {
    "id": "y105235",
@@ -27858,7 +28193,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к дну для суши СпК-25, прозрачная, 242*168*30 мм (600 шт/кор)",
-   "slug": "kryshka-k-dnu-dlya-sushi-spk-25-prozrachnaya-242x168x30-mm-600-sht-kor-2300804"
+   "slug": "kryshka-k-dnu-dlya-sushi-spk-25-prozrachnaya-242x168x30-mm-600-sht-kor-2300804",
+   "imgSource": "yans"
   },
   {
    "id": "y20737",
@@ -27917,7 +28253,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер 1000 мл, 186*132 мм, черный",
-   "slug": "konteyner-1000-ml-186x132-mm-chernyy-2103502"
+   "slug": "konteyner-1000-ml-186x132-mm-chernyy-2103502",
+   "imgSource": "yans"
   },
   {
    "id": "y40501",
@@ -27976,7 +28313,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ланч-бокс самосборный OneBox, 500 мл, крафт",
-   "slug": "lanch-boks-samosbornyy-onebox-500-ml-kraft-3300906"
+   "slug": "lanch-boks-samosbornyy-onebox-500-ml-kraft-3300906",
+   "imgSource": "yans"
   },
   {
    "id": "y7299",
@@ -28032,7 +28370,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к круглым контейнерам, d 101 мм",
-   "slug": "kryshka-k-kruglym-konteyneram-d-101-mm-21023"
+   "slug": "kryshka-k-kruglym-konteyneram-d-101-mm-21023",
+   "imgSource": "yans"
   },
   {
    "id": "y24072",
@@ -28091,7 +28430,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер С-12 для холодного, 375 мл, 12*12 см, черный",
-   "slug": "konteyner-s-12-dlya-kholodnogo-375-ml-12x12-sm-chernyy-2105303"
+   "slug": "konteyner-s-12-dlya-kholodnogo-375-ml-12x12-sm-chernyy-2105303",
+   "imgSource": "yans"
   },
   {
    "id": "y37656",
@@ -28152,7 +28492,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Упаковка для салатов 1300 мл, Pure craft, без крышки",
-   "slug": "upakovka-dlya-salatov-1300-ml-pure-craft-bez-kryshki-33426"
+   "slug": "upakovka-dlya-salatov-1300-ml-pure-craft-bez-kryshki-33426",
+   "imgSource": "yans"
   },
   {
    "id": "y50545",
@@ -28215,7 +28556,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Супница белая без крышки EcoSoup, 360 мл, Verde Vita",
-   "slug": "supnitsa-belaya-bez-kryshki-ecosoup-360-ml-verde-vita-334022"
+   "slug": "supnitsa-belaya-bez-kryshki-ecosoup-360-ml-verde-vita-334022",
+   "imgSource": "yans"
   },
   {
    "id": "y10097",
@@ -28272,7 +28614,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Коробка для пиццы, 360*360*40 мм, гофро, белая",
-   "slug": "korobka-dlya-pitstsy-360x360x40-mm-gofro-belaya-32037"
+   "slug": "korobka-dlya-pitstsy-360x360x40-mm-gofro-belaya-32037",
+   "imgSource": "yans"
   },
   {
    "id": "y70278",
@@ -28329,7 +28672,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка ПЭТ к контейнеру Pratico, 129*129*18 мм",
-   "slug": "kryshka-pet-k-konteyneru-pratico-129x129x18-mm-33184"
+   "slug": "kryshka-pet-k-konteyneru-pratico-129x129x18-mm-33184",
+   "imgSource": "yans"
   },
   {
    "id": "y109755",
@@ -28387,7 +28731,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Коробка для картофеля фри Eco Fry, M BASE, 137*54*103",
-   "slug": "korobka-dlya-kartofelya-fri-eco-fry-m-base-137x54x103-3300228"
+   "slug": "korobka-dlya-kartofelya-fri-eco-fry-m-base-137x54x103-3300228",
+   "imgSource": "yans"
   },
   {
    "id": "y70260",
@@ -28446,7 +28791,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер Pratico, 185*129*24 мм",
-   "slug": "konteyner-pratico-185x129x24-mm-33168"
+   "slug": "konteyner-pratico-185x129x24-mm-33168",
+   "imgSource": "yans"
   },
   {
    "id": "y27202",
@@ -28505,7 +28851,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Супница ПР МС 350 мл, d 130, 50 мм, черная",
-   "slug": "supnitsa-pr-ms-350-ml-d-130-50-mm-chernaya-2110703"
+   "slug": "supnitsa-pr-ms-350-ml-d-130-50-mm-chernaya-2110703",
+   "imgSource": "yans"
   },
   {
    "id": "y45960",
@@ -28563,7 +28910,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к салатнику OneClick, 250 мл, высокая, h 20 мм",
-   "slug": "kryshka-k-salatniku-oneclick-250-ml-vysokaya-h-20-mm-33093"
+   "slug": "kryshka-k-salatniku-oneclick-250-ml-vysokaya-h-20-mm-33093",
+   "imgSource": "yans"
   },
   {
    "id": "y107349",
@@ -28619,7 +28967,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан бумажный для мороженого, 250 мл, Bubble",
-   "slug": "stakan-bumazhnyy-dlya-morozhenogo-250-ml-bubble-331108"
+   "slug": "stakan-bumazhnyy-dlya-morozhenogo-250-ml-bubble-331108",
+   "imgSource": "yans"
   },
   {
    "id": "y108606",
@@ -28674,7 +29023,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка полимерная на бутылку с широким горлом, желтая, 38 мм",
-   "slug": "kryshka-polimernaya-na-butylku-s-shirokim-gorlom-zheltaya-38-mm-2613601"
+   "slug": "kryshka-polimernaya-na-butylku-s-shirokim-gorlom-zheltaya-38-mm-2613601",
+   "imgSource": "yans"
   },
   {
    "id": "y40703",
@@ -28735,7 +29085,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ведро с ручкой и крышкой, 1000 мл, d 122 м",
-   "slug": "vedro-s-ruchkoy-i-kryshkoy-1000-ml-d-122-m-2605401"
+   "slug": "vedro-s-ruchkoy-i-kryshkoy-1000-ml-d-122-m-2605401",
+   "imgSource": "yans"
   },
   {
    "id": "y17348",
@@ -28794,7 +29145,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер прямоугольный, 350 мл, 108*82*69 мм, Упакс Юнити",
-   "slug": "konteyner-pryamougolnyy-350-ml-108x82x69-mm-upaks-yuniti-21004"
+   "slug": "konteyner-pryamougolnyy-350-ml-108x82x69-mm-upaks-yuniti-21004",
+   "imgSource": "yans"
   },
   {
    "id": "y37881",
@@ -28856,7 +29208,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ланч-бокс самосборный OneBox, 1500 мл, крафт",
-   "slug": "lanch-boks-samosbornyy-onebox-1500-ml-kraft-3301015"
+   "slug": "lanch-boks-samosbornyy-onebox-1500-ml-kraft-3301015",
+   "imgSource": "yans"
   },
   {
    "id": "y70271",
@@ -28915,7 +29268,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер Pratico 500 мл, 168*118*38 мм",
-   "slug": "konteyner-pratico-500-ml-168x118x38-mm-33176"
+   "slug": "konteyner-pratico-500-ml-168x118x38-mm-33176",
+   "imgSource": "yans"
   },
   {
    "id": "y87344",
@@ -28975,7 +29329,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салатник Eco OpSalad 900 мл.без крышки DoEco",
-   "slug": "salatnik-eco-opsalad-900-ml-bez-kryshki-doeco-33017017"
+   "slug": "salatnik-eco-opsalad-900-ml-bez-kryshki-doeco-33017017",
+   "imgSource": "yans"
   },
   {
    "id": "y111239",
@@ -29030,7 +29385,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Упаковка для салатов 480 мл. Pure Craft без крышки",
-   "slug": "upakovka-dlya-salatov-480-ml-pure-craft-bez-kryshki-3340306"
+   "slug": "upakovka-dlya-salatov-480-ml-pure-craft-bez-kryshki-3340306",
+   "imgSource": "yans"
   },
   {
    "id": "y100868",
@@ -29087,7 +29443,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер РК-25, 3860 мл, высокий, прозрачный",
-   "slug": "konteyner-rk-25-3860-ml-vysokiy-prozrachnyy-2108410"
+   "slug": "konteyner-rk-25-3860-ml-vysokiy-prozrachnyy-2108410",
+   "imgSource": "yans"
   },
   {
    "id": "y70266",
@@ -29144,7 +29501,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка ПЭТ к контейнеру Pratico, 221*138*24 мм",
-   "slug": "kryshka-pet-k-konteyneru-pratico-221x138x24-mm-33171"
+   "slug": "kryshka-pet-k-konteyneru-pratico-221x138x24-mm-33171",
+   "imgSource": "yans"
   },
   {
    "id": "y67042",
@@ -29203,7 +29561,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер РК-19, 400 мл, с высокой крышкой, прозрачный",
-   "slug": "konteyner-rk-19-400-ml-s-vysokoy-kryshkoy-prozrachnyy-21082061"
+   "slug": "konteyner-rk-19-400-ml-s-vysokoy-kryshkoy-prozrachnyy-21082061",
+   "imgSource": "yans"
   },
   {
    "id": "y45987",
@@ -29267,7 +29626,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Коробка для лапши ECO NOODLES, 700 мл, DoECO",
-   "slug": "korobka-dlya-lapshi-eco-noodles-700-ml-doeco-3300303"
+   "slug": "korobka-dlya-lapshi-eco-noodles-700-ml-doeco-3300303",
+   "imgSource": "yans"
   },
   {
    "id": "y70276",
@@ -29326,7 +29686,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер Pratico 500 мл, 129*129*48 мм",
-   "slug": "konteyner-pratico-500-ml-129x129x48-mm-33182"
+   "slug": "konteyner-pratico-500-ml-129x129x48-mm-33182",
+   "imgSource": "yans"
   },
   {
    "id": "y87349",
@@ -29383,7 +29744,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка ПЭТ 163*163 мм. для салатника 900 мл. DoEco",
-   "slug": "kryshka-pet-163x163-mm-dlya-salatnika-900-ml-doeco-33017016"
+   "slug": "kryshka-pet-163x163-mm-dlya-salatnika-900-ml-doeco-33017016",
+   "imgSource": "yans"
   },
   {
    "id": "y70258",
@@ -29441,7 +29803,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер Pratico, 165*115*24 мм",
-   "slug": "konteyner-pratico-165x115x24-mm-33166"
+   "slug": "konteyner-pratico-165x115x24-mm-33166",
+   "imgSource": "yans"
   },
   {
    "id": "y70252",
@@ -29500,7 +29863,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер Pratico, 140*80*24 мм",
-   "slug": "konteyner-pratico-140x80x24-mm-33160"
+   "slug": "konteyner-pratico-140x80x24-mm-33160",
+   "imgSource": "yans"
   },
   {
    "id": "y70259",
@@ -29557,7 +29921,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка ПЭТ к контейнеру Pratico, 165*115*24 мм",
-   "slug": "kryshka-pet-k-konteyneru-pratico-165x115x24-mm-33167"
+   "slug": "kryshka-pet-k-konteyneru-pratico-165x115x24-mm-33167",
+   "imgSource": "yans"
   },
   {
    "id": "y63077",
@@ -29612,7 +29977,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер (ланч-бокс) с тремя секциями и крышкой, 247*206*70 мм, черный, 130 шт/уп",
-   "slug": "konteyner-lanch-boks-s-tremya-sektsiyami-i-kryshkoy-247x206x70-mm-2401403"
+   "slug": "konteyner-lanch-boks-s-tremya-sektsiyami-i-kryshkoy-247x206x70-mm-2401403",
+   "imgSource": "yans"
   },
   {
    "id": "y71809",
@@ -29669,7 +30035,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к алюм. контейнеру С130, 230 мл, Lamina",
-   "slug": "kryshka-k-alyum-konteyneru-s130-230-ml-lamina-2906301"
+   "slug": "kryshka-k-alyum-konteyneru-s130-230-ml-lamina-2906301",
+   "imgSource": "yans"
   },
   {
    "id": "y100937",
@@ -29724,7 +30091,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к контейнеру СпК 126 (12х12), прозрачная",
-   "slug": "kryshka-k-konteyneru-spk-126-12x12-prozrachnaya-2105705"
+   "slug": "kryshka-k-konteyneru-spk-126-12x12-prozrachnaya-2105705",
+   "imgSource": "yans"
   },
   {
    "id": "y70267",
@@ -29783,7 +30151,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер Pratico, 241*152*24 мм",
-   "slug": "konteyner-pratico-241x152x24-mm-33172"
+   "slug": "konteyner-pratico-241x152x24-mm-33172",
+   "imgSource": "yans"
   },
   {
    "id": "y111241",
@@ -29840,7 +30209,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бутылка квадратная 300 мл. с шир. горлом прозрачная, с белой крышкой (Yans)",
-   "slug": "butylka-kvadratnaya-300-ml-s-shir-gorlom-prozrachnaya-s-beloy-26125201"
+   "slug": "butylka-kvadratnaya-300-ml-s-shir-gorlom-prozrachnaya-s-beloy-26125201",
+   "imgSource": "yans"
   },
   {
    "id": "y37763",
@@ -29900,7 +30270,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салатник OneClick, 800 мл, крафт, изнутри черный",
-   "slug": "salatnik-oneclick-800-ml-kraft-iznutri-chernyy-3308402"
+   "slug": "salatnik-oneclick-800-ml-kraft-iznutri-chernyy-3308402",
+   "imgSource": "yans"
   },
   {
    "id": "y109371",
@@ -29955,7 +30326,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бамбуковый коврик для суши и роллов, 27х27см",
-   "slug": "bambukovyy-kovrik-dlya-sushi-i-rollov-27x27-sm-1307921"
+   "slug": "bambukovyy-kovrik-dlya-sushi-i-rollov-27x27-sm-1307921",
+   "imgSource": "yans"
   },
   {
    "id": "y71831",
@@ -30013,7 +30385,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к алюм. контейнеру для рыбы С350, 1400 мл, Lamina",
-   "slug": "kryshka-k-alyum-konteyneru-dlya-ryby-s350-1400-ml-lamina-2908702"
+   "slug": "kryshka-k-alyum-konteyneru-dlya-ryby-s350-1400-ml-lamina-2908702",
+   "imgSource": "yans"
   },
   {
    "id": "y70268",
@@ -30070,7 +30443,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка ПЭТ к контейнеру Pratico, 241*152*24 мм",
-   "slug": "kryshka-pet-k-konteyneru-pratico-241x152x24-mm-33173"
+   "slug": "kryshka-pet-k-konteyneru-pratico-241x152x24-mm-33173",
+   "imgSource": "yans"
   },
   {
    "id": "y75987",
@@ -30129,7 +30503,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер алюминиевый Y234, круглый, 1500 мл, 232*45 мм, Lamina",
-   "slug": "konteyner-alyuminievyy-y234-kruglyy-1500-ml-232x45-mm-lamina-2909401"
+   "slug": "konteyner-alyuminievyy-y234-kruglyy-1500-ml-232x45-mm-lamina-2909401",
+   "imgSource": "yans"
   },
   {
    "id": "y107347",
@@ -30185,7 +30560,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан бумажный для мороженого, 250 мл, крафт",
-   "slug": "stakan-bumazhnyy-dlya-morozhenogo-250-ml-kraft-331106"
+   "slug": "stakan-bumazhnyy-dlya-morozhenogo-250-ml-kraft-331106",
+   "imgSource": "yans"
   },
   {
    "id": "y71820",
@@ -30247,7 +30623,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер алюминиевый C350 для рыбы, 1400 мл, 350*135*55 мм, Lamina",
-   "slug": "konteyner-alyuminievyy-c350-dlya-ryby-1400-ml-350x135x55-mm-lamina-2908602"
+   "slug": "konteyner-alyuminievyy-c350-dlya-ryby-1400-ml-350x135x55-mm-lamina-2908602",
+   "imgSource": "yans"
   },
   {
    "id": "y14038",
@@ -30303,7 +30680,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Упаковка для рулетов РК-35, 1750 мл (контейнер 0360 27.6.0)",
-   "slug": "upakovka-dlya-ruletov-rk-35-1750-ml-konteyner-0360-27-6-0-2203403"
+   "slug": "upakovka-dlya-ruletov-rk-35-1750-ml-konteyner-0360-27-6-0-2203403",
+   "imgSource": "yans"
   },
   {
    "id": "y26500",
@@ -30362,7 +30740,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер РК-6Н, 610 мл, низкий, прозрачный",
-   "slug": "konteyner-rk-6n-610-ml-nizkiy-prozrachnyy-art-2107804-2107804"
+   "slug": "konteyner-rk-6n-610-ml-nizkiy-prozrachnyy-art-2107804-2107804",
+   "imgSource": "yans"
   },
   {
    "id": "y75988",
@@ -30420,7 +30799,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к алюм.контейнеру Y234, круглая, 1405 мл, 232*45 мм",
-   "slug": "kryshka-k-alyum-konteyneru-y234-kruglaya-1405-ml-232x45-mm-2909501"
+   "slug": "kryshka-k-alyum-konteyneru-y234-kruglaya-1405-ml-232x45-mm-2909501",
+   "imgSource": "yans"
   },
   {
    "id": "y53280",
@@ -30482,7 +30862,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Баскет EcoTray, 550 мл, 139*139*40 мм, крафт",
-   "slug": "basket-ecotray-550-ml-139x139x40-mm-kraft-3304204"
+   "slug": "basket-ecotray-550-ml-139x139x40-mm-kraft-3304204",
+   "imgSource": "yans"
   },
   {
    "id": "y71822",
@@ -30543,7 +30924,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер алюминиевый Y1843, 770 мл, круглый, 182*45 мм, Lamina",
-   "slug": "konteyner-alyuminievyy-y1843-770-ml-kruglyy-182x45-mm-lamina-2909001"
+   "slug": "konteyner-alyuminievyy-y1843-770-ml-kruglyy-182x45-mm-lamina-2909001",
+   "imgSource": "yans"
   },
   {
    "id": "y111082",
@@ -30600,7 +30982,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Упаковка для пончика ECO DONUT, 136*40*80, крафт",
-   "slug": "upakovka-dlya-ponchika-eco-donut-136x40x80-kraft-33075"
+   "slug": "upakovka-dlya-ponchika-eco-donut-136x40x80-kraft-33075",
+   "imgSource": "yans"
   },
   {
    "id": "y102447",
@@ -30659,7 +31042,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер СпК-126, 250 мл, черный, ВЗЛП",
-   "slug": "konteyner-spk-126-250-ml-chernyy-vzlp-2105103"
+   "slug": "konteyner-spk-126-250-ml-chernyy-vzlp-2105103",
+   "imgSource": "yans"
   },
   {
    "id": "y109344",
@@ -30714,7 +31098,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бутылка круглая 1500 мл. с узким горлом прозрачная, с крышкой (Yans)",
-   "slug": "butylka-kruglaya-1500-ml-s-uzkim-gorlom-prozrachnaya-s-kryshkoy-yans-26143201"
+   "slug": "butylka-kruglaya-1500-ml-s-uzkim-gorlom-prozrachnaya-s-kryshkoy-yans-26143201",
+   "imgSource": "yans"
   },
   {
    "id": "y74669",
@@ -30773,7 +31158,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер РК-6, 742 мл, высокий, прозрачный",
-   "slug": "konteyner-rk-6-742-ml-vysokiy-prozrachnyy-2107807"
+   "slug": "konteyner-rk-6-742-ml-vysokiy-prozrachnyy-2107807",
+   "imgSource": "yans"
   },
   {
    "id": "y73214",
@@ -30841,7 +31227,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер РК-21, 1360 мл, прозрачный",
-   "slug": "konteyner-rk-21-1360-ml-prozrachnyy-2108306"
+   "slug": "konteyner-rk-21-1360-ml-prozrachnyy-2108306",
+   "imgSource": "yans"
   },
   {
    "id": "y74057",
@@ -30898,7 +31285,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка для салатника OSQ OpSalad 500 мл",
-   "slug": "kryshka-dlya-salatnika-osq-opsalad-500-ml-3301516"
+   "slug": "kryshka-dlya-salatnika-osq-opsalad-500-ml-3301516",
+   "imgSource": "yans"
   },
   {
    "id": "y108650",
@@ -30954,7 +31342,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бутылка 100 мл, с широким горлом, прозрачная, c белой крышкой (Yans)",
-   "slug": "butylka-100-ml-s-shirokim-gorlom-prozrachnaya-s-beloy-kryshkoy-yans-26121201"
+   "slug": "butylka-100-ml-s-shirokim-gorlom-prozrachnaya-s-beloy-kryshkoy-yans-26121201",
+   "imgSource": "yans"
   },
   {
    "id": "y7295",
@@ -31013,7 +31402,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер круглый 200 мл, d 101, прозрачный",
-   "slug": "konteyner-kruglyy-200-ml-d-101-prozrachnyy-21019"
+   "slug": "konteyner-kruglyy-200-ml-d-101-prozrachnyy-21019",
+   "imgSource": "yans"
   },
   {
    "id": "y74449",
@@ -31070,7 +31460,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к контейнеру Stelo 190*135*30 мм",
-   "slug": "kryshka-k-konteyneru-stelo-190x135x30-mm-33143"
+   "slug": "kryshka-k-konteyneru-stelo-190x135x30-mm-33143",
+   "imgSource": "yans"
   },
   {
    "id": "y7297",
@@ -31129,7 +31520,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер круглый 350 мл, d 101, прозрачный",
-   "slug": "konteyner-kruglyy-350-ml-d-101-prozrachnyy-21021"
+   "slug": "konteyner-kruglyy-350-ml-d-101-prozrachnyy-21021",
+   "imgSource": "yans"
   },
   {
    "id": "y74448",
@@ -31187,7 +31579,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер Stelo, 190*130*40 мм",
-   "slug": "konteyner-stelo-190x130x40-mm-33142"
+   "slug": "konteyner-stelo-190x130x40-mm-33142",
+   "imgSource": "yans"
   },
   {
    "id": "y71819",
@@ -31244,7 +31637,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к алюм. контейнеру C3 с 3 секциями, Lamina",
-   "slug": "kryshka-k-alyum-konteyneru-c3-s-3-sektsiyami-lamina-2909901"
+   "slug": "kryshka-k-alyum-konteyneru-c3-s-3-sektsiyami-lamina-2909901",
+   "imgSource": "yans"
   },
   {
    "id": "y104582",
@@ -31302,7 +31696,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Банка для меда, 400мл, шестиугольная с крышкой",
-   "slug": "banka-dlya-meda-400-ml-shestiugolnaya-s-kryshkoy-2605002"
+   "slug": "banka-dlya-meda-400-ml-shestiugolnaya-s-kryshkoy-2605002",
+   "imgSource": "yans"
   },
   {
    "id": "y12058",
@@ -31360,7 +31755,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Коробка для пиццы, 350*350*40 мм, гофро, крафт",
-   "slug": "korobka-dlya-pitstsy-350x350x40-mm-gofro-kraft-32048"
+   "slug": "korobka-dlya-pitstsy-350x350x40-mm-gofro-kraft-32048",
+   "imgSource": "yans"
   },
   {
    "id": "y37828",
@@ -31421,7 +31817,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Супница EcoSoup, 480 мл, белая, без крышки, Verde Vita",
-   "slug": "supnitsa-ecosoup-480-ml-belaya-bez-kryshki-verde-vita-3340302"
+   "slug": "supnitsa-ecosoup-480-ml-belaya-bez-kryshki-verde-vita-3340302",
+   "imgSource": "yans"
   },
   {
    "id": "y37829",
@@ -31478,7 +31875,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бумажная крышка для супниц EcoSoup 500 мл, d 97 мм, белая, Verde Vita",
-   "slug": "bumazhnaya-kryshka-dlya-supnits-ecosoup-500-ml-d-97-mm-belaya-verde-3341102"
+   "slug": "bumazhnaya-kryshka-dlya-supnits-ecosoup-500-ml-d-97-mm-belaya-verde-3341102",
+   "imgSource": "yans"
   },
   {
    "id": "y10227",
@@ -31535,7 +31933,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Лоток 28, 225*150*28 мм, черный",
-   "slug": "lotok-28-225x150x28-mm-chernyy-2400904"
+   "slug": "lotok-28-225x150x28-mm-chernyy-2400904",
+   "imgSource": "yans"
   },
   {
    "id": "y50997",
@@ -31597,7 +31996,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Упаковка для тортов EcoCake 1900, 230*140*60 мм",
-   "slug": "upakovka-dlya-tortov-ecocake-1900-230x140x60-mm-3302605"
+   "slug": "upakovka-dlya-tortov-ecocake-1900-230x140x60-mm-3302605",
+   "imgSource": "yans"
   },
   {
    "id": "y70253",
@@ -31654,7 +32054,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка ПЭТ к контейнеру Pratico, 140*80*24 мм",
-   "slug": "kryshka-pet-k-konteyneru-pratico-140x80x24-mm-33161"
+   "slug": "kryshka-pet-k-konteyneru-pratico-140x80x24-mm-33161",
+   "imgSource": "yans"
   },
   {
    "id": "y10100",
@@ -31711,7 +32112,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Коробка для пиццы, 400*400*40 мм, гофро, крафт",
-   "slug": "korobka-dlya-pitstsy-400x400x40-mm-gofro-kraft-32040"
+   "slug": "korobka-dlya-pitstsy-400x400x40-mm-gofro-kraft-32040",
+   "imgSource": "yans"
   },
   {
    "id": "y37607",
@@ -31775,7 +32177,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер для лапши China Box, белый, 500 мл",
-   "slug": "konteyner-dlya-lapshi-china-box-belyy-500-ml-350011"
+   "slug": "konteyner-dlya-lapshi-china-box-belyy-500-ml-350011",
+   "imgSource": "yans"
   },
   {
    "id": "y16604",
@@ -31832,7 +32235,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Вилка столовая \"Премиум\", черная, 173 мм",
-   "slug": "vilka-stolovaya-premium-chernaya-173-mm-1301908"
+   "slug": "vilka-stolovaya-premium-chernaya-173-mm-1301908",
+   "imgSource": "yans"
   },
   {
    "id": "y15886",
@@ -31891,7 +32295,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка с клапаном, прозрачная, d 90 мм",
-   "slug": "kryshka-s-klapanom-prozrachnaya-d-90-mm-1202705"
+   "slug": "kryshka-s-klapanom-prozrachnaya-d-90-mm-1202705",
+   "imgSource": "yans"
   },
   {
    "id": "y109895",
@@ -31946,7 +32351,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Капхолдер для стаканов 350 мл и 400 мл",
-   "slug": "kapkholder-dlya-stakanov-350-ml-i-400-ml-1203307"
+   "slug": "kapkholder-dlya-stakanov-350-ml-i-400-ml-1203307",
+   "imgSource": "yans"
   },
   {
    "id": "y16605",
@@ -32003,7 +32409,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ложка столовая \"Премиум\", черная, 173 мм",
-   "slug": "lozhka-stolovaya-premium-chernaya-173-mm-1302008"
+   "slug": "lozhka-stolovaya-premium-chernaya-173-mm-1302008",
+   "imgSource": "yans"
   },
   {
    "id": "y27204",
@@ -32063,7 +32470,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка с клапаном и заглушкой, черная матовая, d 90 мм",
-   "slug": "kryshka-s-klapanom-i-zaglushkoy-chernaya-matovaya-d-90-mm-12028051"
+   "slug": "kryshka-s-klapanom-i-zaglushkoy-chernaya-matovaya-d-90-mm-12028051",
+   "imgSource": "yans"
   },
   {
    "id": "y102682",
@@ -32124,7 +32532,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Cтакан бумажный 350 мл, черный, однослойный, d 90 мм",
-   "slug": "stakan-bumazhnyy-350-ml-chernyy-odnosloynyy-d-90-mm-1204907"
+   "slug": "stakan-bumazhnyy-350-ml-chernyy-odnosloynyy-d-90-mm-1204907",
+   "imgSource": "yans"
   },
   {
    "id": "y102689",
@@ -32185,7 +32594,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Cтакан бумажный 350 мл, крафт, однослойный, d 90 мм",
-   "slug": "stakan-bumazhnyy-350-ml-kraft-odnosloynyy-d-90-mm-12009098"
+   "slug": "stakan-bumazhnyy-350-ml-kraft-odnosloynyy-d-90-mm-12009098",
+   "imgSource": "yans"
   },
   {
    "id": "y19672",
@@ -32240,7 +32650,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ложка столовая \"Премиум\", белая, компакт",
-   "slug": "lozhka-stolovaya-premium-belaya-kompakt-1300107"
+   "slug": "lozhka-stolovaya-premium-belaya-kompakt-1300107",
+   "imgSource": "yans"
   },
   {
    "id": "y68740",
@@ -32297,7 +32708,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка купольная, с отверстием, d 98 мм, Cyclyc",
-   "slug": "kryshka-kupolnaya-s-otverstiem-d-98-mm-cyclyc-1102508"
+   "slug": "kryshka-kupolnaya-s-otverstiem-d-98-mm-cyclyc-1102508",
+   "imgSource": "yans"
   },
   {
    "id": "y102692",
@@ -32357,7 +32769,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Cтакан бумажный 400 мл, крафт, однослойный, d 90 мм",
-   "slug": "stakan-bumazhnyy-400-ml-kraft-odnosloynyy-d-90-mm-1201128"
+   "slug": "stakan-bumazhnyy-400-ml-kraft-odnosloynyy-d-90-mm-1201128",
+   "imgSource": "yans"
   },
   {
    "id": "y105203",
@@ -32411,7 +32824,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка d-80 с питейником, черная матовая ПП",
-   "slug": "kryshka-d-80-s-piteynikom-chernaya-matovaya-pp-12025088"
+   "slug": "kryshka-d-80-s-piteynikom-chernaya-matovaya-pp-12025088",
+   "imgSource": "yans"
   },
   {
    "id": "y102685",
@@ -32471,7 +32885,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 350 мл, бумажный, для горячих напитков, белый, Verde Vita",
-   "slug": "stakan-350-ml-bumazhnyy-dlya-goryachikh-napitkov-belyy-verde-vita-1206011"
+   "slug": "stakan-350-ml-bumazhnyy-dlya-goryachikh-napitkov-belyy-verde-vita-1206011",
+   "imgSource": "yans"
   },
   {
    "id": "y68761",
@@ -32531,7 +32946,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан пластиковый, шейкер, прозрачный, 400 мл, Cyclyc",
-   "slug": "stakan-plastikovyy-sheyker-prozrachnyy-400-ml-cyclyc-1102806"
+   "slug": "stakan-plastikovyy-sheyker-prozrachnyy-400-ml-cyclyc-1102806",
+   "imgSource": "yans"
   },
   {
    "id": "y81868",
@@ -32587,7 +33003,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Вилка столовая \"Basic\", 165 мм",
-   "slug": "vilka-stolovaya-basic-165-mm-13002081"
+   "slug": "vilka-stolovaya-basic-165-mm-13002081",
+   "imgSource": "yans"
   },
   {
    "id": "y83858",
@@ -32644,7 +33061,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка d-90 с питейником, черная, тип К",
-   "slug": "kryshka-d-90-s-piteynikom-chernaya-tip-k-12028072"
+   "slug": "kryshka-d-90-s-piteynikom-chernaya-tip-k-12028072",
+   "imgSource": "yans"
   },
   {
    "id": "y102683",
@@ -32705,7 +33123,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Cтакан бумажный 400 мл, черный, однослойный, d 90 мм",
-   "slug": "stakan-bumazhnyy-400-ml-chernyy-odnosloynyy-d-90-mm-1205007"
+   "slug": "stakan-bumazhnyy-400-ml-chernyy-odnosloynyy-d-90-mm-1205007",
+   "imgSource": "yans"
   },
   {
    "id": "y66338",
@@ -32763,7 +33182,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Держатель подставка для 2 стаканов, Eco Cupholder",
-   "slug": "derzhatel-podstavka-dlya-2-stakanov-eco-cupholder-1203208"
+   "slug": "derzhatel-podstavka-dlya-2-stakanov-eco-cupholder-1203208",
+   "imgSource": "yans"
   },
   {
    "id": "y19673",
@@ -32818,7 +33238,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Вилка столовая \"Премиум\", белая, компакт",
-   "slug": "vilka-stolovaya-premium-belaya-kompakt-1300208"
+   "slug": "vilka-stolovaya-premium-belaya-kompakt-1300208",
+   "imgSource": "yans"
   },
   {
    "id": "y103984",
@@ -32879,7 +33300,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 350 мл. двухслойный, рифленый для горячего, коричневый, d 90 мм",
-   "slug": "stakan-350-ml-dvukhsloynyy-riflenyy-dlya-goryachego-korichnevyy-d-90-1201056"
+   "slug": "stakan-350-ml-dvukhsloynyy-riflenyy-dlya-goryachego-korichnevyy-d-90-1201056",
+   "imgSource": "yans"
   },
   {
    "id": "y102681",
@@ -32940,7 +33362,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 250 мл, бумажный, для горячих напитков, черный, Verde Vita",
-   "slug": "stakan-250-ml-bumazhnyy-dlya-goryachikh-napitkov-chernyy-verde-vita-1204807"
+   "slug": "stakan-250-ml-bumazhnyy-dlya-goryachikh-napitkov-chernyy-verde-vita-1204807",
+   "imgSource": "yans"
   },
   {
    "id": "y109894",
@@ -32995,7 +33418,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Капхолдер для стаканов 250 мл",
-   "slug": "kapkholder-dlya-stakanov-250-ml-1203306"
+   "slug": "kapkholder-dlya-stakanov-250-ml-1203306",
+   "imgSource": "yans"
   },
   {
    "id": "y102684",
@@ -33056,7 +33480,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Cтакан бумажный 250 мл, белый, однослойный, d 80 мм",
-   "slug": "stakan-bumazhnyy-250-ml-belyy-odnosloynyy-d-80-mm-1205511"
+   "slug": "stakan-bumazhnyy-250-ml-belyy-odnosloynyy-d-80-mm-1205511",
+   "imgSource": "yans"
   },
   {
    "id": "y105299",
@@ -33114,7 +33539,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 200мл, прозрачный",
-   "slug": "stakan-200-ml-prozrachnyy-1101107"
+   "slug": "stakan-200-ml-prozrachnyy-1101107",
+   "imgSource": "yans"
   },
   {
    "id": "y102687",
@@ -33174,7 +33600,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Cтакан бумажный 250 мл, крафт, однослойный, d 80 мм",
-   "slug": "stakan-bumazhnyy-250-ml-kraft-odnosloynyy-d-80-mm-1205631"
+   "slug": "stakan-bumazhnyy-250-ml-kraft-odnosloynyy-d-80-mm-1205631",
+   "imgSource": "yans"
   },
   {
    "id": "y102690",
@@ -33235,7 +33662,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Cтакан бумажный 400 мл, белый, однослойный, d 90 мм",
-   "slug": "stakan-bumazhnyy-400-ml-belyy-odnosloynyy-d-90-mm-1201127"
+   "slug": "stakan-bumazhnyy-400-ml-belyy-odnosloynyy-d-90-mm-1201127",
+   "imgSource": "yans"
   },
   {
    "id": "y103981",
@@ -33296,7 +33724,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 350 мл. двухслойный, рифленый для горячего, черный, d 90 мм",
-   "slug": "stakan-350-ml-dvukhsloynyy-riflenyy-dlya-goryachego-chernyy-d-90-mm-1201057"
+   "slug": "stakan-350-ml-dvukhsloynyy-riflenyy-dlya-goryachego-chernyy-d-90-mm-1201057",
+   "imgSource": "yans"
   },
   {
    "id": "y103985",
@@ -33356,7 +33785,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 400 мл. двухслойный, рифленый для горячего, коричневый, d 90 мм",
-   "slug": "stakan-400-ml-dvukhsloynyy-riflenyy-dlya-goryachego-korichnevyy-d-90-12047045"
+   "slug": "stakan-400-ml-dvukhsloynyy-riflenyy-dlya-goryachego-korichnevyy-d-90-12047045",
+   "imgSource": "yans"
   },
   {
    "id": "y104784",
@@ -33418,7 +33848,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Cтакан бумажный 350 мл, белый, двухслойный, d 90 мм",
-   "slug": "stakan-bumazhnyy-350-ml-belyy-dvukhsloynyy-d-90-mm-1201061"
+   "slug": "stakan-bumazhnyy-350-ml-belyy-dvukhsloynyy-d-90-mm-1201061",
+   "imgSource": "yans"
   },
   {
    "id": "y104786",
@@ -33480,7 +33911,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Cтакан бумажный 350 мл, крафт, двухслойный, d 90 мм",
-   "slug": "stakan-bumazhnyy-350-ml-kraft-dvukhsloynyy-d-90-mm-1201062"
+   "slug": "stakan-bumazhnyy-350-ml-kraft-dvukhsloynyy-d-90-mm-1201062",
+   "imgSource": "yans"
   },
   {
    "id": "y102688",
@@ -33540,7 +33972,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Cтакан бумажный 350 мл, красный, однослойный, d 90 мм",
-   "slug": "stakan-bumazhnyy-350-ml-krasnyy-odnosloynyy-d-90-mm-1205205"
+   "slug": "stakan-bumazhnyy-350-ml-krasnyy-odnosloynyy-d-90-mm-1205205",
+   "imgSource": "yans"
   },
   {
    "id": "y7278",
@@ -33599,7 +34032,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан пластиковый, белый, 200 мл",
-   "slug": "stakan-plastikovyy-belyy-200-ml-11011"
+   "slug": "stakan-plastikovyy-belyy-200-ml-11011",
+   "imgSource": "yans"
   },
   {
    "id": "y68742",
@@ -33659,7 +34093,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан пластиковый, шейкер, прозрачный, 300 мл, Cyclyc",
-   "slug": "stakan-plastikovyy-sheyker-prozrachnyy-300-ml-cyclyc-1102603"
+   "slug": "stakan-plastikovyy-sheyker-prozrachnyy-300-ml-cyclyc-1102603",
+   "imgSource": "yans"
   },
   {
    "id": "y108548",
@@ -33719,7 +34154,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 350 мл, бумажный, однослойный, бирюзовый Verde Vita",
-   "slug": "stakan-350-ml-bumazhnyy-odnosloynyy-biryuzovyy-verde-vita-1205928"
+   "slug": "stakan-350-ml-bumazhnyy-odnosloynyy-biryuzovyy-verde-vita-1205928",
+   "imgSource": "yans"
   },
   {
    "id": "y104785",
@@ -33781,7 +34217,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Cтакан бумажный 400 мл, белый, двухслойный, d 90 мм",
-   "slug": "stakan-bumazhnyy-400-ml-belyy-dvukhsloynyy-d-90-mm-1204711"
+   "slug": "stakan-bumazhnyy-400-ml-belyy-dvukhsloynyy-d-90-mm-1204711",
+   "imgSource": "yans"
   },
   {
    "id": "y103982",
@@ -33841,7 +34278,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 400 мл. двухслойный, рифленый для горячего, черный, d 90 мм",
-   "slug": "stakan-400-ml-dvukhsloynyy-riflenyy-dlya-goryachego-chernyy-d-90-mm-12047046"
+   "slug": "stakan-400-ml-dvukhsloynyy-riflenyy-dlya-goryachego-chernyy-d-90-mm-12047046",
+   "imgSource": "yans"
   },
   {
    "id": "y36963",
@@ -33901,7 +34339,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка с клапаном и заглушкой, оранжевая матовая, d 90 мм",
-   "slug": "kryshka-s-klapanom-i-zaglushkoy-oranzhevaya-matovaya-d-90-mm-12028057"
+   "slug": "kryshka-s-klapanom-i-zaglushkoy-oranzhevaya-matovaya-d-90-mm-12028057",
+   "imgSource": "yans"
   },
   {
    "id": "y106100",
@@ -33959,7 +34398,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка черная, d-90, без заглушки тип А",
-   "slug": "kryshka-chernaya-d-90-bez-zaglushki-tip-a-120280511"
+   "slug": "kryshka-chernaya-d-90-bez-zaglushki-tip-a-120280511",
+   "imgSource": "yans"
   },
   {
    "id": "y104787",
@@ -34021,7 +34461,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Cтакан бумажный 400 мл, крафт, двухслойный, d 90 мм",
-   "slug": "stakan-bumazhnyy-400-ml-kraft-dvukhsloynyy-d-90-mm-1204712"
+   "slug": "stakan-bumazhnyy-400-ml-kraft-dvukhsloynyy-d-90-mm-1204712",
+   "imgSource": "yans"
   },
   {
    "id": "y54237",
@@ -34080,7 +34521,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан Bubble Cup, прозрачный, 500 мл",
-   "slug": "stakan-bubble-cup-prozrachnyy-500-ml-1104301"
+   "slug": "stakan-bubble-cup-prozrachnyy-500-ml-1104301",
+   "imgSource": "yans"
   },
   {
    "id": "y50661",
@@ -34138,7 +34580,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет для приборов с плоским дном, 80*220 мм, крафт",
-   "slug": "paket-dlya-priborov-s-ploskim-dnom-80x220-mm-kraft-3703303"
+   "slug": "paket-dlya-priborov-s-ploskim-dnom-80x220-mm-kraft-3703303",
+   "imgSource": "yans"
   },
   {
    "id": "y19560",
@@ -34193,7 +34636,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ложка чайная \"Премиум\", белая, компакт",
-   "slug": "lozhka-chaynaya-premium-belaya-kompakt-1300303"
+   "slug": "lozhka-chaynaya-premium-belaya-kompakt-1300303",
+   "imgSource": "yans"
   },
   {
    "id": "y97760",
@@ -34249,7 +34693,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тарелка плоская d-180, бумажная  Крафт (Verde Vita)",
-   "slug": "tarelka-ploskaya-d-180-bumazhnaya-kraft-verde-vita-3305115"
+   "slug": "tarelka-ploskaya-d-180-bumazhnaya-kraft-verde-vita-3305115",
+   "imgSource": "yans"
   },
   {
    "id": "y103980",
@@ -34310,7 +34755,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 250 мл. двухслойный, рифленый для горячего, черный, d 80 мм",
-   "slug": "stakan-250-ml-dvukhsloynyy-riflenyy-dlya-goryachego-chernyy-d-80-mm-1205844"
+   "slug": "stakan-250-ml-dvukhsloynyy-riflenyy-dlya-goryachego-chernyy-d-80-mm-1205844",
+   "imgSource": "yans"
   },
   {
    "id": "y27794",
@@ -34370,7 +34816,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка с клапаном и заглушкой, белая матовая, d 90 мм",
-   "slug": "kryshka-s-klapanom-i-zaglushkoy-belaya-matovaya-d-90-mm-1202709"
+   "slug": "kryshka-s-klapanom-i-zaglushkoy-belaya-matovaya-d-90-mm-1202709",
+   "imgSource": "yans"
   },
   {
    "id": "y7115",
@@ -34427,7 +34874,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Держатель подставка для 2 стаканов",
-   "slug": "derzhatel-podstavka-dlya-2-stakanov-12031"
+   "slug": "derzhatel-podstavka-dlya-2-stakanov-12031",
+   "imgSource": "yans"
   },
   {
    "id": "y72941",
@@ -34485,7 +34933,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан пластиковый, шейкер, прозрачный, 500 мл, Cyclyc",
-   "slug": "stakan-plastikovyy-sheyker-prozrachnyy-500-ml-cyclyc-1103004"
+   "slug": "stakan-plastikovyy-sheyker-prozrachnyy-500-ml-cyclyc-1103004",
+   "imgSource": "yans"
   },
   {
    "id": "y16815",
@@ -34541,7 +34990,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Нож столовый \"Премиум\", черный, 178 мм",
-   "slug": "nozh-stolovyy-premium-chernyy-178-mm-1301808"
+   "slug": "nozh-stolovyy-premium-chernyy-178-mm-1301808",
+   "imgSource": "yans"
   },
   {
    "id": "y102691",
@@ -34602,7 +35052,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Cтакан бумажный 400 мл, красный, однослойный, d 90 мм",
-   "slug": "stakan-bumazhnyy-400-ml-krasnyy-odnosloynyy-d-90-mm-1205305"
+   "slug": "stakan-bumazhnyy-400-ml-krasnyy-odnosloynyy-d-90-mm-1205305",
+   "imgSource": "yans"
   },
   {
    "id": "y68741",
@@ -34662,7 +35113,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан шейкер пластиковый, прозрачный, 200 мл, Cyclyc",
-   "slug": "stakan-sheyker-plastikovyy-prozrachnyy-200-ml-cyclyc-1102404"
+   "slug": "stakan-sheyker-plastikovyy-prozrachnyy-200-ml-cyclyc-1102404",
+   "imgSource": "yans"
   },
   {
    "id": "y37162",
@@ -34719,7 +35171,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка плоская к стаканам Bubble Cup, d 90 мм",
-   "slug": "kryshka-ploskaya-k-stakanam-bubble-cup-d-90-mm-11045"
+   "slug": "kryshka-ploskaya-k-stakanam-bubble-cup-d-90-mm-11045",
+   "imgSource": "yans"
   },
   {
    "id": "y103983",
@@ -34780,7 +35233,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 250 мл. двухслойный, рифленый для горячего, коричневый, d 80 мм",
-   "slug": "stakan-250-ml-dvukhsloynyy-riflenyy-dlya-goryachego-korichnevyy-d-80-1205855"
+   "slug": "stakan-250-ml-dvukhsloynyy-riflenyy-dlya-goryachego-korichnevyy-d-80-1205855",
+   "imgSource": "yans"
   },
   {
    "id": "y75289",
@@ -34838,7 +35292,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка плоская типа Е, с питейником, прозрачная, d 90 мм",
-   "slug": "kryshka-ploskaya-tipa-e-s-piteynikom-prozrachnaya-d-90-mm-12028069"
+   "slug": "kryshka-ploskaya-tipa-e-s-piteynikom-prozrachnaya-d-90-mm-12028069",
+   "imgSource": "yans"
   },
   {
    "id": "y68762",
@@ -34895,7 +35350,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка плоская, с крестообразным отверстием, d 98 мм, Cyclyc",
-   "slug": "kryshka-ploskaya-s-krestoobraznym-otverstiem-d-98-mm-cyclyc-1102713"
+   "slug": "kryshka-ploskaya-s-krestoobraznym-otverstiem-d-98-mm-cyclyc-1102713",
+   "imgSource": "yans"
   },
   {
    "id": "y108550",
@@ -34953,7 +35409,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 350 мл, бумажный, однослойный, оранжевый Verde Vita",
-   "slug": "stakan-350-ml-bumazhnyy-odnosloynyy-oranzhevyy-verde-vita-1205930"
+   "slug": "stakan-350-ml-bumazhnyy-odnosloynyy-oranzhevyy-verde-vita-1205930",
+   "imgSource": "yans"
   },
   {
    "id": "y111255",
@@ -35009,7 +35466,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка d-90, белая, тип К (новинка)",
-   "slug": "kryshka-d-90-belaya-tip-k-novinka-120280744"
+   "slug": "kryshka-d-90-belaya-tip-k-novinka-120280744",
+   "imgSource": "yans"
   },
   {
    "id": "y108597",
@@ -35069,7 +35527,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 400 мл, бумажный, однослойный, бирюзовый Verde Vita",
-   "slug": "stakan-400-ml-bumazhnyy-odnosloynyy-biryuzovyy-verde-vita-1201129"
+   "slug": "stakan-400-ml-bumazhnyy-odnosloynyy-biryuzovyy-verde-vita-1201129",
+   "imgSource": "yans"
   },
   {
    "id": "y34202",
@@ -35128,7 +35587,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан пластиковый, матовый, 500 мл",
-   "slug": "stakan-plastikovyy-matovyy-500-ml-11036"
+   "slug": "stakan-plastikovyy-matovyy-500-ml-11036",
+   "imgSource": "yans"
   },
   {
    "id": "y108599",
@@ -35186,7 +35646,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 400 мл, бумажный, однослойный, оранжевый Verde Vita",
-   "slug": "stakan-400-ml-bumazhnyy-odnosloynyy-oranzhevyy-verde-vita-1201131"
+   "slug": "stakan-400-ml-bumazhnyy-odnosloynyy-oranzhevyy-verde-vita-1201131",
+   "imgSource": "yans"
   },
   {
    "id": "y85436",
@@ -35244,7 +35705,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Деревянная вилка, 160 мм, 100 шт/уп, Verde Vita",
-   "slug": "derevyannaya-vilka-160-mm-100-sht-up-verde-vita-13403041"
+   "slug": "derevyannaya-vilka-160-mm-100-sht-up-verde-vita-13403041",
+   "imgSource": "yans"
   },
   {
    "id": "y108547",
@@ -35302,7 +35764,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 250 мл, бумажный, однослойный, оранжевый Verde Vita",
-   "slug": "stakan-250-ml-bumazhnyy-odnosloynyy-oranzhevyy-verde-vita-1205635"
+   "slug": "stakan-250-ml-bumazhnyy-odnosloynyy-oranzhevyy-verde-vita-1205635",
+   "imgSource": "yans"
   },
   {
    "id": "y105202",
@@ -35363,7 +35826,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Cтакан бумажный 250 мл, крафт, двухслойный, d 82 мм (+ крышки 12025088, 12025021)",
-   "slug": "stakan-bumazhnyy-250-ml-kraft-dvukhsloynyy-d-82-mm-kryshki-12025088-1205815"
+   "slug": "stakan-bumazhnyy-250-ml-kraft-dvukhsloynyy-d-82-mm-kryshki-12025088-1205815",
+   "imgSource": "yans"
   },
   {
    "id": "y83864",
@@ -35421,7 +35885,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка d-80 с питейником, белая, тип К",
-   "slug": "kryshka-d-80-s-piteynikom-belaya-tip-k-1202524"
+   "slug": "kryshka-d-80-s-piteynikom-belaya-tip-k-1202524",
+   "imgSource": "yans"
   },
   {
    "id": "y108545",
@@ -35480,7 +35945,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 250 мл, бумажный, однослойный, бирюзовый Verde Vita",
-   "slug": "stakan-250-ml-bumazhnyy-odnosloynyy-biryuzovyy-verde-vita-1205633"
+   "slug": "stakan-250-ml-bumazhnyy-odnosloynyy-biryuzovyy-verde-vita-1205633",
+   "imgSource": "yans"
   },
   {
    "id": "y107352",
@@ -35538,7 +36004,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 100 мл, бумажный, белый, однослойный Verde Vita",
-   "slug": "stakan-100-ml-bumazhnyy-belyy-odnosloynyy-verde-vita-1200106"
+   "slug": "stakan-100-ml-bumazhnyy-belyy-odnosloynyy-verde-vita-1200106",
+   "imgSource": "yans"
   },
   {
    "id": "y108549",
@@ -35596,7 +36063,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 350 мл, бумажный, однослойный, желтый Verde Vita",
-   "slug": "stakan-350-ml-bumazhnyy-odnosloynyy-zheltyy-verde-vita-1205929"
+   "slug": "stakan-350-ml-bumazhnyy-odnosloynyy-zheltyy-verde-vita-1205929",
+   "imgSource": "yans"
   },
   {
    "id": "y105294",
@@ -35659,7 +36127,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 400 мл, бумажный, для горячих напитков, черный, Verde Vita",
-   "slug": "stakan-400-ml-bumazhnyy-dlya-goryachikh-napitkov-chernyy-verde-vita-1204710"
+   "slug": "stakan-400-ml-bumazhnyy-dlya-goryachikh-napitkov-chernyy-verde-vita-1204710",
+   "imgSource": "yans"
   },
   {
    "id": "y108602",
@@ -35718,7 +36187,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 200 мл, белый (Daratek)",
-   "slug": "stakan-200-ml-belyy-daratek-1101108"
+   "slug": "stakan-200-ml-belyy-daratek-1101108",
+   "imgSource": "yans"
   },
   {
    "id": "y105201",
@@ -35780,7 +36250,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Cтакан бумажный 250 мл, белый, двухслойный, d 82 мм (крышка к стакану 12025088 и 12025021)",
-   "slug": "stakan-bumazhnyy-250-ml-belyy-dvukhsloynyy-d-82-mm-kryshka-k-stakanu-1205814"
+   "slug": "stakan-bumazhnyy-250-ml-belyy-dvukhsloynyy-d-82-mm-kryshka-k-stakanu-1205814",
+   "imgSource": "yans"
   },
   {
    "id": "y97759",
@@ -35835,7 +36306,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тарелка d-180, бумажная  Крафт (Verde Vita)",
-   "slug": "tarelka-d-180-bumazhnaya-kraft-verde-vita-3305113"
+   "slug": "tarelka-d-180-bumazhnaya-kraft-verde-vita-3305113",
+   "imgSource": "yans"
   },
   {
    "id": "y31347",
@@ -35895,7 +36367,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка с клапаном и заглушкой, красная матовая, d 90 мм",
-   "slug": "kryshka-s-klapanom-i-zaglushkoy-krasnaya-matovaya-d-90-mm-12028055"
+   "slug": "kryshka-s-klapanom-i-zaglushkoy-krasnaya-matovaya-d-90-mm-12028055",
+   "imgSource": "yans"
   },
   {
    "id": "y28892",
@@ -35955,7 +36428,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка с клапаном и заглушкой, темно-зеленая матовая, d 90 мм",
-   "slug": "kryshka-s-klapanom-i-zaglushkoy-temno-zelenaya-matovaya-d-90-mm-12028052"
+   "slug": "kryshka-s-klapanom-i-zaglushkoy-temno-zelenaya-matovaya-d-90-mm-12028052",
+   "imgSource": "yans"
   },
   {
    "id": "y102745",
@@ -36011,7 +36485,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тарелка плоская d-230, бумажная  Крафт (Verde Vita)",
-   "slug": "tarelka-ploskaya-d-230-bumazhnaya-kraft-verde-vita-3305114"
+   "slug": "tarelka-ploskaya-d-230-bumazhnaya-kraft-verde-vita-3305114",
+   "imgSource": "yans"
   },
   {
    "id": "y34201",
@@ -36068,7 +36543,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан пластиковый, матовый, 375 мл",
-   "slug": "stakan-plastikovyy-matovyy-375-ml-11035"
+   "slug": "stakan-plastikovyy-matovyy-375-ml-11035",
+   "imgSource": "yans"
   },
   {
    "id": "y7989",
@@ -36124,7 +36600,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан Кристалл, 200 мл",
-   "slug": "stakan-kristall-200-ml-13303"
+   "slug": "stakan-kristall-200-ml-13303",
+   "imgSource": "yans"
   },
   {
    "id": "y108598",
@@ -36182,7 +36659,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 400 мл, бумажный, однослойный, желтый Verde Vita",
-   "slug": "stakan-400-ml-bumazhnyy-odnosloynyy-zheltyy-verde-vita-1201130"
+   "slug": "stakan-400-ml-bumazhnyy-odnosloynyy-zheltyy-verde-vita-1201130",
+   "imgSource": "yans"
   },
   {
    "id": "y108546",
@@ -36238,7 +36716,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 250 мл, бумажный, однослойный, желтый Verde Vita",
-   "slug": "stakan-250-ml-bumazhnyy-odnosloynyy-zheltyy-verde-vita-1205634"
+   "slug": "stakan-250-ml-bumazhnyy-odnosloynyy-zheltyy-verde-vita-1205634",
+   "imgSource": "yans"
   },
   {
    "id": "y83859",
@@ -36296,7 +36775,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка d-80 с питейником, черная, тип К",
-   "slug": "kryshka-d-80-s-piteynikom-chernaya-tip-k-1202523"
+   "slug": "kryshka-d-80-s-piteynikom-chernaya-tip-k-1202523",
+   "imgSource": "yans"
   },
   {
    "id": "y43149",
@@ -36350,7 +36830,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Набор \"Эконом\" 3/1, белый (вилка, ложка столовая, салфетка белая), 300 шт/кор",
-   "slug": "nabor-ekonom-3-1-belyy-vilka-lozhka-stolovaya-salfetka-belaya-300-sht-1300041"
+   "slug": "nabor-ekonom-3-1-belyy-vilka-lozhka-stolovaya-salfetka-belaya-300-sht-1300041",
+   "imgSource": "yans"
   },
   {
    "id": "y30631",
@@ -36404,7 +36885,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Вилка столовая \"Премиум\", прозрачная, 180 мм",
-   "slug": "vilka-stolovaya-premium-prozrachnaya-180-mm-1301914"
+   "slug": "vilka-stolovaya-premium-prozrachnaya-180-mm-1301914",
+   "imgSource": "yans"
   },
   {
    "id": "y85437",
@@ -36461,7 +36943,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Деревянная ложка, 160 мм, 100 шт/уп, Verde Vita",
-   "slug": "derevyannaya-lozhka-160-mm-100-sht-up-verde-vita-13404041"
+   "slug": "derevyannaya-lozhka-160-mm-100-sht-up-verde-vita-13404041",
+   "imgSource": "yans"
   },
   {
    "id": "y34203",
@@ -36519,7 +37002,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан пластиковый, матовый, 650 мл",
-   "slug": "stakan-plastikovyy-matovyy-650-ml-11037"
+   "slug": "stakan-plastikovyy-matovyy-650-ml-11037",
+   "imgSource": "yans"
   },
   {
    "id": "y107354",
@@ -36577,7 +37061,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 185 мл, бумажный, черный, однослойный Verde Vita",
-   "slug": "stakan-185-ml-bumazhnyy-chernyy-odnosloynyy-verde-vita-1200108"
+   "slug": "stakan-185-ml-bumazhnyy-chernyy-odnosloynyy-verde-vita-1200108",
+   "imgSource": "yans"
   },
   {
    "id": "y68763",
@@ -36634,7 +37119,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка купольная, без отверстия, d 92 мм, Cyclyc",
-   "slug": "kryshka-kupolnaya-bez-otverstiya-d-92-mm-cyclyc-1102904"
+   "slug": "kryshka-kupolnaya-bez-otverstiya-d-92-mm-cyclyc-1102904",
+   "imgSource": "yans"
   },
   {
    "id": "y19564",
@@ -36689,7 +37175,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Нож столовый \"Премиум\", белый, компакт",
-   "slug": "nozh-stolovyy-premium-belyy-kompakt-1300404"
+   "slug": "nozh-stolovyy-premium-belyy-kompakt-1300404",
+   "imgSource": "yans"
   },
   {
    "id": "y75838",
@@ -36747,7 +37234,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка купольная, с отверстием, d 92 мм, Cyclyc",
-   "slug": "kryshka-kupolnaya-s-otverstiem-d-92-mm-cyclyc-1102507"
+   "slug": "kryshka-kupolnaya-s-otverstiem-d-92-mm-cyclyc-1102507",
+   "imgSource": "yans"
   },
   {
    "id": "y37166",
@@ -36805,7 +37293,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка купольная, к стаканам Bubble Cup, d 90 мм",
-   "slug": "kryshka-kupolnaya-k-stakanam-bubble-cup-d-90-mm-11046"
+   "slug": "kryshka-kupolnaya-k-stakanam-bubble-cup-d-90-mm-11046",
+   "imgSource": "yans"
   },
   {
    "id": "y111243",
@@ -36861,7 +37350,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка d-90 с клапаном, синяя матовая с питейником, ПП",
-   "slug": "kryshka-d-90-s-klapanom-sinyaya-matovaya-s-piteynikom-pp-120280566"
+   "slug": "kryshka-d-90-s-klapanom-sinyaya-matovaya-s-piteynikom-pp-120280566",
+   "imgSource": "yans"
   },
   {
    "id": "y105417",
@@ -36919,7 +37409,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка d-80 с клапаном, черная ПС (для стаканов 1205815, 1205813, 1205814)",
-   "slug": "kryshka-d-80-s-klapanom-chernaya-ps-dlya-stakanov-1205815-1205813-12025021"
+   "slug": "kryshka-d-80-s-klapanom-chernaya-ps-dlya-stakanov-1205815-1205813-12025021",
+   "imgSource": "yans"
   },
   {
    "id": "y19988",
@@ -36976,7 +37467,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка купольная, с отверстием, d 92 мм",
-   "slug": "kryshka-kupolnaya-s-otverstiem-d-92-mm-1102505"
+   "slug": "kryshka-kupolnaya-s-otverstiem-d-92-mm-1102505",
+   "imgSource": "yans"
   },
   {
    "id": "y104661",
@@ -37028,7 +37520,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Набор \"Премиум\" 2/1, черный (вилка, ложка)",
-   "slug": "nabor-premium-2-1-chernyy-vilka-lozhka-1300042"
+   "slug": "nabor-premium-2-1-chernyy-vilka-lozhka-1300042",
+   "imgSource": "yans"
   },
   {
    "id": "y109954",
@@ -37085,7 +37578,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка d-80 с питейником, Прозрачная, тип Е",
-   "slug": "kryshka-d-80-s-piteynikom-prozrachnaya-tip-e-1202406"
+   "slug": "kryshka-d-80-s-piteynikom-prozrachnaya-tip-e-1202406",
+   "imgSource": "yans"
   },
   {
    "id": "y81866",
@@ -37141,7 +37635,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ложка чайная \"Basic\", белая, 125 мм",
-   "slug": "lozhka-chaynaya-basic-belaya-125-mm-1300312"
+   "slug": "lozhka-chaynaya-basic-belaya-125-mm-1300312",
+   "imgSource": "yans"
   },
   {
    "id": "y38012",
@@ -37201,7 +37696,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка с клапаном и заглушкой, голубая матовая, d 80 мм",
-   "slug": "kryshka-s-klapanom-i-zaglushkoy-golubaya-matovaya-d-80-mm-1202513"
+   "slug": "kryshka-s-klapanom-i-zaglushkoy-golubaya-matovaya-d-80-mm-1202513",
+   "imgSource": "yans"
   },
   {
    "id": "y19986",
@@ -37258,7 +37754,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан пластиковый, шейкер, прозрачный, 500 мл",
-   "slug": "stakan-plastikovyy-sheyker-prozrachnyy-500-ml-1103002"
+   "slug": "stakan-plastikovyy-sheyker-prozrachnyy-500-ml-1103002",
+   "imgSource": "yans"
   },
   {
    "id": "y111247",
@@ -37314,7 +37811,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 500 мл BUBBLE, прозрачный матовый",
-   "slug": "stakan-500-ml-bubble-prozrachnyy-matovyy-1103604"
+   "slug": "stakan-500-ml-bubble-prozrachnyy-matovyy-1103604",
+   "imgSource": "yans"
   },
   {
    "id": "y36769",
@@ -37370,7 +37868,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Нож столовый \"Кристалл\", черный, 180 мм",
-   "slug": "nozh-stolovyy-kristall-chernyy-180-mm-1301813"
+   "slug": "nozh-stolovyy-kristall-chernyy-180-mm-1301813",
+   "imgSource": "yans"
   },
   {
    "id": "y104040",
@@ -37425,7 +37924,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тарелка d-230, бумажная  Крафт (Verde Vita)",
-   "slug": "tarelka-d-230-bumazhnaya-kraft-verde-vita-3305112"
+   "slug": "tarelka-d-230-bumazhnaya-kraft-verde-vita-3305112",
+   "imgSource": "yans"
   },
   {
    "id": "y47448",
@@ -37485,7 +37985,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка с клапаном и заглушкой, салатовая матовая, d 80 мм",
-   "slug": "kryshka-s-klapanom-i-zaglushkoy-salatovaya-matovaya-d-80-mm-1202521"
+   "slug": "kryshka-s-klapanom-i-zaglushkoy-salatovaya-matovaya-d-80-mm-1202521",
+   "imgSource": "yans"
   },
   {
    "id": "y111246",
@@ -37542,7 +38043,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 360 мл BUBBLE, прозрачный матовый",
-   "slug": "stakan-360-ml-bubble-prozrachnyy-matovyy-1103502"
+   "slug": "stakan-360-ml-bubble-prozrachnyy-matovyy-1103502",
+   "imgSource": "yans"
   },
   {
    "id": "y107595",
@@ -37598,7 +38100,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка плоская с заглушкой к стаканам Bubble Cup",
-   "slug": "kryshka-ploskaya-s-zaglushkoy-k-stakanam-bubble-cup-1104502"
+   "slug": "kryshka-ploskaya-s-zaglushkoy-k-stakanam-bubble-cup-1104502",
+   "imgSource": "yans"
   },
   {
    "id": "y78156",
@@ -37655,7 +38158,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка купольная без отверстия, d 98 мм, ПЭТ, Cyclyc",
-   "slug": "kryshka-kupolnaya-bez-otverstiya-d-98-mm-pet-cyclyc-1102905"
+   "slug": "kryshka-kupolnaya-bez-otverstiya-d-98-mm-pet-cyclyc-1102905",
+   "imgSource": "yans"
   },
   {
    "id": "y43839",
@@ -37715,7 +38219,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка с клапаном и заглушкой, оранжевая матовая, d 80 мм",
-   "slug": "kryshka-s-klapanom-i-zaglushkoy-oranzhevaya-matovaya-d-80-mm-1202518"
+   "slug": "kryshka-s-klapanom-i-zaglushkoy-oranzhevaya-matovaya-d-80-mm-1202518",
+   "imgSource": "yans"
   },
   {
    "id": "y102699",
@@ -37777,7 +38282,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 400 мл, для горячего, черный, ПП",
-   "slug": "stakan-400-ml-dlya-goryachego-chernyy-pp-11060"
+   "slug": "stakan-400-ml-dlya-goryachego-chernyy-pp-11060",
+   "imgSource": "yans"
   },
   {
    "id": "y107351",
@@ -37835,7 +38341,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 100 мл, бумажный, черный, однослойный Verde Vita",
-   "slug": "stakan-100-ml-bumazhnyy-chernyy-odnosloynyy-verde-vita-1200105"
+   "slug": "stakan-100-ml-bumazhnyy-chernyy-odnosloynyy-verde-vita-1200105",
+   "imgSource": "yans"
   },
   {
    "id": "y101737",
@@ -37898,7 +38405,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан для горячих напитков 350 мл, черный, ПП",
-   "slug": "stakan-dlya-goryachikh-napitkov-350-ml-chernyy-pp-11056"
+   "slug": "stakan-dlya-goryachikh-napitkov-350-ml-chernyy-pp-11056",
+   "imgSource": "yans"
   },
   {
    "id": "y10412",
@@ -37957,7 +38465,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан пластиковый, прозрачный, 330-400 мл",
-   "slug": "stakan-plastikovyy-prozrachnyy-330-400-ml-1101401"
+   "slug": "stakan-plastikovyy-prozrachnyy-330-400-ml-1101401",
+   "imgSource": "yans"
   },
   {
    "id": "y75841",
@@ -38016,7 +38525,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Креманка квадратная, прозрачная, 350 мл",
-   "slug": "kremanka-kvadratnaya-prozrachnaya-350-ml-2203807"
+   "slug": "kremanka-kvadratnaya-prozrachnaya-350-ml-2203807",
+   "imgSource": "yans"
   },
   {
    "id": "y7995",
@@ -38074,7 +38584,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бокал для мартини, 100 мл",
-   "slug": "bokal-dlya-martini-100-ml-13317"
+   "slug": "bokal-dlya-martini-100-ml-13317",
+   "imgSource": "yans"
   },
   {
    "id": "y7997",
@@ -38132,7 +38643,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бокал для шампанского \"Конус\" на низкой ножке, 100 мл",
-   "slug": "bokal-dlya-shampanskogo-konus-na-nizkoy-nozhke-100-ml-13319"
+   "slug": "bokal-dlya-shampanskogo-konus-na-nizkoy-nozhke-100-ml-13319",
+   "imgSource": "yans"
   },
   {
    "id": "y111249",
@@ -38188,7 +38700,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 500 мл U-CUP, прозрачный матовый",
-   "slug": "stakan-500-ml-u-cup-prozrachnyy-matovyy-1103605"
+   "slug": "stakan-500-ml-u-cup-prozrachnyy-matovyy-1103605",
+   "imgSource": "yans"
   },
   {
    "id": "y106552",
@@ -38248,7 +38761,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан c квадратным дном 500 мл. прозрачный",
-   "slug": "stakan-s-kvadratnym-dnom-500-ml-prozrachnyy-1104308"
+   "slug": "stakan-s-kvadratnym-dnom-500-ml-prozrachnyy-1104308",
+   "imgSource": "yans"
   },
   {
    "id": "y107356",
@@ -38306,7 +38820,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 185 мл, бумажный, крафт, однослойный Verde Vita",
-   "slug": "stakan-185-ml-bumazhnyy-kraft-odnosloynyy-verde-vita-1200110"
+   "slug": "stakan-185-ml-bumazhnyy-kraft-odnosloynyy-verde-vita-1200110",
+   "imgSource": "yans"
   },
   {
    "id": "y107355",
@@ -38364,7 +38879,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 185 мл, бумажный, белый, однослойный Verde Vita",
-   "slug": "stakan-185-ml-bumazhnyy-belyy-odnosloynyy-verde-vita-1200109"
+   "slug": "stakan-185-ml-bumazhnyy-belyy-odnosloynyy-verde-vita-1200109",
+   "imgSource": "yans"
   },
   {
    "id": "y111256",
@@ -38420,7 +38936,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 400 мл Bubble Cup с квадратным дном, прозрачный матовый",
-   "slug": "stakan-400-ml-bubble-cup-s-kvadratnym-dnom-prozrachnyy-matovyy-1103504"
+   "slug": "stakan-400-ml-bubble-cup-s-kvadratnym-dnom-prozrachnyy-matovyy-1103504",
+   "imgSource": "yans"
   },
   {
    "id": "y109802",
@@ -38474,7 +38991,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 100 мл, прозрачный (ПП)",
-   "slug": "stakan-100-ml-prozrachnyy-pp-1100103"
+   "slug": "stakan-100-ml-prozrachnyy-pp-1100103",
+   "imgSource": "yans"
   },
   {
    "id": "y8003",
@@ -38534,7 +39052,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Фуршетная форма \"Куб\", 60 мл",
-   "slug": "furshetnaya-forma-kub-60-ml-13311"
+   "slug": "furshetnaya-forma-kub-60-ml-13311",
+   "imgSource": "yans"
   },
   {
    "id": "y101735",
@@ -38597,7 +39116,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 250 мл, для горячего, крафт, ПП",
-   "slug": "stakan-250-ml-dlya-goryachego-kraft-pp-11053"
+   "slug": "stakan-250-ml-dlya-goryachego-kraft-pp-11053",
+   "imgSource": "yans"
   },
   {
    "id": "y75839",
@@ -38656,7 +39176,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка плоская, с питейником, d 98 мм, Cyclyc",
-   "slug": "kryshka-ploskaya-s-piteynikom-d-98-mm-cyclyc-1102714"
+   "slug": "kryshka-ploskaya-s-piteynikom-d-98-mm-cyclyc-1102714",
+   "imgSource": "yans"
   },
   {
    "id": "y43893",
@@ -38713,7 +39234,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка бумажная d-80, черная Coffee",
-   "slug": "kryshka-bumazhnaya-d-80-chernaya-coffee-1202519"
+   "slug": "kryshka-bumazhnaya-d-80-chernaya-coffee-1202519",
+   "imgSource": "yans"
   },
   {
    "id": "y36961",
@@ -38772,7 +39294,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка с клапаном и заглушкой, желтая матовая, d 80 мм",
-   "slug": "kryshka-s-klapanom-i-zaglushkoy-zheltaya-matovaya-d-80-mm-1202510"
+   "slug": "kryshka-s-klapanom-i-zaglushkoy-zheltaya-matovaya-d-80-mm-1202510",
+   "imgSource": "yans"
   },
   {
    "id": "y15898",
@@ -38826,7 +39349,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Набор \"Эконом\" 3/1, белый (вилка, ложка столовая, салфетка белая)",
-   "slug": "nabor-ekonom-3-1-belyy-vilka-lozhka-stolovaya-salfetka-belaya-130004"
+   "slug": "nabor-ekonom-3-1-belyy-vilka-lozhka-stolovaya-salfetka-belaya-130004",
+   "imgSource": "yans"
   },
   {
    "id": "y20503",
@@ -38882,7 +39406,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Нож столовый \"Премиум\", черный, 180 мм",
-   "slug": "nozh-stolovyy-premium-chernyy-180-mm-1301812"
+   "slug": "nozh-stolovyy-premium-chernyy-180-mm-1301812",
+   "imgSource": "yans"
   },
   {
    "id": "y56878",
@@ -38938,7 +39463,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Нож столовый \"Кристалл\", прозрачный, 180 мм",
-   "slug": "nozh-stolovyy-kristall-prozrachnyy-180-mm-1301814"
+   "slug": "nozh-stolovyy-kristall-prozrachnyy-180-mm-1301814",
+   "imgSource": "yans"
   },
   {
    "id": "y105298",
@@ -38996,7 +39522,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 500мл, прозрачный",
-   "slug": "stakan-500-ml-prozrachnyy-1101603"
+   "slug": "stakan-500-ml-prozrachnyy-1101603",
+   "imgSource": "yans"
   },
   {
    "id": "y101733",
@@ -39057,7 +39584,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 250 мл, для горячего, коричневый, ПП",
-   "slug": "stakan-250-ml-dlya-goryachego-korichnevyy-pp-11050"
+   "slug": "stakan-250-ml-dlya-goryachego-korichnevyy-pp-11050",
+   "imgSource": "yans"
   },
   {
    "id": "y61810",
@@ -39115,7 +39643,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тарелка глубокая, белая, 500 мл, d 155 мм, Verde Vita",
-   "slug": "tarelka-glubokaya-belaya-500-ml-d-155-mm-verde-vita-42205"
+   "slug": "tarelka-glubokaya-belaya-500-ml-d-155-mm-verde-vita-42205",
+   "imgSource": "yans"
   },
   {
    "id": "y7269",
@@ -39174,7 +39703,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Вкладыш к купольному стакану, d 95 мм, СтиролПласт",
-   "slug": "vkladysh-k-kupolnomu-stakanu-d-95-mm-stirolplast-11032"
+   "slug": "vkladysh-k-kupolnomu-stakanu-d-95-mm-stirolplast-11032",
+   "imgSource": "yans"
   },
   {
    "id": "y111257",
@@ -39230,7 +39760,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 520 мл Bubble Cup, с квадратным дном, прозрачный матовый",
-   "slug": "stakan-520-ml-bubble-cup-s-kvadratnym-dnom-prozrachnyy-matovyy-1103606"
+   "slug": "stakan-520-ml-bubble-cup-s-kvadratnym-dnom-prozrachnyy-matovyy-1103606",
+   "imgSource": "yans"
   },
   {
    "id": "y111250",
@@ -39286,7 +39817,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 650 мл U-CUP, прозрачный матовый",
-   "slug": "stakan-650-ml-u-cup-prozrachnyy-matovyy-1103702"
+   "slug": "stakan-650-ml-u-cup-prozrachnyy-matovyy-1103702",
+   "imgSource": "yans"
   },
   {
    "id": "y101738",
@@ -39349,7 +39881,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 350 мл, для горячего, крафт, ПП",
-   "slug": "stakan-350-ml-dlya-goryachego-kraft-pp-11057"
+   "slug": "stakan-350-ml-dlya-goryachego-kraft-pp-11057",
+   "imgSource": "yans"
   },
   {
    "id": "y101736",
@@ -39412,7 +39945,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 350 мл, для горячего, коричневый, ПП",
-   "slug": "stakan-350-ml-dlya-goryachego-korichnevyy-pp-11054"
+   "slug": "stakan-350-ml-dlya-goryachego-korichnevyy-pp-11054",
+   "imgSource": "yans"
   },
   {
    "id": "y10411",
@@ -39471,7 +40005,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан пластиковый, прозрачный, 500 мл",
-   "slug": "stakan-plastikovyy-prozrachnyy-500-ml-1101601"
+   "slug": "stakan-plastikovyy-prozrachnyy-500-ml-1101601",
+   "imgSource": "yans"
   },
   {
    "id": "y74674",
@@ -39530,7 +40065,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Креманка круглая, прозрачная, 200 мл",
-   "slug": "kremanka-kruglaya-prozrachnaya-200-ml-2203806"
+   "slug": "kremanka-kruglaya-prozrachnaya-200-ml-2203806",
+   "imgSource": "yans"
   },
   {
    "id": "y8049",
@@ -39590,7 +40126,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Фуршетная форма \"Малый треугольник\", 45 мл",
-   "slug": "furshetnaya-forma-malyy-treugolnik-45-ml-13324"
+   "slug": "furshetnaya-forma-malyy-treugolnik-45-ml-13324",
+   "imgSource": "yans"
   },
   {
    "id": "y37172",
@@ -39646,7 +40183,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Нож столовый \"Биополимер\", крафт, 175 мм",
-   "slug": "nozh-stolovyy-biopolimer-kraft-175-mm-1340505"
+   "slug": "nozh-stolovyy-biopolimer-kraft-175-mm-1340505",
+   "imgSource": "yans"
   },
   {
    "id": "y104663",
@@ -39705,7 +40243,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тарелка глубокая 475 мл., белая в пленке",
-   "slug": "tarelka-glubokaya-475-ml-belaya-v-plenke-1400803"
+   "slug": "tarelka-glubokaya-475-ml-belaya-v-plenke-1400803",
+   "imgSource": "yans"
   },
   {
    "id": "y83848",
@@ -39761,7 +40300,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан под запайку, матовый, 650 мл",
-   "slug": "stakan-pod-zapayku-matovyy-650-ml-1103701"
+   "slug": "stakan-pod-zapayku-matovyy-650-ml-1103701",
+   "imgSource": "yans"
   },
   {
    "id": "y107353",
@@ -39819,7 +40359,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 100 мл, бумажный, крафт, однослойный Verde Vita",
-   "slug": "stakan-100-ml-bumazhnyy-kraft-odnosloynyy-verde-vita-1200107"
+   "slug": "stakan-100-ml-bumazhnyy-kraft-odnosloynyy-verde-vita-1200107",
+   "imgSource": "yans"
   },
   {
    "id": "y8064",
@@ -39877,7 +40418,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан \"Конический Малый\", d 50 мм, 75 мл",
-   "slug": "stakan-konicheskiy-malyy-d-50-mm-75-ml-13339"
+   "slug": "stakan-konicheskiy-malyy-d-50-mm-75-ml-13339",
+   "imgSource": "yans"
   },
   {
    "id": "y37161",
@@ -39936,7 +40478,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан Bubble Cup, прозрачный, 300 мл",
-   "slug": "stakan-bubble-cup-prozrachnyy-300-ml-11041"
+   "slug": "stakan-bubble-cup-prozrachnyy-300-ml-11041",
+   "imgSource": "yans"
   },
   {
    "id": "y101739",
@@ -39998,7 +40541,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 400 мл, для горячего, коричневый, ПП",
-   "slug": "stakan-400-ml-dlya-goryachego-korichnevyy-pp-11058"
+   "slug": "stakan-400-ml-dlya-goryachego-korichnevyy-pp-11058",
+   "imgSource": "yans"
   },
   {
    "id": "y19670",
@@ -40054,7 +40598,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Нож столовый \"Премиум\", белый, 178 мм",
-   "slug": "nozh-stolovyy-premium-belyy-178-mm-1301809"
+   "slug": "nozh-stolovyy-premium-belyy-178-mm-1301809",
+   "imgSource": "yans"
   },
   {
    "id": "y101734",
@@ -40117,7 +40662,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 250 мл, для горячего, прозрачный, ПП",
-   "slug": "stakan-250-ml-dlya-goryachego-prozrachnyy-pp-11051"
+   "slug": "stakan-250-ml-dlya-goryachego-prozrachnyy-pp-11051",
+   "imgSource": "yans"
   },
   {
    "id": "y111248",
@@ -40174,7 +40720,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 360 мл U-CUP, прозрачный матовый",
-   "slug": "stakan-360-ml-u-cup-prozrachnyy-matovyy-1103503"
+   "slug": "stakan-360-ml-u-cup-prozrachnyy-matovyy-1103503",
+   "imgSource": "yans"
   },
   {
    "id": "y75840",
@@ -40240,7 +40787,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пленка для запайки стаканов бабл ти в рулоне, прозрачная, d 90 мм, 2600 шт/уп",
-   "slug": "plenka-dlya-zapayki-stakanov-babl-ti-v-rulone-prozrachnaya-d-90-mm-11048"
+   "slug": "plenka-dlya-zapayki-stakanov-babl-ti-v-rulone-prozrachnaya-d-90-mm-11048",
+   "imgSource": "yans"
   },
   {
    "id": "y47390",
@@ -40297,7 +40845,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка купольная с отверстием, d-95 мм (11102403,1102805,1103003)",
-   "slug": "kryshka-kupolnaya-s-otverstiem-d-95-mm-11102403-1102805-1103003-1102506"
+   "slug": "kryshka-kupolnaya-s-otverstiem-d-95-mm-11102403-1102805-1103003-1102506",
+   "imgSource": "yans"
   },
   {
    "id": "y55300",
@@ -40354,7 +40903,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Набор 1/1, белый (вилка столовая \"Эконом\")",
-   "slug": "nabor-1-1-belyy-vilka-stolovaya-ekonom-130009"
+   "slug": "nabor-1-1-belyy-vilka-stolovaya-ekonom-130009",
+   "imgSource": "yans"
   },
   {
    "id": "y55301",
@@ -40411,7 +40961,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Набор 1/1, белый (ложка столовая \"Эконом\")",
-   "slug": "nabor-1-1-belyy-lozhka-stolovaya-ekonom-1300011"
+   "slug": "nabor-1-1-belyy-lozhka-stolovaya-ekonom-1300011",
+   "imgSource": "yans"
   },
   {
    "id": "y104660",
@@ -40463,7 +41014,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Набор \"Премиум\" 2/1 (черная ложка, салфетка)",
-   "slug": "nabor-premium-2-1-chernaya-lozhka-salfetka-13000101"
+   "slug": "nabor-premium-2-1-chernaya-lozhka-salfetka-13000101",
+   "imgSource": "yans"
   },
   {
    "id": "y85438",
@@ -40521,7 +41073,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Деревянный нож, 160 мм, 100 шт/уп, Verde Vita",
-   "slug": "derevyannyy-nozh-160-mm-100-sht-up-verde-vita-13405041"
+   "slug": "derevyannyy-nozh-160-mm-100-sht-up-verde-vita-13405041",
+   "imgSource": "yans"
   },
   {
    "id": "y8867",
@@ -40580,7 +41133,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка прозрачная для креманки СпК-95",
-   "slug": "kryshka-prozrachnaya-dlya-kremanki-spk-95-22055"
+   "slug": "kryshka-prozrachnaya-dlya-kremanki-spk-95-22055",
+   "imgSource": "yans"
   },
   {
    "id": "y10143",
@@ -40637,7 +41191,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка прозрачная, СпК-76К",
-   "slug": "kryshka-prozrachnaya-spk-76k-22069"
+   "slug": "kryshka-prozrachnaya-spk-76k-22069",
+   "imgSource": "yans"
   },
   {
    "id": "y83850",
@@ -40694,7 +41249,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к креманке Лимончелло, овальная",
-   "slug": "kryshka-k-kremanke-limonchello-ovalnaya-2203909"
+   "slug": "kryshka-k-kremanke-limonchello-ovalnaya-2203909",
+   "imgSource": "yans"
   },
   {
    "id": "y7599",
@@ -40753,7 +41309,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бокал на низкой ножке, прозрачный, 200 мл",
-   "slug": "bokal-na-nizkoy-nozhke-prozrachnyy-200-ml-11033"
+   "slug": "bokal-na-nizkoy-nozhke-prozrachnyy-200-ml-11033",
+   "imgSource": "yans"
   },
   {
    "id": "y7992",
@@ -40812,7 +41369,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан \"Конический Экстра\", d 50 мм, 150 мл",
-   "slug": "stakan-konicheskiy-ekstra-d-50-mm-150-ml-13306"
+   "slug": "stakan-konicheskiy-ekstra-d-50-mm-150-ml-13306",
+   "imgSource": "yans"
   },
   {
    "id": "y7991",
@@ -40871,7 +41429,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Блюдце \"Парус\", 6 мл",
-   "slug": "blyudtse-parus-6-ml-13305"
+   "slug": "blyudtse-parus-6-ml-13305",
+   "imgSource": "yans"
   },
   {
    "id": "y7994",
@@ -40931,7 +41490,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Фуршетная форма \"Средняя Пагода 4\", 200 мл",
-   "slug": "furshetnaya-forma-srednyaya-pagoda-4-200-ml-13308"
+   "slug": "furshetnaya-forma-srednyaya-pagoda-4-200-ml-13308",
+   "imgSource": "yans"
   },
   {
    "id": "y8062",
@@ -40990,7 +41550,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Моно доза \"Стандарт\", длина 120 мм, 15 мл",
-   "slug": "mono-doza-standart-dlina-120-mm-15-ml-13337"
+   "slug": "mono-doza-standart-dlina-120-mm-15-ml-13337",
+   "imgSource": "yans"
   },
   {
    "id": "y83856",
@@ -41049,7 +41610,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Форма-стакан \"Кубок\" 350 мл, прозрачный",
-   "slug": "forma-stakan-kubok-350-ml-prozrachnyy-1335901"
+   "slug": "forma-stakan-kubok-350-ml-prozrachnyy-1335901",
+   "imgSource": "yans"
   },
   {
    "id": "y83857",
@@ -41109,7 +41671,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Форма-чашка \"Грааль\", 175 мл, прозрачная",
-   "slug": "forma-chashka-graal-175-ml-prozrachnaya-13360"
+   "slug": "forma-chashka-graal-175-ml-prozrachnaya-13360",
+   "imgSource": "yans"
   },
   {
    "id": "y21777",
@@ -41165,7 +41728,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан пластиковый стопка, прозрачный, 100 мл",
-   "slug": "stakan-plastikovyy-stopka-prozrachnyy-100-ml-1100101"
+   "slug": "stakan-plastikovyy-stopka-prozrachnyy-100-ml-1100101",
+   "imgSource": "yans"
   },
   {
    "id": "y106554",
@@ -41224,7 +41788,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан c квадратным дном 650 мл. прозрачный",
-   "slug": "stakan-s-kvadratnym-dnom-650-ml-prozrachnyy-1104402"
+   "slug": "stakan-s-kvadratnym-dnom-650-ml-prozrachnyy-1104402",
+   "imgSource": "yans"
   },
   {
    "id": "y107594",
@@ -41284,7 +41849,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан Bubble Cup 1000 мл, прозрачный",
-   "slug": "stakan-bubble-cup-1000-ml-prozrachnyy-1104404"
+   "slug": "stakan-bubble-cup-1000-ml-prozrachnyy-1104404",
+   "imgSource": "yans"
   },
   {
    "id": "y107596",
@@ -41344,7 +41910,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан Bubble Cup двухсекционный 700 мл прозрачный",
-   "slug": "stakan-bubble-cup-dvukhsektsionnyy-700-ml-prozrachnyy-1104405"
+   "slug": "stakan-bubble-cup-dvukhsektsionnyy-700-ml-prozrachnyy-1104405",
+   "imgSource": "yans"
   },
   {
    "id": "y109803",
@@ -41398,7 +41965,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 100 мл, белый (ПП)",
-   "slug": "stakan-100-ml-belyy-pp-1100104"
+   "slug": "stakan-100-ml-belyy-pp-1100104",
+   "imgSource": "yans"
   },
   {
    "id": "y7056",
@@ -41454,7 +42022,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка купольная без отверстия, d 95 мм, ПЭТ, СтиролПласт",
-   "slug": "kryshka-kupolnaya-bez-otverstiya-d-95-mm-pet-stirolplast-11029"
+   "slug": "kryshka-kupolnaya-bez-otverstiya-d-95-mm-pet-stirolplast-11029",
+   "imgSource": "yans"
   },
   {
    "id": "y107597",
@@ -41510,7 +42079,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка плоская для двухсекционного стакана Bubble Cup  700 мл (стакан: 1104405)",
-   "slug": "kryshka-ploskaya-dlya-dvukhsektsionnogo-stakana-bubble-cup-700-ml-1104503"
+   "slug": "kryshka-ploskaya-dlya-dvukhsektsionnogo-stakana-bubble-cup-700-ml-1104503",
+   "imgSource": "yans"
   },
   {
    "id": "y55303",
@@ -41567,7 +42137,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Набор 1/1, черный (нож столовый)",
-   "slug": "nabor-1-1-chernyy-nozh-stolovyy-1300012"
+   "slug": "nabor-1-1-chernyy-nozh-stolovyy-1300012",
+   "imgSource": "yans"
   },
   {
    "id": "y55305",
@@ -41624,7 +42195,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Набор 1/1, белый (нож столовый \"Эконом\")",
-   "slug": "nabor-1-1-belyy-nozh-stolovyy-ekonom-1300013"
+   "slug": "nabor-1-1-belyy-nozh-stolovyy-ekonom-1300013",
+   "imgSource": "yans"
   },
   {
    "id": "y14645",
@@ -41680,7 +42252,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Нож столовый \"Пикник\", 170 мм",
-   "slug": "nozh-stolovyy-piknik-170-mm-1340501"
+   "slug": "nozh-stolovyy-piknik-170-mm-1340501",
+   "imgSource": "yans"
   },
   {
    "id": "y37173",
@@ -41736,7 +42309,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Нож столовый \"Люкс\", размер L, 185 мм, Био-Эко",
-   "slug": "nozh-stolovyy-lyuks-razmer-l-185-mm-bio-eko-1340507"
+   "slug": "nozh-stolovyy-lyuks-razmer-l-185-mm-bio-eko-1340507",
+   "imgSource": "yans"
   },
   {
    "id": "y8204",
@@ -41792,7 +42366,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к креманке \"Рамекин\"",
-   "slug": "kryshka-k-kremanke-ramekin-22039"
+   "slug": "kryshka-k-kremanke-ramekin-22039",
+   "imgSource": "yans"
   },
   {
    "id": "y8618",
@@ -41850,7 +42425,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к креманке КД-117, прозрачная, h-22, d-110, V-200",
-   "slug": "kryshka-k-kremanke-kd-117-prozrachnaya-h-22-d-110-v-200-22050"
+   "slug": "kryshka-k-kremanke-kd-117-prozrachnaya-h-22-d-110-v-200-22050",
+   "imgSource": "yans"
   },
   {
    "id": "y75679",
@@ -41907,7 +42483,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к круглой креманке 200 мл, 400 шт/кор",
-   "slug": "kryshka-k-krugloy-kremanke-200-ml-400-sht-kor-2203904"
+   "slug": "kryshka-k-krugloy-kremanke-200-ml-400-sht-kor-2203904",
+   "imgSource": "yans"
   },
   {
    "id": "y83849",
@@ -41966,7 +42543,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Креманка Лимончелло 100 мл, прозрачная",
-   "slug": "kremanka-limonchello-100-ml-prozrachnaya-2203810"
+   "slug": "kremanka-limonchello-100-ml-prozrachnaya-2203810",
+   "imgSource": "yans"
   },
   {
    "id": "y108414",
@@ -42021,7 +42599,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бокал для вина1 00 мл (высокая ножка)",
-   "slug": "bokal-dlya-vina1-00-ml-vysokaya-nozhka-1332001"
+   "slug": "bokal-dlya-vina1-00-ml-vysokaya-nozhka-1332001",
+   "imgSource": "yans"
   },
   {
    "id": "y8001",
@@ -42076,7 +42655,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка/блюдце \"Средняя пагода\", 84 x 84 мм, 70 мл.",
-   "slug": "kryshka-blyudtse-srednyaya-pagoda-84x84-mm-70-ml-13309"
+   "slug": "kryshka-blyudtse-srednyaya-pagoda-84x84-mm-70-ml-13309",
+   "imgSource": "yans"
   },
   {
    "id": "y8006",
@@ -42136,7 +42716,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Фуршетная форма \"Треугольник\", 70 мл",
-   "slug": "furshetnaya-forma-treugolnik-70-ml-13314"
+   "slug": "furshetnaya-forma-treugolnik-70-ml-13314",
+   "imgSource": "yans"
   },
   {
    "id": "y8050",
@@ -42196,7 +42777,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Фуршетная форма \"Пазл\", 45 мл",
-   "slug": "furshetnaya-forma-pazl-45-ml-13325"
+   "slug": "furshetnaya-forma-pazl-45-ml-13325",
+   "imgSource": "yans"
   },
   {
    "id": "y8058",
@@ -42255,7 +42837,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Фуршетное блюдце \"Запятая\", 30 мл",
-   "slug": "furshetnoe-blyudtse-zapyataya-30-ml-13333"
+   "slug": "furshetnoe-blyudtse-zapyataya-30-ml-13333",
+   "imgSource": "yans"
   },
   {
    "id": "y8075",
@@ -42315,7 +42898,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Фуршетная форма \"Содо\", 50 мл",
-   "slug": "furshetnaya-forma-sodo-50-ml-13350"
+   "slug": "furshetnaya-forma-sodo-50-ml-13350",
+   "imgSource": "yans"
   },
   {
    "id": "y27933",
@@ -42371,7 +42955,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к форме \"Ноль\"",
-   "slug": "kryshka-k-forme-nol-1330701"
+   "slug": "kryshka-k-forme-nol-1330701",
+   "imgSource": "yans"
   },
   {
    "id": "y27934",
@@ -42427,7 +43012,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к форме \"Куб\"",
-   "slug": "kryshka-k-forme-kub-1331101"
+   "slug": "kryshka-k-forme-kub-1331101",
+   "imgSource": "yans"
   },
   {
    "id": "y83855",
@@ -42487,7 +43073,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Форма-стакан \"Кубок\" 250 мл, прозрачный",
-   "slug": "forma-stakan-kubok-250-ml-prozrachnyy-13359"
+   "slug": "forma-stakan-kubok-250-ml-prozrachnyy-13359",
+   "imgSource": "yans"
   },
   {
    "id": "y110703",
@@ -42541,7 +43128,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан треугольный, 175 мл, прозрачный",
-   "slug": "stakan-treugolnyy-175-ml-prozrachnyy-13361"
+   "slug": "stakan-treugolnyy-175-ml-prozrachnyy-13361",
+   "imgSource": "yans"
   },
   {
    "id": "y110704",
@@ -42593,7 +43181,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка для стакана треугольного 175 мл, прозрачная",
-   "slug": "kryshka-dlya-stakana-treugolnogo-175-ml-prozrachnaya-1336101"
+   "slug": "kryshka-dlya-stakana-treugolnogo-175-ml-prozrachnaya-1336101",
+   "imgSource": "yans"
   },
   {
    "id": "y110705",
@@ -42646,7 +43235,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан десертный с косым срезом, 80 мл, прозрачный",
-   "slug": "stakan-desertnyy-s-kosym-srezom-80-ml-prozrachnyy-13362"
+   "slug": "stakan-desertnyy-s-kosym-srezom-80-ml-prozrachnyy-13362",
+   "imgSource": "yans"
   },
   {
    "id": "y110706",
@@ -42699,7 +43289,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан \"Волна\", 120 мл, прозрачный",
-   "slug": "stakan-volna-120-ml-prozrachnyy-13363"
+   "slug": "stakan-volna-120-ml-prozrachnyy-13363",
+   "imgSource": "yans"
   },
   {
    "id": "y110707",
@@ -42752,7 +43343,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан \"Волна\", 200 мл, прозрачный",
-   "slug": "stakan-volna-200-ml-prozrachnyy-13364"
+   "slug": "stakan-volna-200-ml-prozrachnyy-13364",
+   "imgSource": "yans"
   },
   {
    "id": "y110708",
@@ -42809,7 +43401,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Форма \"Эклер\" 137х37х41, 120 мл, прозрачная",
-   "slug": "forma-ekler-137x37x41-120-ml-prozrachnaya-13365"
+   "slug": "forma-ekler-137x37x41-120-ml-prozrachnaya-13365",
+   "imgSource": "yans"
   },
   {
    "id": "y110709",
@@ -42865,7 +43458,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к форме \"Эклер\" 137х37х4,8 мм, прозрачная",
-   "slug": "kryshka-k-forme-ekler-137x37x4-8-mm-prozrachnaya-1336501"
+   "slug": "kryshka-k-forme-ekler-137x37x4-8-mm-prozrachnaya-1336501",
+   "imgSource": "yans"
   },
   {
    "id": "y110710",
@@ -42922,7 +43516,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Форма \"Эклер\" 144х43х48, 165 мл, прозрачная",
-   "slug": "forma-ekler-144x43x48-165-ml-prozrachnaya-13366"
+   "slug": "forma-ekler-144x43x48-165-ml-prozrachnaya-13366",
+   "imgSource": "yans"
   },
   {
    "id": "y110711",
@@ -42978,7 +43573,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к форме \"Эклер\" 144х43х48 мм, прозрачная",
-   "slug": "kryshka-k-forme-ekler-144x43x48-mm-prozrachnaya-1336601"
+   "slug": "kryshka-k-forme-ekler-144x43x48-mm-prozrachnaya-1336601",
+   "imgSource": "yans"
   },
   {
    "id": "y110712",
@@ -43031,7 +43627,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан десертный 135 мл, прозрачный",
-   "slug": "stakan-desertnyy-135-ml-prozrachnyy-13367"
+   "slug": "stakan-desertnyy-135-ml-prozrachnyy-13367",
+   "imgSource": "yans"
   },
   {
    "id": "y110713",
@@ -43084,7 +43681,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бокал-креманка, 215 мл, прозрачный",
-   "slug": "bokal-kremanka-215-ml-prozrachnyy-13368"
+   "slug": "bokal-kremanka-215-ml-prozrachnyy-13368",
+   "imgSource": "yans"
   },
   {
    "id": "y110714",
@@ -43138,7 +43736,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Чашка \"Квадрат\" 120 мл., Прозрачная",
-   "slug": "chashka-kvadrat-120-ml-prozrachnaya-1331204"
+   "slug": "chashka-kvadrat-120-ml-prozrachnaya-1331204",
+   "imgSource": "yans"
   },
   {
    "id": "y110715",
@@ -43193,7 +43792,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к чашке \"Квадрат\" 51,8x51,8х12,2 мм",
-   "slug": "kryshka-k-chashke-kvadrat-51-8x51-8x12-2-mm-1331205"
+   "slug": "kryshka-k-chashke-kvadrat-51-8x51-8x12-2-mm-1331205",
+   "imgSource": "yans"
   },
   {
    "id": "y110716",
@@ -43247,7 +43847,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Чашка \"Квадрат\" 175 мл., Прозрачная",
-   "slug": "chashka-kvadrat-175-ml-prozrachnaya-1331206"
+   "slug": "chashka-kvadrat-175-ml-prozrachnaya-1331206",
+   "imgSource": "yans"
   },
   {
    "id": "y110717",
@@ -43302,7 +43903,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к чашке \"Квадрат\" 59,5x59,5х2,7 мм",
-   "slug": "kryshka-k-chashke-kvadrat-59-5x59-5x2-7-mm-1331207"
+   "slug": "kryshka-k-chashke-kvadrat-59-5x59-5x2-7-mm-1331207",
+   "imgSource": "yans"
   },
   {
    "id": "y110718",
@@ -43358,7 +43960,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Форма \"Кубо\" 50x60х55 мм, 58 мл, прозрачная",
-   "slug": "forma-kubo-50x60x55-mm-58-ml-prozrachnaya-13369"
+   "slug": "forma-kubo-50x60x55-mm-58-ml-prozrachnaya-13369",
+   "imgSource": "yans"
   },
   {
    "id": "y110719",
@@ -43415,7 +44018,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Форма треугольная 135x69х42 мм, 160 мл, прозрачная",
-   "slug": "forma-treugolnaya-135x69x42-mm-160-ml-prozrachnaya-13370"
+   "slug": "forma-treugolnaya-135x69x42-mm-160-ml-prozrachnaya-13370",
+   "imgSource": "yans"
   },
   {
    "id": "y110720",
@@ -43471,7 +44075,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к форме треугольной 136x71х5 мм, прозрачная",
-   "slug": "kryshka-k-forme-treugolnoy-136x71x5-mm-prozrachnaya-1337001"
+   "slug": "kryshka-k-forme-treugolnoy-136x71x5-mm-prozrachnaya-1337001",
+   "imgSource": "yans"
   },
   {
    "id": "y110721",
@@ -43524,7 +44129,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан десертный \"Япония\", 87 мл, прозрачный",
-   "slug": "stakan-desertnyy-yaponiya-87-ml-prozrachnyy-13371"
+   "slug": "stakan-desertnyy-yaponiya-87-ml-prozrachnyy-13371",
+   "imgSource": "yans"
   },
   {
    "id": "y110722",
@@ -43587,7 +44193,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан десертный \"Кубито\", 210 мл, прозрачный",
-   "slug": "stakan-desertnyy-kubito-210-ml-prozrachnyy-13372"
+   "slug": "stakan-desertnyy-kubito-210-ml-prozrachnyy-13372",
+   "imgSource": "yans"
   },
   {
    "id": "y110723",
@@ -43643,7 +44250,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к стакану \"Кубито\", 84,3x84,3х5,7 мм, прозрачная",
-   "slug": "kryshka-k-stakanu-kubito-84-3x84-3x5-7-mm-prozrachnaya-1337201"
+   "slug": "kryshka-k-stakanu-kubito-84-3x84-3x5-7-mm-prozrachnaya-1337201",
+   "imgSource": "yans"
   },
   {
    "id": "y110724",
@@ -43697,7 +44305,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан десертный \"Сердце\", 100 мл, прозрачный",
-   "slug": "stakan-desertnyy-serdtse-100-ml-prozrachnyy-13373"
+   "slug": "stakan-desertnyy-serdtse-100-ml-prozrachnyy-13373",
+   "imgSource": "yans"
   },
   {
    "id": "y110725",
@@ -43753,7 +44362,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к стакану \"Сердце\", 66,5 x76х13 мм, прозрачная",
-   "slug": "kryshka-k-stakanu-serdtse-66-5x76x13-mm-prozrachnaya-1337301"
+   "slug": "kryshka-k-stakanu-serdtse-66-5x76x13-mm-prozrachnaya-1337301",
+   "imgSource": "yans"
   },
   {
    "id": "y110726",
@@ -43807,7 +44417,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан десертный \"Классический\", 90 мл, прозрачный",
-   "slug": "stakan-desertnyy-klassicheskiy-90-ml-prozrachnyy-13374"
+   "slug": "stakan-desertnyy-klassicheskiy-90-ml-prozrachnyy-13374",
+   "imgSource": "yans"
   },
   {
    "id": "y110727",
@@ -43862,7 +44473,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан десертный \"Классический\", 120 мл, прозрачный",
-   "slug": "stakan-desertnyy-klassicheskiy-120-ml-prozrachnyy-1337401"
+   "slug": "stakan-desertnyy-klassicheskiy-120-ml-prozrachnyy-1337401",
+   "imgSource": "yans"
   },
   {
    "id": "y110728",
@@ -43916,7 +44528,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан десертный \"Классический\", 170 мл, прозрачный",
-   "slug": "stakan-desertnyy-klassicheskiy-170-ml-prozrachnyy-1337402"
+   "slug": "stakan-desertnyy-klassicheskiy-170-ml-prozrachnyy-1337402",
+   "imgSource": "yans"
   },
   {
    "id": "y110729",
@@ -43970,7 +44583,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан десетрный \"Ведерко\", 210 мл, прозрачный",
-   "slug": "stakan-desetrnyy-vederko-210-ml-prozrachnyy-13375"
+   "slug": "stakan-desetrnyy-vederko-210-ml-prozrachnyy-13375",
+   "imgSource": "yans"
   },
   {
    "id": "y110730",
@@ -44024,7 +44638,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка к стакану \"Ведерко\", d-80, прозрачная",
-   "slug": "kryshka-k-stakanu-vederko-d-80-prozrachnaya-1337501"
+   "slug": "kryshka-k-stakanu-vederko-d-80-prozrachnaya-1337501",
+   "imgSource": "yans"
   },
   {
    "id": "y85371",
@@ -44079,7 +44694,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подставка для стакана",
-   "slug": "podstavka-dlya-stakana-44013"
+   "slug": "podstavka-dlya-stakana-44013",
+   "imgSource": "yans"
   },
   {
    "id": "y10988",
@@ -44139,7 +44755,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан К-95, 250 мл., прозрачный, d-95mm h-67mm",
-   "slug": "stakan-k-95-250-ml-prozrachnyy-d-95mm-h-67mm-art-30002-30002"
+   "slug": "stakan-k-95-250-ml-prozrachnyy-d-95mm-h-67mm-art-30002-30002",
+   "imgSource": "yans"
   },
   {
    "id": "y27542",
@@ -44199,7 +44816,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан К-95, 250 мл., прозрачный, d-95mm h-67mm",
-   "slug": "stakan-k-95-250-ml-prozrachnyy-d-95mm-h-67mm-art-3000201-3000201"
+   "slug": "stakan-k-95-250-ml-prozrachnyy-d-95mm-h-67mm-art-3000201-3000201",
+   "imgSource": "yans"
   },
   {
    "id": "y111258",
@@ -44256,7 +44874,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан 650 мл Bubble Cup, с квадратным дном прозрачный матовый",
-   "slug": "stakan-650-ml-bubble-cup-s-kvadratnym-dnom-prozrachnyy-matovyy-1103703"
+   "slug": "stakan-650-ml-bubble-cup-s-kvadratnym-dnom-prozrachnyy-matovyy-1103703",
+   "imgSource": "yans"
   },
   {
    "id": "y103813",
@@ -44315,7 +44934,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Стакан вендинговый 150 мл. (180 мл. до края), с нанесением",
-   "slug": "stakan-vendingovyy-150-ml-180-ml-do-kraya-s-naneseniem-1200202"
+   "slug": "stakan-vendingovyy-150-ml-180-ml-do-kraya-s-naneseniem-1200202",
+   "imgSource": "yans"
   },
   {
    "id": "y34204",
@@ -44371,7 +44991,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка плоская типа B, прозрачная, с красной заглушкой, d 90 мм",
-   "slug": "kryshka-ploskaya-tipa-b-prozrachnaya-s-krasnoy-zaglushkoy-d-90-mm-art-11038"
+   "slug": "kryshka-ploskaya-tipa-b-prozrachnaya-s-krasnoy-zaglushkoy-d-90-mm-art-11038",
+   "imgSource": "yans"
   },
   {
    "id": "y38669",
@@ -44428,7 +45049,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка PLO-90 без клапана, Бумажная (Новинка) белая",
-   "slug": "kryshka-plo-90-bez-klapana-bumazhnaya-novinka-belaya-12028058"
+   "slug": "kryshka-plo-90-bez-klapana-bumazhnaya-novinka-belaya-12028058",
+   "imgSource": "yans"
   },
   {
    "id": "y43645",
@@ -44485,7 +45107,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка плоская типа B, прозрачная, с красной заглушкой, d 90 мм",
-   "slug": "kryshka-ploskaya-tipa-b-prozrachnaya-s-krasnoy-zaglushkoy-d-90-mm-art-11039"
+   "slug": "kryshka-ploskaya-tipa-b-prozrachnaya-s-krasnoy-zaglushkoy-d-90-mm-art-11039",
+   "imgSource": "yans"
   },
   {
    "id": "y45747",
@@ -44542,7 +45165,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка плоская типа B, белая, без заглушки",
-   "slug": "kryshka-ploskaya-tipa-b-belaya-bez-zaglushki-1103801"
+   "slug": "kryshka-ploskaya-tipa-b-belaya-bez-zaglushki-1103801",
+   "imgSource": "yans"
   },
   {
    "id": "y45750",
@@ -44598,7 +45222,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка плоская типа B, прозрачная, без заглушки",
-   "slug": "kryshka-ploskaya-tipa-b-prozrachnaya-bez-zaglushki-1103802"
+   "slug": "kryshka-ploskaya-tipa-b-prozrachnaya-bez-zaglushki-1103802",
+   "imgSource": "yans"
   },
   {
    "id": "y45751",
@@ -44655,7 +45280,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка плоская типа B, белая, с белой заглушкой",
-   "slug": "kryshka-ploskaya-tipa-b-belaya-s-beloy-zaglushkoy-1103803"
+   "slug": "kryshka-ploskaya-tipa-b-belaya-s-beloy-zaglushkoy-1103803",
+   "imgSource": "yans"
   },
   {
    "id": "y50984",
@@ -44711,7 +45337,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка плоская типа B, прозрачная, с прозрачной заглушкой",
-   "slug": "kryshka-ploskaya-tipa-b-prozrachnaya-s-prozrachnoy-zaglushkoy-1103901"
+   "slug": "kryshka-ploskaya-tipa-b-prozrachnaya-s-prozrachnoy-zaglushkoy-1103901",
+   "imgSource": "yans"
   },
   {
    "id": "y95978",
@@ -44771,7 +45398,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка-тарелка для снеков d-90 мм.",
-   "slug": "kryshka-tarelka-dlya-snekov-d-90-mm-1104501"
+   "slug": "kryshka-tarelka-dlya-snekov-d-90-mm-1104501",
+   "imgSource": "yans"
   },
   {
    "id": "y14783",
@@ -44826,7 +45454,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка купольная с отверстием, d-95 мм, ПЭТ (1102401, 1102601, 1102803, 1103001)",
-   "slug": "kryshka-kupolnaya-s-otverstiem-d-95-mm-pet-1102401-1102601-1102803-1102504"
+   "slug": "kryshka-kupolnaya-s-otverstiem-d-95-mm-pet-1102401-1102601-1102803-1102504",
+   "imgSource": "yans"
   },
   {
    "id": "y45749",
@@ -44883,7 +45512,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка плоская типа А, прозрачная, без заглушки, d-90",
-   "slug": "kryshka-ploskaya-tipa-a-prozrachnaya-bez-zaglushki-d-90-120280513"
+   "slug": "kryshka-ploskaya-tipa-a-prozrachnaya-bez-zaglushki-d-90-120280513",
+   "imgSource": "yans"
   },
   {
    "id": "y16606",
@@ -44939,7 +45569,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ложка чайная \"Премиум\", черная, 125 мм",
-   "slug": "lozhka-chaynaya-premium-chernaya-125-mm-1302009"
+   "slug": "lozhka-chaynaya-premium-chernaya-125-mm-1302009",
+   "imgSource": "yans"
   },
   {
    "id": "y110524",
@@ -44994,7 +45625,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Держатель/пакет-переноска для стаканов",
-   "slug": "derzhatel-paket-perenoska-dlya-stakanov-12031025"
+   "slug": "derzhatel-paket-perenoska-dlya-stakanov-12031025",
+   "imgSource": "yans"
   },
   {
    "id": "y10385",
@@ -45052,7 +45684,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Рукав для стакана, DoEco",
-   "slug": "rukav-dlya-stakana-doeco-1203301"
+   "slug": "rukav-dlya-stakana-doeco-1203301",
+   "imgSource": "yans"
   },
   {
    "id": "y102686",
@@ -45113,7 +45746,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Cтакан бумажный 250 мл, красный, однослойный, d 80 мм",
-   "slug": "stakan-bumazhnyy-250-ml-krasnyy-odnosloynyy-d-80-mm-1205105"
+   "slug": "stakan-bumazhnyy-250-ml-krasnyy-odnosloynyy-d-80-mm-1205105",
+   "imgSource": "yans"
   },
   {
    "id": "y7165",
@@ -45170,7 +45804,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тарелка плоская, белая, d 205 мм, СтиролПласт",
-   "slug": "tarelka-ploskaya-belaya-d-205-mm-stirolplast-14017"
+   "slug": "tarelka-ploskaya-belaya-d-205-mm-stirolplast-14017",
+   "imgSource": "yans"
   },
   {
    "id": "y83863",
@@ -45227,7 +45862,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка d-90 с питейником, белая, тип К",
-   "slug": "kryshka-d-90-s-piteynikom-belaya-tip-k-12028074"
+   "slug": "kryshka-d-90-s-piteynikom-belaya-tip-k-12028074",
+   "imgSource": "yans"
   },
   {
    "id": "y36962",
@@ -45286,7 +45922,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка с клапаном и заглушкой, крафт матовый, d 80 мм",
-   "slug": "kryshka-s-klapanom-i-zaglushkoy-kraft-matovyy-d-80-mm-1202511"
+   "slug": "kryshka-s-klapanom-i-zaglushkoy-kraft-matovyy-d-80-mm-1202511",
+   "imgSource": "yans"
   },
   {
    "id": "y31331",
@@ -45345,7 +45982,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка с клапаном и заглушкой, крафт матовая, d 90 мм",
-   "slug": "kryshka-s-klapanom-i-zaglushkoy-kraft-matovaya-d-90-mm-12028053"
+   "slug": "kryshka-s-klapanom-i-zaglushkoy-kraft-matovaya-d-90-mm-12028053",
+   "imgSource": "yans"
   },
   {
    "id": "y104739",
@@ -45403,7 +46041,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 22*22 см, однослойные, белые (60 листов)",
-   "slug": "salfetki-22x22-sm-odnosloynye-belye-60-listov-3108408"
+   "slug": "salfetki-22x22-sm-odnosloynye-belye-60-listov-3108408",
+   "imgSource": "yans"
   },
   {
    "id": "y107419",
@@ -45460,7 +46099,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки Белые , 22*22 см, 1 слой 60 л (78 упак/кор) Verde Vita",
-   "slug": "salfetki-belye-22x22-sm-1-sloy-60-l-78-upak-kor-verde-vita-3108409"
+   "slug": "salfetki-belye-22x22-sm-1-sloy-60-l-78-upak-kor-verde-vita-3108409",
+   "imgSource": "yans"
   },
   {
    "id": "y9710",
@@ -45516,7 +46156,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Полотенце Z-укладка, 22*21 см, 150 л/уп",
-   "slug": "polotentse-z-ukladka-22x21-sm-150-l-up-3102201"
+   "slug": "polotentse-z-ukladka-22x21-sm-150-l-up-3102201",
+   "imgSource": "yans"
   },
   {
    "id": "y6951",
@@ -45571,7 +46212,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Туалетная бумага Jumbo, 2 слоя, d 17 см, 100 м",
-   "slug": "tualetnaya-bumaga-jumbo-2-sloya-d-17-sm-100-m-31016"
+   "slug": "tualetnaya-bumaga-jumbo-2-sloya-d-17-sm-100-m-31016",
+   "imgSource": "yans"
   },
   {
    "id": "y7047",
@@ -45626,7 +46268,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Полотенце для диспeнсеров Jumbo, d 17, 2 слоя",
-   "slug": "polotentse-dlya-dispenserov-jumbo-d-17-2-sloya-31023"
+   "slug": "polotentse-dlya-dispenserov-jumbo-d-17-2-sloya-31023",
+   "imgSource": "yans"
   },
   {
    "id": "y14618",
@@ -45681,7 +46324,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Влажные салфетки  в инд. упаковке с хлоргексидином",
-   "slug": "vlazhnye-salfetki-v-ind-upakovke-s-khlorgeksidinom-3101203"
+   "slug": "vlazhnye-salfetki-v-ind-upakovke-s-khlorgeksidinom-3101203",
+   "imgSource": "yans"
   },
   {
    "id": "y108769",
@@ -45737,7 +46381,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Туалетная бумага, белая, двухслойная 18 м",
-   "slug": "tualetnaya-bumaga-belaya-dvukhsloynaya-18-m-31307"
+   "slug": "tualetnaya-bumaga-belaya-dvukhsloynaya-18-m-31307",
+   "imgSource": "yans"
   },
   {
    "id": "y110032",
@@ -45791,7 +46436,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки для диспенсеров, 150,  2 СЛОЯ (36 уп/кор)",
-   "slug": "salfetki-dlya-dispenserov-150-2-sloya-36-up-kor-3100507"
+   "slug": "salfetki-dlya-dispenserov-150-2-sloya-36-up-kor-3100507",
+   "imgSource": "yans"
   },
   {
    "id": "y8519",
@@ -45847,7 +46493,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 33*33 см белые, 1 слой, 300 шт/уп",
-   "slug": "salfetki-33x33-sm-belye-1-sloy-300-sht-up-31046"
+   "slug": "salfetki-33x33-sm-belye-1-sloy-300-sht-up-31046",
+   "imgSource": "yans"
   },
   {
    "id": "y105383",
@@ -45918,7 +46565,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки белые, 24*24 см, 2 слоя, 100 шт./упак.",
-   "slug": "salfetki-belye-24x24-sm-2-sloya-100-sht-up-3105902"
+   "slug": "salfetki-belye-24x24-sm-2-sloya-100-sht-up-3105902",
+   "imgSource": "yans"
   },
   {
    "id": "y13808",
@@ -45972,7 +46620,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки для диспенсеров, белые, 2 слоя, 150 шт/уп",
-   "slug": "salfetki-dlya-dispenserov-belye-2-sloya-150-sht-up-3100501"
+   "slug": "salfetki-dlya-dispenserov-belye-2-sloya-150-sht-up-3100501",
+   "imgSource": "yans"
   },
   {
    "id": "y12784",
@@ -46025,7 +46674,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка Ошибори, в рулоне, белая, 20 м, 70 г",
-   "slug": "salfetka-oshibori-v-rulone-belaya-20-m-70-g-31101"
+   "slug": "salfetka-oshibori-v-rulone-belaya-20-m-70-g-31101",
+   "imgSource": "yans"
   },
   {
    "id": "y7045",
@@ -46081,7 +46731,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 33*33 см белые, 2 слоя, 100 шт/уп",
-   "slug": "salfetki-33x33-sm-belye-2-sloya-100-sht-up-3100401"
+   "slug": "salfetki-33x33-sm-belye-2-sloya-100-sht-up-3100401",
+   "imgSource": "yans"
   },
   {
    "id": "y73046",
@@ -46133,7 +46784,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бумага для сиденья унитаза Sync, 250 шт/уп",
-   "slug": "bumaga-dlya-sidenya-unitaza-sync-250-sht-up-3102804"
+   "slug": "bumaga-dlya-sidenya-unitaza-sync-250-sht-up-3102804",
+   "imgSource": "yans"
   },
   {
    "id": "y33741",
@@ -46189,7 +46841,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Туалетная бумага Papia Premium, 3 слоя, 15 м, 32 шт/уп",
-   "slug": "tualetnaya-bumaga-papia-premium-3-sloya-15-m-32-sht-up-3102003"
+   "slug": "tualetnaya-bumaga-papia-premium-3-sloya-15-m-32-sht-up-3102003",
+   "imgSource": "yans"
   },
   {
    "id": "y8649",
@@ -46245,7 +46898,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 33*33 см крафтовые, 1 слой, 300 шт/уп",
-   "slug": "salfetki-33x33-sm-kraftovye-1-sloy-300-sht-up-31064"
+   "slug": "salfetki-33x33-sm-kraftovye-1-sloy-300-sht-up-31064",
+   "imgSource": "yans"
   },
   {
    "id": "y12789",
@@ -46300,7 +46954,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки ошибори штучные, 50 г",
-   "slug": "salfetki-oshibori-shtuchnye-50-g-31102"
+   "slug": "salfetki-oshibori-shtuchnye-50-g-31102",
+   "imgSource": "yans"
   },
   {
    "id": "y8641",
@@ -46356,7 +47011,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 24*24 см синие, 1 слой, 400 шт/уп",
-   "slug": "salfetki-24x24-sm-sinie-1-sloy-400-sht-up-31056"
+   "slug": "salfetki-24x24-sm-sinie-1-sloy-400-sht-up-31056",
+   "imgSource": "yans"
   },
   {
    "id": "y8584",
@@ -46412,7 +47068,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 33*33 см красные, 1 слой, 300 шт/уп",
-   "slug": "salfetki-33x33-sm-krasnye-1-sloy-300-sht-up-31049"
+   "slug": "salfetki-33x33-sm-krasnye-1-sloy-300-sht-up-31049",
+   "imgSource": "yans"
   },
   {
    "id": "y8140",
@@ -46468,7 +47125,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 33*33 см черные, 2 слоя, 200 шт/уп",
-   "slug": "salfetki-33x33-sm-chernye-2-sloya-200-sht-up-31045"
+   "slug": "salfetki-33x33-sm-chernye-2-sloya-200-sht-up-31045",
+   "imgSource": "yans"
   },
   {
    "id": "y8642",
@@ -46524,7 +47182,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 24*24 см оранжевые, 1 слой, 400 шт/уп",
-   "slug": "salfetki-24x24-sm-oranzhevye-1-sloy-400-sht-up-31057"
+   "slug": "salfetki-24x24-sm-oranzhevye-1-sloy-400-sht-up-31057",
+   "imgSource": "yans"
   },
   {
    "id": "y111116",
@@ -46577,7 +47236,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки ошибори, прессованные",
-   "slug": "salfetki-oshibori-pressovannye-3110103"
+   "slug": "salfetki-oshibori-pressovannye-3110103",
+   "imgSource": "yans"
   },
   {
    "id": "y8652",
@@ -46633,7 +47293,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 33*33 см желтые, 2 слоя, 200 шт/уп",
-   "slug": "salfetki-33x33-sm-zheltye-2-sloya-200-sht-up-31067"
+   "slug": "salfetki-33x33-sm-zheltye-2-sloya-200-sht-up-31067",
+   "imgSource": "yans"
   },
   {
    "id": "y8771",
@@ -46688,7 +47349,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 33*33 см желтые, 3 слоя, 200 шт/уп",
-   "slug": "salfetki-33x33-sm-zheltye-3-sloya-200-sht-up-31073"
+   "slug": "salfetki-33x33-sm-zheltye-3-sloya-200-sht-up-31073",
+   "imgSource": "yans"
   },
   {
    "id": "y8773",
@@ -46743,7 +47405,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 33*33 см зеленые, 3 слоя, 200 шт/уп",
-   "slug": "salfetki-33x33-sm-zelenye-3-sloya-200-sht-up-31075"
+   "slug": "salfetki-33x33-sm-zelenye-3-sloya-200-sht-up-31075",
+   "imgSource": "yans"
   },
   {
    "id": "y8772",
@@ -46798,7 +47461,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 33*33 см синие, 3 слоя, 200 шт/уп",
-   "slug": "salfetki-33x33-sm-sinie-3-sloya-200-sht-up-31074"
+   "slug": "salfetki-33x33-sm-sinie-3-sloya-200-sht-up-31074",
+   "imgSource": "yans"
   },
   {
    "id": "y8768",
@@ -46856,7 +47520,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 33*33 см зеленые, 2 слоя, 200 шт/уп",
-   "slug": "salfetki-33x33-sm-zelenye-2-sloya-200-sht-up-31070"
+   "slug": "salfetki-33x33-sm-zelenye-2-sloya-200-sht-up-31070",
+   "imgSource": "yans"
   },
   {
    "id": "y8767",
@@ -46912,7 +47577,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 33*33 см синие, 2 слоя, 200 шт/уп",
-   "slug": "salfetki-33x33-sm-sinie-2-sloya-200-sht-up-31069"
+   "slug": "salfetki-33x33-sm-sinie-2-sloya-200-sht-up-31069",
+   "imgSource": "yans"
   },
   {
    "id": "y8645",
@@ -46968,7 +47634,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 24*24 см красные, 2 слоя, 250 шт/уп",
-   "slug": "salfetki-24x24-sm-krasnye-2-sloya-250-sht-up-31060"
+   "slug": "salfetki-24x24-sm-krasnye-2-sloya-250-sht-up-31060",
+   "imgSource": "yans"
   },
   {
    "id": "y8583",
@@ -47025,7 +47692,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 33*33 см зеленые, 1 слой, 300 шт/уп",
-   "slug": "salfetki-33x33-sm-zelenye-1-sloy-300-sht-up-31048"
+   "slug": "salfetki-33x33-sm-zelenye-1-sloy-300-sht-up-31048",
+   "imgSource": "yans"
   },
   {
    "id": "y8643",
@@ -47081,7 +47749,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 24*24 см зеленые, 1 слой, 400 шт/уп",
-   "slug": "salfetki-24x24-sm-zelenye-1-sloy-400-sht-up-31058"
+   "slug": "salfetki-24x24-sm-zelenye-1-sloy-400-sht-up-31058",
+   "imgSource": "yans"
   },
   {
    "id": "y8769",
@@ -47137,7 +47806,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 33*33 см белые, 3 слоя, 200 шт/уп",
-   "slug": "salfetki-33x33-sm-belye-3-sloya-200-sht-up-31071"
+   "slug": "salfetki-33x33-sm-belye-3-sloya-200-sht-up-31071",
+   "imgSource": "yans"
   },
   {
    "id": "y37337",
@@ -47190,7 +47860,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки Ошибори прессованные, в пакете, 100 шт/уп",
-   "slug": "salfetki-oshibori-pressovannye-v-pakete-100-sht-up-3110202"
+   "slug": "salfetki-oshibori-pressovannye-v-pakete-100-sht-up-3110202",
+   "imgSource": "yans"
   },
   {
    "id": "y8136",
@@ -47246,7 +47917,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 24*24 см крафт, 1 слой, 400 шт/уп",
-   "slug": "salfetki-24x24-sm-kraft-1-sloy-400-sht-up-31041"
+   "slug": "salfetki-24x24-sm-kraft-1-sloy-400-sht-up-31041",
+   "imgSource": "yans"
   },
   {
    "id": "y8640",
@@ -47304,7 +47976,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 24*24 см желтые, 1 слой, 400 шт/уп",
-   "slug": "salfetki-24x24-sm-zheltye-1-sloy-400-sht-up-31055"
+   "slug": "salfetki-24x24-sm-zheltye-1-sloy-400-sht-up-31055",
+   "imgSource": "yans"
   },
   {
    "id": "y8651",
@@ -47360,7 +48033,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 33*33 см красные, 2 слоя, 200 шт/уп",
-   "slug": "salfetki-33x33-sm-krasnye-2-sloya-200-sht-up-31066"
+   "slug": "salfetki-33x33-sm-krasnye-2-sloya-200-sht-up-31066",
+   "imgSource": "yans"
   },
   {
    "id": "y106399",
@@ -47417,7 +48091,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Нетканная салфетка Ошибори ролик, 20 м/70 гр",
-   "slug": "netkannaya-salfetka-oshibori-rolik-20-m-70-gr-3110101"
+   "slug": "netkannaya-salfetka-oshibori-rolik-20-m-70-gr-3110101",
+   "imgSource": "yans"
   },
   {
    "id": "y8137",
@@ -47473,7 +48148,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 24*24 см черные, 1 слой, 400 шт/уп",
-   "slug": "salfetki-24x24-sm-chernye-1-sloy-400-sht-up-31042"
+   "slug": "salfetki-24x24-sm-chernye-1-sloy-400-sht-up-31042",
+   "imgSource": "yans"
   },
   {
    "id": "y8138",
@@ -47529,7 +48205,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 24*24 см черные, 2 слоя, 250 шт/уп",
-   "slug": "salfetki-24x24-sm-chernye-2-sloya-250-sht-up-31043"
+   "slug": "salfetki-24x24-sm-chernye-2-sloya-250-sht-up-31043",
+   "imgSource": "yans"
   },
   {
    "id": "y8644",
@@ -47585,7 +48262,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 24*24 см белые, 2 слоя, 250 шт/уп",
-   "slug": "salfetki-24x24-sm-belye-2-sloya-250-sht-up-31059"
+   "slug": "salfetki-24x24-sm-belye-2-sloya-250-sht-up-31059",
+   "imgSource": "yans"
   },
   {
    "id": "y8520",
@@ -47641,7 +48319,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 33*33 см бордовые, 1 слой, 300 шт/уп",
-   "slug": "salfetki-33x33-sm-bordovye-1-sloy-300-sht-up-31047"
+   "slug": "salfetki-33x33-sm-bordovye-1-sloy-300-sht-up-31047",
+   "imgSource": "yans"
   },
   {
    "id": "y8585",
@@ -47697,7 +48376,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 33*33 см синие, 1 слой, 300 шт/уп",
-   "slug": "salfetki-33x33-sm-sinie-1-sloy-300-sht-up-31050"
+   "slug": "salfetki-33x33-sm-sinie-1-sloy-300-sht-up-31050",
+   "imgSource": "yans"
   },
   {
    "id": "y8586",
@@ -47754,7 +48434,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 33*33 см шампань, 1 слой, 300 шт/уп",
-   "slug": "salfetki-33x33-sm-shampan-1-sloy-300-sht-up-31051"
+   "slug": "salfetki-33x33-sm-shampan-1-sloy-300-sht-up-31051",
+   "imgSource": "yans"
   },
   {
    "id": "y15531",
@@ -47810,7 +48491,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 33*33 см черные, 1 слой, 300 шт/уп",
-   "slug": "salfetki-33x33-sm-chernye-1-sloy-300-sht-up-3104501"
+   "slug": "salfetki-33x33-sm-chernye-1-sloy-300-sht-up-3104501",
+   "imgSource": "yans"
   },
   {
    "id": "y8646",
@@ -47866,7 +48548,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 24*24 см синие, 2 слоя, 250 шт/уп",
-   "slug": "salfetki-24x24-sm-sinie-2-sloya-250-sht-up-31061"
+   "slug": "salfetki-24x24-sm-sinie-2-sloya-250-sht-up-31061",
+   "imgSource": "yans"
   },
   {
    "id": "y8648",
@@ -47922,7 +48605,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 24*24 см желтые, 2 слоя, 250 шт/уп",
-   "slug": "salfetki-24x24-sm-zheltye-2-sloya-250-sht-up-31063"
+   "slug": "salfetki-24x24-sm-zheltye-2-sloya-250-sht-up-31063",
+   "imgSource": "yans"
   },
   {
    "id": "y8639",
@@ -47978,7 +48662,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 24*24 см красные, 1 слой, 400 шт/уп",
-   "slug": "salfetki-24x24-sm-krasnye-1-sloy-400-sht-up-31054"
+   "slug": "salfetki-24x24-sm-krasnye-1-sloy-400-sht-up-31054",
+   "imgSource": "yans"
   },
   {
    "id": "y8770",
@@ -48033,7 +48718,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 33*33 см красные, 3 слоя, 200 шт/уп",
-   "slug": "salfetki-33x33-sm-krasnye-3-sloya-200-sht-up-31072"
+   "slug": "salfetki-33x33-sm-krasnye-3-sloya-200-sht-up-31072",
+   "imgSource": "yans"
   },
   {
    "id": "y8605",
@@ -48089,7 +48775,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 33*33 см желтые, 1 слой, 300 шт/уп",
-   "slug": "salfetki-33x33-sm-zheltye-1-sloy-300-sht-up-31052"
+   "slug": "salfetki-33x33-sm-zheltye-1-sloy-300-sht-up-31052",
+   "imgSource": "yans"
   },
   {
    "id": "y8650",
@@ -48145,7 +48832,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетки 33*33 см оранжевые, 1 слой, 300 шт/уп",
-   "slug": "salfetki-33x33-sm-oranzhevye-1-sloy-300-sht-up-31065"
+   "slug": "salfetki-33x33-sm-oranzhevye-1-sloy-300-sht-up-31065",
+   "imgSource": "yans"
   },
   {
    "id": "y106966",
@@ -48198,7 +48886,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Сахар стик 4г, стандартный  1000 шт./кор.",
-   "slug": "sakhar-stik-4-g-standartnyy-1000-sht-kor-13039012"
+   "slug": "sakhar-stik-4-g-standartnyy-1000-sht-kor-13039012",
+   "imgSource": "yans"
   },
   {
    "id": "y36803",
@@ -48253,7 +48942,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Зубочистка в инд. бумажной упаковке, 65 мм, 1000 шт/уп, Verde Vita",
-   "slug": "zubochistka-v-ind-bumazhnoy-upakovke-65-mm-1000-sht-up-verde-vita-1302604"
+   "slug": "zubochistka-v-ind-bumazhnoy-upakovke-65-mm-1000-sht-up-verde-vita-1302604",
+   "imgSource": "yans"
   },
   {
    "id": "y52701",
@@ -48310,7 +49000,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Палочки для суши в инд. упаковке, 230 мм, Verde Vita",
-   "slug": "palochki-dlya-sushi-v-ind-upakovke-230-mm-verde-vita-1302106"
+   "slug": "palochki-dlya-sushi-v-ind-upakovke-230-mm-verde-vita-1302106",
+   "imgSource": "yans"
   },
   {
    "id": "y53353",
@@ -48366,7 +49057,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки Bubble tea, прозрачные, в инд. упаковке, d 11 мм, 230 мм",
-   "slug": "trubochki-bubble-tea-prozrachnye-v-ind-upakovke-d-11-mm-230-mm-1303807"
+   "slug": "trubochki-bubble-tea-prozrachnye-v-ind-upakovke-d-11-mm-230-mm-1303807",
+   "imgSource": "yans"
   },
   {
    "id": "y79220",
@@ -48422,7 +49114,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Размешиватель бамбуковый, с квадратным концом, в инд. упаковке, 140*4,5*1,3 мм, 500 шт/уп",
-   "slug": "razmeshivatel-bambukovyy-s-kvadratnym-kontsom-v-ind-upakovke-140x4-1304617"
+   "slug": "razmeshivatel-bambukovyy-s-kvadratnym-kontsom-v-ind-upakovke-140x4-1304617",
+   "imgSource": "yans"
   },
   {
    "id": "y79217",
@@ -48478,7 +49171,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Размешиватель бамбуковый, с квадратным концом, 180*4,5*1,30 мм, 1000 шт/уп",
-   "slug": "razmeshivatel-bambukovyy-s-kvadratnym-kontsom-180x4-5x1-30-mm-1000-1304616"
+   "slug": "razmeshivatel-bambukovyy-s-kvadratnym-kontsom-180x4-5x1-30-mm-1000-1304616",
+   "imgSource": "yans"
   },
   {
    "id": "y79219",
@@ -48534,7 +49228,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Размешиватель бамбуковый, с квадратным концом, в инд. упаковке, 180*4,5*1,3 мм, 500 шт/уп",
-   "slug": "razmeshivatel-bambukovyy-s-kvadratnym-kontsom-v-ind-upakovke-180x4-1304618"
+   "slug": "razmeshivatel-bambukovyy-s-kvadratnym-kontsom-v-ind-upakovke-180x4-1304618",
+   "imgSource": "yans"
   },
   {
    "id": "y36812",
@@ -48589,7 +49284,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки без гофроизгиба, черные, 300 шт, d 8 мм, 240 мм, Yan`s",
-   "slug": "trubochki-bez-gofroizgiba-chernye-300-sht-d-8-mm-240-mm-yan-s-91303502"
+   "slug": "trubochki-bez-gofroizgiba-chernye-300-sht-d-8-mm-240-mm-yan-s-91303502",
+   "imgSource": "yans"
   },
   {
    "id": "y108266",
@@ -48643,7 +49339,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Декоративная пика \"гольф\", 12 см (100 шт/уп)",
-   "slug": "dekorativnaya-pika-golf-12-sm-100-sht-up-1307916"
+   "slug": "dekorativnaya-pika-golf-12-sm-100-sht-up-1307916",
+   "imgSource": "yans"
   },
   {
    "id": "y35226",
@@ -48698,7 +49395,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки без гофроизгиба, черные, d 5 мм, 240 мм, 500 шт/уп, Yan's",
-   "slug": "trubochki-bez-gofroizgiba-chernye-d-5-mm-240-mm-500-sht-up-yan-s-91303104"
+   "slug": "trubochki-bez-gofroizgiba-chernye-d-5-mm-240-mm-500-sht-up-yan-s-91303104",
+   "imgSource": "yans"
   },
   {
    "id": "y79218",
@@ -48754,7 +49452,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Размешиватель бамбуковый, с квадратным концом, 140*4,5*1,30 мм, 1000 шт/уп",
-   "slug": "razmeshivatel-bambukovyy-s-kvadratnym-kontsom-140x4-5x1-30-mm-1000-1304615"
+   "slug": "razmeshivatel-bambukovyy-s-kvadratnym-kontsom-140x4-5x1-30-mm-1000-1304615",
+   "imgSource": "yans"
   },
   {
    "id": "y13702",
@@ -48809,7 +49508,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Палочки для шашлыка, 150 мм, Verde Vita",
-   "slug": "palochki-dlya-shashlyka-150-mm-verde-vita-1302202"
+   "slug": "palochki-dlya-shashlyka-150-mm-verde-vita-1302202",
+   "imgSource": "yans"
   },
   {
    "id": "y12809",
@@ -48863,7 +49563,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Палочки для шашлыка, 200 мм, Verde Vita",
-   "slug": "palochki-dlya-shashlyka-200-mm-verde-vita-1302203"
+   "slug": "palochki-dlya-shashlyka-200-mm-verde-vita-1302203",
+   "imgSource": "yans"
   },
   {
    "id": "y35512",
@@ -48918,7 +49619,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки без гофроизгиба, разноцветные, d 5 мм, 240 мм, 500 шт/уп, Yan's",
-   "slug": "trubochki-bez-gofroizgiba-raznotsvetnye-d-5-mm-240-mm-500-sht-up-yan-s-913032"
+   "slug": "trubochki-bez-gofroizgiba-raznotsvetnye-d-5-mm-240-mm-500-sht-up-yan-s-913032",
+   "imgSource": "yans"
   },
   {
    "id": "y12810",
@@ -48973,7 +49675,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Палочки для шашлыка, 250 мм, Verde Vita",
-   "slug": "palochki-dlya-shashlyka-250-mm-verde-vita-1302303"
+   "slug": "palochki-dlya-shashlyka-250-mm-verde-vita-1302303",
+   "imgSource": "yans"
   },
   {
    "id": "y54054",
@@ -49028,7 +49731,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакеты для льда, 10 шт/уп, 240 кубиков",
-   "slug": "pakety-dlya-lda-10-sht-up-240-kubikov-7101402"
+   "slug": "pakety-dlya-lda-10-sht-up-240-kubikov-7101402",
+   "imgSource": "yans"
   },
   {
    "id": "y108267",
@@ -49082,7 +49786,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Декоративная пика \"гольф\", 18 см (100 шт/уп)",
-   "slug": "dekorativnaya-pika-golf-18-sm-100-sht-up-1307917"
+   "slug": "dekorativnaya-pika-golf-18-sm-100-sht-up-1307917",
+   "imgSource": "yans"
   },
   {
    "id": "y108269",
@@ -49137,7 +49842,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Палочка для мороженого, 114 мм (50 шт/уп)",
-   "slug": "palochka-dlya-morozhenogo-114-mm-50-sht-up-1307919"
+   "slug": "palochka-dlya-morozhenogo-114-mm-50-sht-up-1307919",
+   "imgSource": "yans"
   },
   {
    "id": "y108677",
@@ -49189,7 +49895,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Зубочистки в индивидульной пластиковой упаковке, 1.8 мм (1000 шт/уп)",
-   "slug": "zubochistki-v-individulnoy-plastikovoy-upakovke-1-8-mm-1000-sht-up-1302607"
+   "slug": "zubochistki-v-individulnoy-plastikovoy-upakovke-1-8-mm-1000-sht-up-1302607",
+   "imgSource": "yans"
   },
   {
    "id": "y37333",
@@ -49248,7 +49955,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки бумажные, черные, в инд. упаковке, d 8 м, 230 мм",
-   "slug": "trubochki-bumazhnye-chernye-v-ind-upakovke-d-8-m-230-mm-1309111"
+   "slug": "trubochki-bumazhnye-chernye-v-ind-upakovke-d-8-m-230-mm-1309111",
+   "imgSource": "yans"
   },
   {
    "id": "y45957",
@@ -49303,7 +50011,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Палочки для суши в инд. упаковке, 230 мм, VerdeVita",
-   "slug": "palochki-dlya-sushi-v-ind-upakovke-230-mm-verdevita-1302111"
+   "slug": "palochki-dlya-sushi-v-ind-upakovke-230-mm-verdevita-1302111",
+   "imgSource": "yans"
   },
   {
    "id": "y12811",
@@ -49358,7 +50067,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Палочки для шашлыка, 300 мм, Verde Vita",
-   "slug": "palochki-dlya-shashlyka-300-mm-verde-vita-1302403"
+   "slug": "palochki-dlya-shashlyka-300-mm-verde-vita-1302403",
+   "imgSource": "yans"
   },
   {
    "id": "y12779",
@@ -49414,7 +50124,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки бумажные, черные, d 6 мм, 197 мм",
-   "slug": "trubochki-bumazhnye-chernye-d-6-mm-197-mm-13110"
+   "slug": "trubochki-bumazhnye-chernye-d-6-mm-197-mm-13110",
+   "imgSource": "yans"
   },
   {
    "id": "y36869",
@@ -49469,7 +50180,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки без гофроизгиба, разноцветные, d 8 мм, 240 мм, 300 шт/уп, Yan`s",
-   "slug": "trubochki-bez-gofroizgiba-raznotsvetnye-d-8-mm-240-mm-300-sht-up-yan-s-91303204"
+   "slug": "trubochki-bez-gofroizgiba-raznotsvetnye-d-8-mm-240-mm-300-sht-up-yan-s-91303204",
+   "imgSource": "yans"
   },
   {
    "id": "y111232",
@@ -49523,7 +50235,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Декоративная пика \"узелок\" Verde Vita, 60 мм (100 шт/уп)",
-   "slug": "dekorativnaya-pika-uzelok-verde-vita-60-mm-100-sht-up-1304579"
+   "slug": "dekorativnaya-pika-uzelok-verde-vita-60-mm-100-sht-up-1304579",
+   "imgSource": "yans"
   },
   {
    "id": "y109327",
@@ -49580,7 +50293,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки бумажные, белые, 8*230мм, в индивидуальной упаковке (100 шт/уп)",
-   "slug": "trubochki-bumazhnye-belye-8x230-mm-v-individualnoy-upakovke-100-sht-up-1309002"
+   "slug": "trubochki-bumazhnye-belye-8x230-mm-v-individualnoy-upakovke-100-sht-up-1309002",
+   "imgSource": "yans"
   },
   {
    "id": "y109733",
@@ -49634,7 +50348,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Палочки для суши, круглые, 23см, с зубочисткой, в индивидуальной полиэтилентовой упаковке",
-   "slug": "palochki-dlya-sushi-kruglye-23-sm-s-zubochistkoy-v-individualnoy-1302114"
+   "slug": "palochki-dlya-sushi-kruglye-23-sm-s-zubochistkoy-v-individualnoy-1302114",
+   "imgSource": "yans"
   },
   {
    "id": "y108678",
@@ -49687,7 +50402,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Зубочистки в индивидульной бумажной упаковке с ароматом ментол, 1.8мм",
-   "slug": "zubochistki-v-individulnoy-bumazhnoy-upakovke-s-aromatom-mentol-1-8-mm-1302608"
+   "slug": "zubochistki-v-individulnoy-bumazhnoy-upakovke-s-aromatom-mentol-1-8-mm-1302608",
+   "imgSource": "yans"
   },
   {
    "id": "y108264",
@@ -49741,7 +50457,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Декоративная пика \"узелок\", черная, 12 см",
-   "slug": "dekorativnaya-pika-uzelok-chernaya-12-sm-1307914"
+   "slug": "dekorativnaya-pika-uzelok-chernaya-12-sm-1307914",
+   "imgSource": "yans"
   },
   {
    "id": "y38172",
@@ -49800,7 +50517,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Свеча чайная в гильзе, 100 шт/уп",
-   "slug": "svecha-chaynaya-v-gilze-100-sht-up-1304703"
+   "slug": "svecha-chaynaya-v-gilze-100-sht-up-1304703",
+   "imgSource": "yans"
   },
   {
    "id": "y28477",
@@ -49855,7 +50573,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки бумажные, черные, в инд. бумажной упаковке, d 6 мм, 197 мм, 150 шт/уп",
-   "slug": "trubochki-bumazhnye-chernye-v-ind-bumazhnoy-upakovke-d-6-mm-197-mm-1311011"
+   "slug": "trubochki-bumazhnye-chernye-v-ind-bumazhnoy-upakovke-d-6-mm-197-mm-1311011",
+   "imgSource": "yans"
   },
   {
    "id": "y14207",
@@ -49909,7 +50628,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пика пластиковая \"Меч\", 500 шт/уп, Verde Vita",
-   "slug": "pika-plastikovaya-mech-500-sht-up-verde-vita-1304522"
+   "slug": "pika-plastikovaya-mech-500-sht-up-verde-vita-1304522",
+   "imgSource": "yans"
   },
   {
    "id": "y108251",
@@ -49963,7 +50683,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Декоративная пика \"жемчужина\", золотая, 12 см (100 шт/уп)",
-   "slug": "dekorativnaya-pika-zhemchuzhina-zolotaya-12-sm-100-sht-up-1307901"
+   "slug": "dekorativnaya-pika-zhemchuzhina-zolotaya-12-sm-100-sht-up-1307901",
+   "imgSource": "yans"
   },
   {
    "id": "y108270",
@@ -50018,7 +50739,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Палочка для мороженого, 94 мм (50 шт/уп)",
-   "slug": "palochka-dlya-morozhenogo-94-mm-50-sht-up-1307920"
+   "slug": "palochka-dlya-morozhenogo-94-mm-50-sht-up-1307920",
+   "imgSource": "yans"
   },
   {
    "id": "y108252",
@@ -50072,7 +50794,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Декоративная пика \"жемчужина\", серебряная, 12 см (100 шт/уп)",
-   "slug": "dekorativnaya-pika-zhemchuzhina-serebryanaya-12-sm-100-sht-up-1307902"
+   "slug": "dekorativnaya-pika-zhemchuzhina-serebryanaya-12-sm-100-sht-up-1307902",
+   "imgSource": "yans"
   },
   {
    "id": "y105119",
@@ -50129,7 +50852,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки из сахарного тростника в индивидуальной упаковке, 8мм, крафт Verde Vita",
-   "slug": "trubochki-iz-sakharnogo-trostnika-v-individualnoy-upakovke-8-mm-kraft-1310801"
+   "slug": "trubochki-iz-sakharnogo-trostnika-v-individualnoy-upakovke-8-mm-kraft-1310801",
+   "imgSource": "yans"
   },
   {
    "id": "y111076",
@@ -50184,7 +50908,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки бумажные черные 6*150 (250 шт/уп)",
-   "slug": "trubochki-bumazhnye-chernye-6x150-250-sht-up-1311012"
+   "slug": "trubochki-bumazhnye-chernye-6x150-250-sht-up-1311012",
+   "imgSource": "yans"
   },
   {
    "id": "y35456",
@@ -50238,7 +50963,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки черные d- 8 мм, без гофроизгиба  250 шт→ 240мм (ПР, Yan`s)",
-   "slug": "trubochki-chernye-d-8-mm-bez-gofroizgiba-250-sht-240-mm-pr-yan-s-913035"
+   "slug": "trubochki-chernye-d-8-mm-bez-gofroizgiba-250-sht-240-mm-pr-yan-s-913035",
+   "imgSource": "yans"
   },
   {
    "id": "y108258",
@@ -50292,7 +51018,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Декоративные пики \"жемчужина\", разноцветные 12 см (100 шт/уп)",
-   "slug": "dekorativnye-piki-zhemchuzhina-raznotsvetnye-12-sm-100-sht-up-1307908"
+   "slug": "dekorativnye-piki-zhemchuzhina-raznotsvetnye-12-sm-100-sht-up-1307908",
+   "imgSource": "yans"
   },
   {
    "id": "y75681",
@@ -50351,7 +51078,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки пластиковые, цветные, с ложечкой, d 6 мм, 240 мм",
-   "slug": "trubochki-plastikovye-tsvetnye-s-lozhechkoy-d-6-mm-240-mm-1303812"
+   "slug": "trubochki-plastikovye-tsvetnye-s-lozhechkoy-d-6-mm-240-mm-1303812",
+   "imgSource": "yans"
   },
   {
    "id": "y111074",
@@ -50405,7 +51133,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Деревянная ложка для мороженого, 95 мм",
-   "slug": "derevyannaya-lozhka-dlya-morozhenogo-95-mm-1307005"
+   "slug": "derevyannaya-lozhka-dlya-morozhenogo-95-mm-1307005",
+   "imgSource": "yans"
   },
   {
    "id": "y111234",
@@ -50458,7 +51187,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бамбуковая шпажка Verde Vita, 150 мм (100 шт/уп)",
-   "slug": "bambukovaya-shpazhka-verde-vita-150-mm-100-sht-up-1302206"
+   "slug": "bambukovaya-shpazhka-verde-vita-150-mm-100-sht-up-1302206",
+   "imgSource": "yans"
   },
   {
    "id": "y108253",
@@ -50512,7 +51242,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Декоративная пика \"жемчужина\", белая, 12 см (100 шт/уп)",
-   "slug": "dekorativnaya-pika-zhemchuzhina-belaya-12-sm-100-sht-up-1307903"
+   "slug": "dekorativnaya-pika-zhemchuzhina-belaya-12-sm-100-sht-up-1307903",
+   "imgSource": "yans"
   },
   {
    "id": "y111236",
@@ -50565,7 +51296,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бамбуковая шпажка Verde Vita, 250 мм (100 шт/уп)",
-   "slug": "bambukovaya-shpazhka-verde-vita-250-mm-100-sht-up-1302301"
+   "slug": "bambukovaya-shpazhka-verde-vita-250-mm-100-sht-up-1302301",
+   "imgSource": "yans"
   },
   {
    "id": "y14206",
@@ -50618,7 +51350,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пика пластиковая \"Меч\", 500 шт/уп, 60 уп/ кор, Verde Vita",
-   "slug": "pika-plastikovaya-mech-500-sht-up-60-up-kor-verde-vita-1304533"
+   "slug": "pika-plastikovaya-mech-500-sht-up-60-up-kor-verde-vita-1304533",
+   "imgSource": "yans"
   },
   {
    "id": "y104830",
@@ -50676,7 +51409,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки из сахарного тростника, 6мм, крафт Verde Vita",
-   "slug": "trubochki-iz-sakharnogo-trostnika-6-mm-kraft-verde-vita-13107"
+   "slug": "trubochki-iz-sakharnogo-trostnika-6-mm-kraft-verde-vita-13107",
+   "imgSource": "yans"
   },
   {
    "id": "y10660",
@@ -50731,7 +51465,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перец 0,25 г, пакетированный, 5000 шт/уп, Yan's",
-   "slug": "perets-0-25-g-paketirovannyy-5000-sht-up-yan-s-1304101"
+   "slug": "perets-0-25-g-paketirovannyy-5000-sht-up-yan-s-1304101",
+   "imgSource": "yans"
   },
   {
    "id": "y111237",
@@ -50784,7 +51519,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бамбуковая шпажка Verde Vita, 300 мм (100 шт/уп)",
-   "slug": "bambukovaya-shpazhka-verde-vita-300-mm-100-sht-up-1302405"
+   "slug": "bambukovaya-shpazhka-verde-vita-300-mm-100-sht-up-1302405",
+   "imgSource": "yans"
   },
   {
    "id": "y10663",
@@ -50839,7 +51575,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Соль 1 г, пакетированный, 5000 шт/уп, Yan`s",
-   "slug": "sol-1-g-paketirovannyy-5000-sht-up-yan-s-1304201"
+   "slug": "sol-1-g-paketirovannyy-5000-sht-up-yan-s-1304201",
+   "imgSource": "yans"
   },
   {
    "id": "y34624",
@@ -50894,7 +51631,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки бумажные, черные, d 8 мм, 230 мм, 250 шт/уп",
-   "slug": "trubochki-bumazhnye-chernye-d-8-mm-230-mm-250-sht-up-1309101"
+   "slug": "trubochki-bumazhnye-chernye-d-8-mm-230-mm-250-sht-up-1309101",
+   "imgSource": "yans"
   },
   {
    "id": "y34658",
@@ -50949,7 +51687,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки бумажные, d 8 мм, 230 мм, 250 шт/уп",
-   "slug": "trubochki-bumazhnye-d-8-mm-230-mm-250-sht-up-1309001"
+   "slug": "trubochki-bumazhnye-d-8-mm-230-mm-250-sht-up-1309001",
+   "imgSource": "yans"
   },
   {
    "id": "y34586",
@@ -51004,7 +51743,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки бумажные, крафт, d 8 мм, 230 мм, 250 шт/уп",
-   "slug": "trubochki-bumazhnye-kraft-d-8-mm-230-mm-250-sht-up-1309201"
+   "slug": "trubochki-bumazhnye-kraft-d-8-mm-230-mm-250-sht-up-1309201",
+   "imgSource": "yans"
   },
   {
    "id": "y32329",
@@ -51058,7 +51798,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Палочки для шашлыка, VERDE VITA, 250 мм * 3.0 mm",
-   "slug": "palochki-dlya-shashlyka-verde-vita-250-mm-3-0-mm-1302304"
+   "slug": "palochki-dlya-shashlyka-verde-vita-250-mm-3-0-mm-1302304",
+   "imgSource": "yans"
   },
   {
    "id": "y108268",
@@ -51112,7 +51853,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Декоративные мини-шпильки, разноцветные, деревянные, 2.5 см (50 шт/уп)",
-   "slug": "dekorativnye-mini-shpilki-raznotsvetnye-derevyannye-2-5-sm-50-sht-up-1307918"
+   "slug": "dekorativnye-mini-shpilki-raznotsvetnye-derevyannye-2-5-sm-50-sht-up-1307918",
+   "imgSource": "yans"
   },
   {
    "id": "y55692",
@@ -51167,7 +51909,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Палочка для мороженого пластиковая, цветная, 650 шт/уп",
-   "slug": "palochka-dlya-morozhenogo-plastikovaya-tsvetnaya-650-sht-up-1307004"
+   "slug": "palochka-dlya-morozhenogo-plastikovaya-tsvetnaya-650-sht-up-1307004",
+   "imgSource": "yans"
   },
   {
    "id": "y108261",
@@ -51221,7 +51964,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Декоративная пика \"жемчужина\", с черным покрытием, 12 см (100 шт/уп)",
-   "slug": "dekorativnaya-pika-zhemchuzhina-s-chernym-pokrytiem-12-sm-100-sht-up-1307911"
+   "slug": "dekorativnaya-pika-zhemchuzhina-s-chernym-pokrytiem-12-sm-100-sht-up-1307911",
+   "imgSource": "yans"
   },
   {
    "id": "y111233",
@@ -51275,7 +52019,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Декоративная пика \"узелок\" Verde Vita, 100 мм (100 шт/уп)",
-   "slug": "dekorativnaya-pika-uzelok-verde-vita-100-mm-100-sht-up-1304580"
+   "slug": "dekorativnaya-pika-uzelok-verde-vita-100-mm-100-sht-up-1304580",
+   "imgSource": "yans"
   },
   {
    "id": "y111075",
@@ -51329,7 +52074,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки из сахарного тростника, 6*150 мм",
-   "slug": "trubochki-iz-sakharnogo-trostnika-6x150-mm-1310702"
+   "slug": "trubochki-iz-sakharnogo-trostnika-6x150-mm-1310702",
+   "imgSource": "yans"
   },
   {
    "id": "y108259",
@@ -51383,7 +52129,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Декоративные пики \"мексика\", красные и желтые, 12 см (100 шт/уп)",
-   "slug": "dekorativnye-piki-meksika-krasnye-i-zheltye-12-sm-100-sht-up-1307909"
+   "slug": "dekorativnye-piki-meksika-krasnye-i-zheltye-12-sm-100-sht-up-1307909",
+   "imgSource": "yans"
   },
   {
    "id": "y108257",
@@ -51437,7 +52184,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Декоративная пика \"кристалл круглый\", красная, 12 см (100 шт/уп)",
-   "slug": "dekorativnaya-pika-kristall-kruglyy-krasnaya-12-sm-100-sht-up-1307907"
+   "slug": "dekorativnaya-pika-kristall-kruglyy-krasnaya-12-sm-100-sht-up-1307907",
+   "imgSource": "yans"
   },
   {
    "id": "y12812",
@@ -51492,7 +52240,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Палочки для шашлыка, 400 мм, Verde Vita",
-   "slug": "palochki-dlya-shashlyka-400-mm-verde-vita-1302402"
+   "slug": "palochki-dlya-shashlyka-400-mm-verde-vita-1302402",
+   "imgSource": "yans"
   },
   {
    "id": "y108255",
@@ -51546,7 +52295,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Декоративная пика \"сердечко\", красная, 12 см (100 шт/уп)",
-   "slug": "dekorativnaya-pika-serdechko-krasnaya-12-sm-100-sht-up-1307905"
+   "slug": "dekorativnaya-pika-serdechko-krasnaya-12-sm-100-sht-up-1307905",
+   "imgSource": "yans"
   },
   {
    "id": "y108254",
@@ -51600,7 +52350,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Декоративные пики \"сердечко\", разноцветные 12см (100 шт/уп)",
-   "slug": "dekorativnye-piki-serdechko-raznotsvetnye-12-sm-100-sht-up-1307904"
+   "slug": "dekorativnye-piki-serdechko-raznotsvetnye-12-sm-100-sht-up-1307904",
+   "imgSource": "yans"
   },
   {
    "id": "y108260",
@@ -51654,7 +52405,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Декоративные пики \"кристалл квадратный\", красные и черные, 12 см (100 шт/уп)",
-   "slug": "dekorativnye-piki-kristall-kvadratnyy-krasnye-i-chernye-12-sm-100-sht-1307910"
+   "slug": "dekorativnye-piki-kristall-kvadratnyy-krasnye-i-chernye-12-sm-100-sht-1307910",
+   "imgSource": "yans"
   },
   {
    "id": "y108262",
@@ -51708,7 +52460,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Декоративная пика \"бусина\", полосатая, 12 см (100 шт/уп)",
-   "slug": "dekorativnaya-pika-busina-polosataya-12-sm-100-sht-up-1307912"
+   "slug": "dekorativnaya-pika-busina-polosataya-12-sm-100-sht-up-1307912",
+   "imgSource": "yans"
   },
   {
    "id": "y108265",
@@ -51762,7 +52515,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Декоративная пика \"узелок-сердечко\", черная, 12 см (100 шт/уп)",
-   "slug": "dekorativnaya-pika-uzelok-serdechko-chernaya-12-sm-100-sht-up-1307915"
+   "slug": "dekorativnaya-pika-uzelok-serdechko-chernaya-12-sm-100-sht-up-1307915",
+   "imgSource": "yans"
   },
   {
    "id": "y12780",
@@ -51818,7 +52572,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки бумажные, белые, d 6 мм, 197 мм",
-   "slug": "trubochki-bumazhnye-belye-d-6-mm-197-mm-13111"
+   "slug": "trubochki-bumazhnye-belye-d-6-mm-197-mm-13111",
+   "imgSource": "yans"
   },
   {
    "id": "y12781",
@@ -51874,7 +52629,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки бумажные, крафт, d 6 мм, 197 мм",
-   "slug": "trubochki-bumazhnye-kraft-d-6-mm-197-mm-13112"
+   "slug": "trubochki-bumazhnye-kraft-d-6-mm-197-mm-13112",
+   "imgSource": "yans"
   },
   {
    "id": "y105117",
@@ -51931,7 +52687,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки из сахарного тростника, 8мм, крафт Verde Vita",
-   "slug": "trubochki-iz-sakharnogo-trostnika-8-mm-kraft-verde-vita-13108"
+   "slug": "trubochki-iz-sakharnogo-trostnika-8-mm-kraft-verde-vita-13108",
+   "imgSource": "yans"
   },
   {
    "id": "y111238",
@@ -51984,7 +52741,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бамбуковая шпажка Verde Vita, 400 мм (50 шт/уп)",
-   "slug": "bambukovaya-shpazhka-verde-vita-400-mm-50-sht-up-1302406"
+   "slug": "bambukovaya-shpazhka-verde-vita-400-mm-50-sht-up-1302406",
+   "imgSource": "yans"
   },
   {
    "id": "y111235",
@@ -52037,7 +52795,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бамбуковая шпажка Verde Vita, 200 мм (100 шт/уп)",
-   "slug": "bambukovaya-shpazhka-verde-vita-200-mm-100-sht-up-1302207"
+   "slug": "bambukovaya-shpazhka-verde-vita-200-mm-100-sht-up-1302207",
+   "imgSource": "yans"
   },
   {
    "id": "y108263",
@@ -52091,7 +52850,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Декоративные пики \"кристалл круглый\", разноцветные, 12 см (100 шт/уп)",
-   "slug": "dekorativnye-piki-kristall-kruglyy-raznotsvetnye-12-sm-100-sht-up-1307913"
+   "slug": "dekorativnye-piki-kristall-kruglyy-raznotsvetnye-12-sm-100-sht-up-1307913",
+   "imgSource": "yans"
   },
   {
    "id": "y108256",
@@ -52145,7 +52905,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Декоративная пика \"бусина\", красная с черным покрытием, 12 см (100 шт/уп)",
-   "slug": "dekorativnaya-pika-busina-krasnaya-s-chernym-pokrytiem-12-sm-100-sht-1307906"
+   "slug": "dekorativnaya-pika-busina-krasnaya-s-chernym-pokrytiem-12-sm-100-sht-1307906",
+   "imgSource": "yans"
   },
   {
    "id": "y86728",
@@ -52201,7 +52962,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки без гофроизгиба, черные, в инд. пленке, d 5 мм, 240 мм, 500 шт/уп, Yan's",
-   "slug": "trubochki-bez-gofroizgiba-chernye-v-ind-plenke-d-5-mm-240-mm-500-sht-91303106"
+   "slug": "trubochki-bez-gofroizgiba-chernye-v-ind-plenke-d-5-mm-240-mm-500-sht-91303106",
+   "imgSource": "yans"
   },
   {
    "id": "y38167",
@@ -52255,7 +53017,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Сахар стик 5 г, стандартный, 1000 шт/уп",
-   "slug": "sakhar-stik-5-g-standartnyy-1000-sht-up-1303906"
+   "slug": "sakhar-stik-5-g-standartnyy-1000-sht-up-1303906",
+   "imgSource": "yans"
   },
   {
    "id": "y85511",
@@ -52311,7 +53074,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки без гофроизгиба, черные, в инд. упаковке, d 8 мм, длина 240 мм, 300 шт/уп, Yan's",
-   "slug": "trubochki-bez-gofroizgiba-chernye-v-ind-upakovke-d-8-mm-dlina-240-mm-91303506"
+   "slug": "trubochki-bez-gofroizgiba-chernye-v-ind-upakovke-d-8-mm-dlina-240-mm-91303506",
+   "imgSource": "yans"
   },
   {
    "id": "y89213",
@@ -52365,7 +53129,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Зубочистка в инд. бумажной упаковке, 1000 штук/уп",
-   "slug": "zubochistka-v-ind-bumazhnoy-upakovke-1000-shtuk-up-1302606"
+   "slug": "zubochistka-v-ind-bumazhnoy-upakovke-1000-shtuk-up-1302606",
+   "imgSource": "yans"
   },
   {
    "id": "y74053",
@@ -52424,7 +53189,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки без гофроизгиба, прозрачные, в инд. упаковке, d 8 мм, 230 мм",
-   "slug": "trubochki-bez-gofroizgiba-prozrachnye-v-ind-upakovke-d-8-mm-230-mm-1303811"
+   "slug": "trubochki-bez-gofroizgiba-prozrachnye-v-ind-upakovke-d-8-mm-230-mm-1303811",
+   "imgSource": "yans"
   },
   {
    "id": "y12806",
@@ -52477,7 +53243,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Шпажка бамбуковая \"Кольцо\", 100 мм, Verde Vita",
-   "slug": "shpazhka-bambukovaya-koltso-100-mm-verde-vita-1304566"
+   "slug": "shpazhka-bambukovaya-koltso-100-mm-verde-vita-1304566",
+   "imgSource": "yans"
   },
   {
    "id": "y46749",
@@ -52533,7 +53300,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Палочка для мороженого деревянная, 94 мм, ширина 16 мм",
-   "slug": "palochka-dlya-morozhenogo-derevyannaya-94-mm-shirina-16-mm-1307002"
+   "slug": "palochka-dlya-morozhenogo-derevyannaya-94-mm-shirina-16-mm-1307002",
+   "imgSource": "yans"
   },
   {
    "id": "y105118",
@@ -52591,7 +53359,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки из сахарного тростника в индивидуальной упаковке, 6мм, крафт Verde Vita",
-   "slug": "trubochki-iz-sakharnogo-trostnika-v-individualnoy-upakovke-6-mm-kraft-1310701"
+   "slug": "trubochki-iz-sakharnogo-trostnika-v-individualnoy-upakovke-6-mm-kraft-1310701",
+   "imgSource": "yans"
   },
   {
    "id": "y12815",
@@ -52646,7 +53415,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Шпажка бамбуковая \"Кольцо\", 60 мм, Verde Vita",
-   "slug": "shpazhka-bambukovaya-koltso-60-mm-verde-vita-1304507"
+   "slug": "shpazhka-bambukovaya-koltso-60-mm-verde-vita-1304507",
+   "imgSource": "yans"
   },
   {
    "id": "y74052",
@@ -52706,7 +53476,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки без гофроизгиба, черные, в инд. упаковке, d 8 мм, 230 мм",
-   "slug": "trubochki-bez-gofroizgiba-chernye-v-ind-upakovke-d-8-mm-230-mm-1303810"
+   "slug": "trubochki-bez-gofroizgiba-chernye-v-ind-upakovke-d-8-mm-230-mm-1303810",
+   "imgSource": "yans"
   },
   {
    "id": "y46750",
@@ -52761,7 +53532,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Палочка для мороженого деревянная, 114 мм, ширина 10, толщина 2 мм",
-   "slug": "palochka-dlya-morozhenogo-derevyannaya-114-mm-shirina-10-tolschina-2-1307003"
+   "slug": "palochka-dlya-morozhenogo-derevyannaya-114-mm-shirina-10-tolschina-2-1307003",
+   "imgSource": "yans"
   },
   {
    "id": "y28724",
@@ -52816,7 +53588,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки бумажные, белые, 140 мм",
-   "slug": "trubochki-bumazhnye-belye-140-mm-13124"
+   "slug": "trubochki-bumazhnye-belye-140-mm-13124",
+   "imgSource": "yans"
   },
   {
    "id": "y28722",
@@ -52871,7 +53644,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки бумажные GVS-22-BAR \"Черный\"",
-   "slug": "trubochki-bumazhnye-gvs-22-bar-chernyy-13123"
+   "slug": "trubochki-bumazhnye-gvs-22-bar-chernyy-13123",
+   "imgSource": "yans"
   },
   {
    "id": "y22518",
@@ -52926,7 +53700,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Шпажка бамбуковая \"Гольф\", 250 мм, Verde Vita",
-   "slug": "shpazhka-bambukovaya-golf-250-mm-verde-vita-1305105"
+   "slug": "shpazhka-bambukovaya-golf-250-mm-verde-vita-1305105",
+   "imgSource": "yans"
   },
   {
    "id": "y105292",
@@ -52984,7 +53759,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки без гофроизгиба, черные, d-5, 240мм Yan's",
-   "slug": "trubochki-bez-gofroizgiba-chernye-d-5-240-mm-yan-s-913031041"
+   "slug": "trubochki-bez-gofroizgiba-chernye-d-5-240-mm-yan-s-913031041",
+   "imgSource": "yans"
   },
   {
    "id": "y90611",
@@ -53041,7 +53817,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Палочки для суши без упаковки, круглые, 225 мм, Verde Vita",
-   "slug": "palochki-dlya-sushi-bez-upakovki-kruglye-225-mm-verde-vita-02-13021"
+   "slug": "palochki-dlya-sushi-bez-upakovki-kruglye-225-mm-verde-vita-02-13021",
+   "imgSource": "yans"
   },
   {
    "id": "y54056",
@@ -53097,7 +53874,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакеты для льда, 8 шт/уп, 192 кубика",
-   "slug": "pakety-dlya-lda-8-sht-up-192-kubika-7101401"
+   "slug": "pakety-dlya-lda-8-sht-up-192-kubika-7101401",
+   "imgSource": "yans"
   },
   {
    "id": "y64358",
@@ -53150,7 +53928,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Зубочистка в инд. полиэтиленовой упаковке, 1000 шт/уп",
-   "slug": "zubochistka-v-ind-polietilenovoy-upakovke-1000-sht-up-1302605"
+   "slug": "zubochistka-v-ind-polietilenovoy-upakovke-1000-sht-up-1302605",
+   "imgSource": "yans"
   },
   {
    "id": "y28700",
@@ -53203,7 +53982,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки бумажные GVS-22 \"Шварц\", в индивидуальной упаковке",
-   "slug": "trubochki-bumazhnye-gvs-22-shvarts-v-individualnoy-upakovke-13137"
+   "slug": "trubochki-bumazhnye-gvs-22-shvarts-v-individualnoy-upakovke-13137",
+   "imgSource": "yans"
   },
   {
    "id": "y28703",
@@ -53258,7 +54038,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки бумажные, белые, d 8 мм, 200 мм",
-   "slug": "trubochki-bumazhnye-belye-d-8-mm-200-mm-13135"
+   "slug": "trubochki-bumazhnye-belye-d-8-mm-200-mm-13135",
+   "imgSource": "yans"
   },
   {
    "id": "y28721",
@@ -53312,7 +54093,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки бумажные, желтые",
-   "slug": "trubochki-bumazhnye-zheltye-13130"
+   "slug": "trubochki-bumazhnye-zheltye-13130",
+   "imgSource": "yans"
   },
   {
    "id": "y28729",
@@ -53366,7 +54148,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Трубочки бумажные GVS-22-LRG \"Шварц\"",
-   "slug": "trubochki-bumazhnye-gvs-22-lrg-shvarts-13133"
+   "slug": "trubochki-bumazhnye-gvs-22-lrg-shvarts-13133",
+   "imgSource": "yans"
   },
   {
    "id": "y11593",
@@ -53420,7 +54203,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Сахар стик 5 г, стандартный, 1000 шт/уп, Yan`s",
-   "slug": "sakhar-stik-5-g-standartnyy-1000-sht-up-yan-s-1303901"
+   "slug": "sakhar-stik-5-g-standartnyy-1000-sht-up-yan-s-1303901",
+   "imgSource": "yans"
   },
   {
    "id": "y34587",
@@ -53473,7 +54257,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Шпажка бамбуковая \"Кольцо\", длина - 60 мм, VERDE VITA",
-   "slug": "shpazhka-bambukovaya-koltso-dlina-60-mm-verde-vita-1304577"
+   "slug": "shpazhka-bambukovaya-koltso-dlina-60-mm-verde-vita-1304577",
+   "imgSource": "yans"
   },
   {
    "id": "y15325",
@@ -53530,7 +54315,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Фольга в футляре с встроенным ножом, 45 см, 60 м, 18 мкм, Lamina",
-   "slug": "folga-v-futlyare-s-vstroennym-nozhom-45-sm-60-m-18-mkm-lamina-2800903"
+   "slug": "folga-v-futlyare-s-vstroennym-nozhom-45-sm-60-m-18-mkm-lamina-2800903",
+   "imgSource": "yans"
   },
   {
    "id": "y40035",
@@ -53587,7 +54373,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пленка пищевая, 45 см, 450 м, 10 мкм, Lamina",
-   "slug": "plenka-pischevaya-45-sm-450-m-10-mkm-lamina-2700703"
+   "slug": "plenka-pischevaya-45-sm-450-m-10-mkm-lamina-2700703",
+   "imgSource": "yans"
   },
   {
    "id": "y35374",
@@ -53645,7 +54432,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бумага для выпечки, 38 см, 50 м, Verde Vita",
-   "slug": "bumaga-dlya-vypechki-38-sm-50-m-verde-vita-7102122"
+   "slug": "bumaga-dlya-vypechki-38-sm-50-m-verde-vita-7102122",
+   "imgSource": "yans"
   },
   {
    "id": "y35648",
@@ -53705,7 +54493,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Фольга \"Универсальная\", 30 см, 80 м, 10 мкм, VerdeVita",
-   "slug": "folga-universalnaya-30-sm-80-m-10-mkm-verdevita-2800611"
+   "slug": "folga-universalnaya-30-sm-80-m-10-mkm-verdevita-2800611",
+   "imgSource": "yans"
   },
   {
    "id": "y12799",
@@ -53764,7 +54553,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бумага для выпечки в футляре с встроенным ножом, ширина 45 см, 75 м, Verde Vita",
-   "slug": "bumaga-dlya-vypechki-v-futlyare-s-vstroennym-nozhom-shirina-45-sm-75-7100405"
+   "slug": "bumaga-dlya-vypechki-v-futlyare-s-vstroennym-nozhom-shirina-45-sm-75-7100405",
+   "imgSource": "yans"
   },
   {
    "id": "y35649",
@@ -53824,7 +54614,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Фольга \"Универсальная\", 45 см, 80 м, 10 мкм, VerdeVita",
-   "slug": "folga-universalnaya-45-sm-80-m-10-mkm-verdevita-2800711"
+   "slug": "folga-universalnaya-45-sm-80-m-10-mkm-verdevita-2800711",
+   "imgSource": "yans"
   },
   {
    "id": "y63817",
@@ -53881,7 +54672,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пленка пищевая, 30 см, 180 м, 10 мкм, Lamina",
-   "slug": "plenka-pischevaya-30-sm-180-m-10-mkm-lamina-2703301"
+   "slug": "plenka-pischevaya-30-sm-180-m-10-mkm-lamina-2703301",
+   "imgSource": "yans"
   },
   {
    "id": "y45952",
@@ -53937,7 +54729,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пленка пищевая, 45 см, 900 м, 10 мкм, Lamina",
-   "slug": "plenka-pischevaya-45-sm-900-m-10-mkm-lamina-2701201"
+   "slug": "plenka-pischevaya-45-sm-900-m-10-mkm-lamina-2701201",
+   "imgSource": "yans"
   },
   {
    "id": "y88730",
@@ -53993,7 +54786,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бумага для выпечки 38см*25м VerdeVita",
-   "slug": "bumaga-dlya-vypechki-38-sm-25-m-verdevita-71021223"
+   "slug": "bumaga-dlya-vypechki-38-sm-25-m-verdevita-71021223",
+   "imgSource": "yans"
   },
   {
    "id": "y35384",
@@ -54051,7 +54845,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бумага для выпечки, 38 см, 100 м, Verde Vita",
-   "slug": "bumaga-dlya-vypechki-38-sm-100-m-verde-vita-7102133"
+   "slug": "bumaga-dlya-vypechki-38-sm-100-m-verde-vita-7102133",
+   "imgSource": "yans"
   },
   {
    "id": "y67040",
@@ -54108,7 +54903,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пленка пищевая, 45 см, 180 м, 9 мкм",
-   "slug": "plenka-pischevaya-45-sm-180-m-9-mkm-2703401"
+   "slug": "plenka-pischevaya-45-sm-180-m-9-mkm-2703401",
+   "imgSource": "yans"
   },
   {
    "id": "y8468",
@@ -54170,7 +54966,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Фольга в футляре с встроенным ножом, ширина 30 см, 55 м, 18 мкм",
-   "slug": "folga-v-futlyare-s-vstroennym-nozhom-shirina-30-sm-55-m-18-mkm-28010"
+   "slug": "folga-v-futlyare-s-vstroennym-nozhom-shirina-30-sm-55-m-18-mkm-28010",
+   "imgSource": "yans"
   },
   {
    "id": "y88731",
@@ -54227,7 +55024,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бумага для выпечки 38см*8м. VerdeVita",
-   "slug": "bumaga-dlya-vypechki-38-sm-8-m-verdevita-71021224"
+   "slug": "bumaga-dlya-vypechki-38-sm-8-m-verdevita-71021224",
+   "imgSource": "yans"
   },
   {
    "id": "y94097",
@@ -54282,7 +55080,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пленка пищевая, 45 см, 700 м, 10 мкм, Lamina",
-   "slug": "plenka-pischevaya-45-sm-700-m-10-mkm-lamina-270070401"
+   "slug": "plenka-pischevaya-45-sm-700-m-10-mkm-lamina-270070401",
+   "imgSource": "yans"
   },
   {
    "id": "y69049",
@@ -54338,7 +55137,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пленка пищевая, 30 см, 700 м, 8 мкм, Yan's",
-   "slug": "plenka-pischevaya-30-sm-700-m-8-mkm-yan-s-2700801"
+   "slug": "plenka-pischevaya-30-sm-700-m-8-mkm-yan-s-2700801",
+   "imgSource": "yans"
   },
   {
    "id": "y110409",
@@ -54393,7 +55193,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "ПВХ Пленка пищевая 450 мм*450м /10 мкм Eco Vita",
-   "slug": "pvkh-plenka-pischevaya-450-mm-450-m-10-mkm-eco-vita-2700709"
+   "slug": "pvkh-plenka-pischevaya-450-mm-450-m-10-mkm-eco-vita-2700709",
+   "imgSource": "yans"
   },
   {
    "id": "y18087",
@@ -54449,7 +55250,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пленка пищевая, 38 см, 700 м, 8 мкм, Lamina",
-   "slug": "plenka-pischevaya-38-sm-700-m-8-mkm-lamina-2701001"
+   "slug": "plenka-pischevaya-38-sm-700-m-8-mkm-lamina-2701001",
+   "imgSource": "yans"
   },
   {
    "id": "y55946",
@@ -54503,7 +55305,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Кондитерский мешок, размер L / 35 см, 100 шт/уп",
-   "slug": "konditerskiy-meshok-razmer-l-35-sm-100-sht-up-3502704"
+   "slug": "konditerskiy-meshok-razmer-l-35-sm-100-sht-up-3502704",
+   "imgSource": "yans"
   },
   {
    "id": "y19445",
@@ -54557,7 +55360,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Шпагат джутовый, 50 м, из 3 ниток",
-   "slug": "shpagat-dzhutovyy-50-m-iz-3-nitok-38012"
+   "slug": "shpagat-dzhutovyy-50-m-iz-3-nitok-38012",
+   "imgSource": "yans"
   },
   {
    "id": "y55944",
@@ -54611,7 +55415,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Кондитерский мешок, размер S / 25 см, 100 шт/уп",
-   "slug": "konditerskiy-meshok-razmer-s-25-sm-100-sht-up-3502702"
+   "slug": "konditerskiy-meshok-razmer-s-25-sm-100-sht-up-3502702",
+   "imgSource": "yans"
   },
   {
    "id": "y55945",
@@ -54665,7 +55470,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Кондитерский мешок, размер M / 30 см, 100 шт/уп",
-   "slug": "konditerskiy-meshok-razmer-m-30-sm-100-sht-up-3502703"
+   "slug": "konditerskiy-meshok-razmer-m-30-sm-100-sht-up-3502703",
+   "imgSource": "yans"
   },
   {
    "id": "y13840",
@@ -54723,7 +55529,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Упаковка для пирога с низкой крышкой, d 200 мм",
-   "slug": "upakovka-dlya-piroga-s-nizkoy-kryshkoy-d-200-mm-2200702"
+   "slug": "upakovka-dlya-piroga-s-nizkoy-kryshkoy-d-200-mm-2200702",
+   "imgSource": "yans"
   },
   {
    "id": "y10079",
@@ -54778,7 +55585,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пленка пищевая, 45 см, 180 м, 8 мкм",
-   "slug": "plenka-pischevaya-45-sm-180-m-8-mkm-2703405"
+   "slug": "plenka-pischevaya-45-sm-180-m-8-mkm-2703405",
+   "imgSource": "yans"
   },
   {
    "id": "y96270",
@@ -54832,7 +55640,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Кондитерский мешок, размер XXL / 55 см, 100 шт/уп",
-   "slug": "konditerskiy-meshok-razmer-xxl-55-sm-100-sht-up-art-3502707-3502707"
+   "slug": "konditerskiy-meshok-razmer-xxl-55-sm-100-sht-up-art-3502707-3502707",
+   "imgSource": "yans"
   },
   {
    "id": "y89215",
@@ -54892,7 +55701,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Фольга LAMINA в листах, 30см*27см, 500 листов, (12 микрон)",
-   "slug": "folga-lamina-v-listakh-30-sm-27-sm-500-listov-12-mikron-2800906"
+   "slug": "folga-lamina-v-listakh-30-sm-27-sm-500-listov-12-mikron-2800906",
+   "imgSource": "yans"
   },
   {
    "id": "y14538",
@@ -54947,7 +55757,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка без держателя, круглая, d 260 мм, высота 2,5 мм, белая, 10 шт/уп, \"Кондитер\"",
-   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-260-mm-vysota-2-5-mm-belaya-10-3527401"
+   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-260-mm-vysota-2-5-mm-belaya-10-3527401",
+   "imgSource": "yans"
   },
   {
    "id": "y61368",
@@ -55001,7 +55812,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка с ажурным краем, круглая, d 260 мм, белая, 250 шт/уп",
-   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-260-mm-belaya-250-sht-up-art-3525405"
+   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-260-mm-belaya-250-sht-up-art-3525405",
+   "imgSource": "yans"
   },
   {
    "id": "y37452",
@@ -55058,7 +55870,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бумага для выпечки в листах, силиконизированная, белая, 500 шт/уп, Verde Vita",
-   "slug": "bumaga-dlya-vypechki-v-listakh-silikonizirovannaya-belaya-500-sht-up-7102203"
+   "slug": "bumaga-dlya-vypechki-v-listakh-silikonizirovannaya-belaya-500-sht-up-7102203",
+   "imgSource": "yans"
   },
   {
    "id": "y41363",
@@ -55115,7 +55928,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бумага для выпечки в листах, силиконизированная, крафт, 500 шт/уп, Verde Vita",
-   "slug": "bumaga-dlya-vypechki-v-listakh-silikonizirovannaya-kraft-500-sht-up-7102204"
+   "slug": "bumaga-dlya-vypechki-v-listakh-silikonizirovannaya-kraft-500-sht-up-7102204",
+   "imgSource": "yans"
   },
   {
    "id": "y42289",
@@ -55174,7 +55988,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Дно для тортов, коричневое, d 235 мм",
-   "slug": "dno-dlya-tortov-korichnevoe-d-235-mm-2201403"
+   "slug": "dno-dlya-tortov-korichnevoe-d-235-mm-2201403",
+   "imgSource": "yans"
   },
   {
    "id": "y111091",
@@ -55228,7 +56043,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта, золотая лам. д-220мм",
-   "slug": "podlozhka-dlya-torta-zolotaya-lam-d-220-mm-35038"
+   "slug": "podlozhka-dlya-torta-zolotaya-lam-d-220-mm-35038",
+   "imgSource": "yans"
   },
   {
    "id": "y42291",
@@ -55287,7 +56103,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка для тортов, d 235",
-   "slug": "kryshka-dlya-tortov-d-235-2201503"
+   "slug": "kryshka-dlya-tortov-d-235-2201503",
+   "imgSource": "yans"
   },
   {
    "id": "y111093",
@@ -55341,7 +56158,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта, золотая лам. д-260мм, толщ. 0.8мм, 100 шт/уп",
-   "slug": "podlozhka-dlya-torta-zolotaya-lam-d-260-mm-tolsch-0-8-mm-100-sht-up-35040"
+   "slug": "podlozhka-dlya-torta-zolotaya-lam-d-260-mm-tolsch-0-8-mm-100-sht-up-35040",
+   "imgSource": "yans"
   },
   {
    "id": "y87795",
@@ -55397,7 +56215,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка для тортов, Т-195",
-   "slug": "kryshka-dlya-tortov-t-195-art-2200402-2200402"
+   "slug": "kryshka-dlya-tortov-t-195-art-2200402-2200402",
+   "imgSource": "yans"
   },
   {
    "id": "y87794",
@@ -55456,7 +56275,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Дно для тортов, коричневое, Т-195, d 232 мм",
-   "slug": "dno-dlya-tortov-korichnevoe-t-195-d-232-mm-2200302"
+   "slug": "dno-dlya-tortov-korichnevoe-t-195-d-232-mm-2200302",
+   "imgSource": "yans"
   },
   {
    "id": "y25171",
@@ -55511,7 +56331,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка с ажурным краем, круглая, d 240 мм, белая, 250 шт/уп",
-   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-240-mm-belaya-250-sht-up-art-3525301"
+   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-240-mm-belaya-250-sht-up-art-3525301",
+   "imgSource": "yans"
   },
   {
    "id": "y28447",
@@ -55564,7 +56385,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка с ажурным краем, круглая, d 220 мм, белая, 250 шт/уп, Deco",
-   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-220-mm-belaya-250-sht-up-deco-3525202"
+   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-220-mm-belaya-250-sht-up-deco-3525202",
+   "imgSource": "yans"
   },
   {
    "id": "y64359",
@@ -55621,7 +56443,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пленка пищевая, 30 см, 180 м, 8 мкм, Lamina",
-   "slug": "plenka-pischevaya-30-sm-180-m-8-mkm-lamina-2703307"
+   "slug": "plenka-pischevaya-30-sm-180-m-8-mkm-lamina-2703307",
+   "imgSource": "yans"
   },
   {
    "id": "y45963",
@@ -55677,7 +56500,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка с ажурным краем, круглая, d 240 мм, белая, 250 шт/уп",
-   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-240-mm-belaya-250-sht-up-art-3525302"
+   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-240-mm-belaya-250-sht-up-art-3525302",
+   "imgSource": "yans"
   },
   {
    "id": "y61365",
@@ -55733,7 +56557,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка с ажурным краем, круглая, d 110 мм, белая, 250 шт/уп, Deco",
-   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-110-mm-belaya-250-sht-up-deco-3524802"
+   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-110-mm-belaya-250-sht-up-deco-3524802",
+   "imgSource": "yans"
   },
   {
    "id": "y50664",
@@ -55790,7 +56615,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бумага для выпечки без силиконового покрытия, 38 см, 50 м, Verde Vita",
-   "slug": "bumaga-dlya-vypechki-bez-silikonovogo-pokrytiya-38-sm-50-m-verde-vita-71021222"
+   "slug": "bumaga-dlya-vypechki-bez-silikonovogo-pokrytiya-38-sm-50-m-verde-vita-71021222",
+   "imgSource": "yans"
   },
   {
    "id": "y111205",
@@ -55844,7 +56670,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Кондитерский мешок, размер XL / 45 см, 100 шт/уп",
-   "slug": "konditerskiy-meshok-razmer-xl-45-sm-100-sht-up-3502708"
+   "slug": "konditerskiy-meshok-razmer-xl-45-sm-100-sht-up-3502708",
+   "imgSource": "yans"
   },
   {
    "id": "y111096",
@@ -55898,7 +56725,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта усиленная, золотая лам. д-160мм, толщ. 2.4мм, 25 шт/уп",
-   "slug": "podlozhka-dlya-torta-usilennaya-zolotaya-lam-d-160-mm-tolsch-2-4-mm-35043"
+   "slug": "podlozhka-dlya-torta-usilennaya-zolotaya-lam-d-160-mm-tolsch-2-4-mm-35043",
+   "imgSource": "yans"
   },
   {
    "id": "y14541",
@@ -55953,7 +56781,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка без держателя, круглая, d 280 мм, высота 2,5 мм, белая, 10 шт/уп, \"Кондитер\"",
-   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-280-mm-vysota-2-5-mm-belaya-10-3527501"
+   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-280-mm-vysota-2-5-mm-belaya-10-3527501",
+   "imgSource": "yans"
   },
   {
    "id": "y45034",
@@ -56011,7 +56840,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бумага для выпечки в листах, 60*84 см, 10 кг",
-   "slug": "bumaga-dlya-vypechki-v-listakh-60x84-sm-10-kg-7102205"
+   "slug": "bumaga-dlya-vypechki-v-listakh-60x84-sm-10-kg-7102205",
+   "imgSource": "yans"
   },
   {
    "id": "y8533",
@@ -56066,7 +56896,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Лента декоративная, красная, 5 мм, 500 м",
-   "slug": "lenta-dekorativnaya-krasnaya-5-mm-500-m-38001"
+   "slug": "lenta-dekorativnaya-krasnaya-5-mm-500-m-38001",
+   "imgSource": "yans"
   },
   {
    "id": "y111097",
@@ -56120,7 +56951,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта усиленная, золотая лам. д-180мм, толщ. 2.4мм, 25 шт/уп",
-   "slug": "podlozhka-dlya-torta-usilennaya-zolotaya-lam-d-180-mm-tolsch-2-4-mm-35044"
+   "slug": "podlozhka-dlya-torta-usilennaya-zolotaya-lam-d-180-mm-tolsch-2-4-mm-35044",
+   "imgSource": "yans"
   },
   {
    "id": "y61370",
@@ -56176,7 +57008,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тарталетка бумажная, белая, d 35 мм, высота 20 мм, 1000 шт/уп",
-   "slug": "tartaletka-bumazhnaya-belaya-d-35-mm-vysota-20-mm-1000-sht-up-3530201"
+   "slug": "tartaletka-bumazhnaya-belaya-d-35-mm-vysota-20-mm-1000-sht-up-3530201",
+   "imgSource": "yans"
   },
   {
    "id": "y28446",
@@ -56231,7 +57064,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка с ажурным краем, круглая, d 360 мм, белая, 250 шт/уп, Deco",
-   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-360-mm-belaya-250-sht-up-deco-3525701"
+   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-360-mm-belaya-250-sht-up-deco-3525701",
+   "imgSource": "yans"
   },
   {
    "id": "y71814",
@@ -56291,7 +57125,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Форма алюминиевая Y80, круглая, 130 мл, Lamina",
-   "slug": "forma-alyuminievaya-y80-kruglaya-130-ml-lamina-2905601"
+   "slug": "forma-alyuminievaya-y80-kruglaya-130-ml-lamina-2905601",
+   "imgSource": "yans"
   },
   {
    "id": "y54119",
@@ -56346,7 +57181,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Кондитерский мешок в коробке, 46 см, прозрачный, Verde Vita",
-   "slug": "konditerskiy-meshok-v-korobke-46-sm-prozrachnyy-verde-vita-3502701"
+   "slug": "konditerskiy-meshok-v-korobke-46-sm-prozrachnyy-verde-vita-3502701",
+   "imgSource": "yans"
   },
   {
    "id": "y54120",
@@ -56400,7 +57236,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Кондитерский мешок в коробке, 53 см, прозрачный, Verde Vita",
-   "slug": "konditerskiy-meshok-v-korobke-53-sm-prozrachnyy-verde-vita-3502802"
+   "slug": "konditerskiy-meshok-v-korobke-53-sm-prozrachnyy-verde-vita-3502802",
+   "imgSource": "yans"
   },
   {
    "id": "y19433",
@@ -56454,7 +57291,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Лента декоративная, белая, 5 мм, 500 м",
-   "slug": "lenta-dekorativnaya-belaya-5-mm-500-m-38002"
+   "slug": "lenta-dekorativnaya-belaya-5-mm-500-m-38002",
+   "imgSource": "yans"
   },
   {
    "id": "y8565",
@@ -56509,7 +57347,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка без держателя, круглая, d 260 мм, толщина 2,5 мм, золотистая-крафт, 10 шт/уп",
-   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-260-mm-tolschina-2-5-mm-35274"
+   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-260-mm-tolschina-2-5-mm-35274",
+   "imgSource": "yans"
   },
   {
    "id": "y111077",
@@ -56563,7 +57402,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта, золотая лам. д-120мм, толщ. 0.8мм, 100 шт/уп",
-   "slug": "podlozhka-dlya-torta-zolotaya-lam-d-120-mm-tolsch-0-8-mm-100-sht-up-35033"
+   "slug": "podlozhka-dlya-torta-zolotaya-lam-d-120-mm-tolsch-0-8-mm-100-sht-up-35033",
+   "imgSource": "yans"
   },
   {
    "id": "y111079",
@@ -56618,7 +57458,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта, золотая лам. д-160мм, толщ. 0.8мм, 100 шт/уп",
-   "slug": "podlozhka-dlya-torta-zolotaya-lam-d-160-mm-tolsch-0-8-mm-100-sht-up-35035"
+   "slug": "podlozhka-dlya-torta-zolotaya-lam-d-160-mm-tolsch-0-8-mm-100-sht-up-35035",
+   "imgSource": "yans"
   },
   {
    "id": "y111081",
@@ -56672,7 +57513,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта, золотая лам. д-200мм, толщ. 0.8мм, 100 шт/уп",
-   "slug": "podlozhka-dlya-torta-zolotaya-lam-d-200-mm-tolsch-0-8-mm-100-sht-up-35037"
+   "slug": "podlozhka-dlya-torta-zolotaya-lam-d-200-mm-tolsch-0-8-mm-100-sht-up-35037",
+   "imgSource": "yans"
   },
   {
    "id": "y111092",
@@ -56726,7 +57568,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта, золотая лам. д-240мм, толщ. 0.8мм, 100 шт/уп",
-   "slug": "podlozhka-dlya-torta-zolotaya-lam-d-240-mm-tolsch-0-8-mm-100-sht-up-35039"
+   "slug": "podlozhka-dlya-torta-zolotaya-lam-d-240-mm-tolsch-0-8-mm-100-sht-up-35039",
+   "imgSource": "yans"
   },
   {
    "id": "y111094",
@@ -56780,7 +57623,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта, золотая лам. д-280мм, толщ. 0.8мм, 100 шт/уп",
-   "slug": "podlozhka-dlya-torta-zolotaya-lam-d-280-mm-tolsch-0-8-mm-100-sht-up-35041"
+   "slug": "podlozhka-dlya-torta-zolotaya-lam-d-280-mm-tolsch-0-8-mm-100-sht-up-35041",
+   "imgSource": "yans"
   },
   {
    "id": "y111100",
@@ -56834,7 +57678,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта усиленная, золотая лам. д-240мм, толщ. 2.4мм, 25 шт/уп",
-   "slug": "podlozhka-dlya-torta-usilennaya-zolotaya-lam-d-240-mm-tolsch-2-4-mm-35047"
+   "slug": "podlozhka-dlya-torta-usilennaya-zolotaya-lam-d-240-mm-tolsch-2-4-mm-35047",
+   "imgSource": "yans"
   },
   {
    "id": "y54026",
@@ -56895,7 +57740,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Упаковка для тортов EcoCake 1200, 150*100*85 мм",
-   "slug": "upakovka-dlya-tortov-ecocake-1200-150x100x85-mm-3302606"
+   "slug": "upakovka-dlya-tortov-ecocake-1200-150x100x85-mm-3302606",
+   "imgSource": "yans"
   },
   {
    "id": "y108600",
@@ -56950,7 +57796,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Т-265 дно для тортов и пирогов (2950 38.6.3)",
-   "slug": "t-265-dno-dlya-tortov-i-pirogov-2950-38-6-3-2202004"
+   "slug": "t-265-dno-dlya-tortov-i-pirogov-2950-38-6-3-2202004",
+   "imgSource": "yans"
   },
   {
    "id": "y108601",
@@ -57006,7 +57853,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Т-265 крышка для тортов и пирогов (2940 60.6.0)",
-   "slug": "t-265-kryshka-dlya-tortov-i-pirogov-2940-60-6-0-2202104"
+   "slug": "t-265-kryshka-dlya-tortov-i-pirogov-2940-60-6-0-2202104",
+   "imgSource": "yans"
   },
   {
    "id": "y109331",
@@ -57062,7 +57910,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка треугольная для контейнера под пирожное КТК  (+ дно 22063)",
-   "slug": "kryshka-treugolnaya-dlya-konteynera-pod-pirozhnoe-ktk-dno-22063-22064"
+   "slug": "kryshka-treugolnaya-dlya-konteynera-pod-pirozhnoe-ktk-dno-22063-22064",
+   "imgSource": "yans"
   },
   {
    "id": "y28442",
@@ -57117,7 +57966,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка с ажурным краем, круглая, d 140 мм, белая, 250 шт/уп, Deco",
-   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-140-mm-belaya-250-sht-up-deco-3525001"
+   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-140-mm-belaya-250-sht-up-deco-3525001",
+   "imgSource": "yans"
   },
   {
    "id": "y28444",
@@ -57172,7 +58022,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка с ажурным краем, круглая, d 260 мм, белая, 250 шт/уп, Deco",
-   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-260-mm-belaya-250-sht-up-deco-3525403"
+   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-260-mm-belaya-250-sht-up-deco-3525403",
+   "imgSource": "yans"
   },
   {
    "id": "y45964",
@@ -57226,7 +58077,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка с ажурным краем, круглая, d 260 мм, белая, 250 шт/уп",
-   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-260-mm-belaya-250-sht-up-art-3525404"
+   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-260-mm-belaya-250-sht-up-art-3525404",
+   "imgSource": "yans"
   },
   {
    "id": "y19434",
@@ -57280,7 +58132,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Лента декоративная, шампань, 5 мм, 500 м",
-   "slug": "lenta-dekorativnaya-shampan-5-mm-500-m-38003"
+   "slug": "lenta-dekorativnaya-shampan-5-mm-500-m-38003",
+   "imgSource": "yans"
   },
   {
    "id": "y19437",
@@ -57334,7 +58187,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Лента декоративная, розовая, 5 мм, 500 м",
-   "slug": "lenta-dekorativnaya-rozovaya-5-mm-500-m-38006"
+   "slug": "lenta-dekorativnaya-rozovaya-5-mm-500-m-38006",
+   "imgSource": "yans"
   },
   {
    "id": "y8566",
@@ -57389,7 +58243,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка без держателя, круглая, d 280 мм, толщина 2,5 мм, золотистая-крафт, 10 шт/уп",
-   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-280-mm-tolschina-2-5-mm-35275"
+   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-280-mm-tolschina-2-5-mm-35275",
+   "imgSource": "yans"
   },
   {
    "id": "y8567",
@@ -57444,7 +58299,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка без держателя, круглая, d 300 мм, толщина 2,5 мм, золотистая-крафт, 10 шт/уп",
-   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-300-mm-tolschina-2-5-mm-35276"
+   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-300-mm-tolschina-2-5-mm-35276",
+   "imgSource": "yans"
   },
   {
    "id": "y14540",
@@ -57498,7 +58354,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка без держателя, круглая, d 260 мм, высота 2,5 мм, черная, 10 шт/уп, \"Кондитер\"",
-   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-260-mm-vysota-2-5-mm-chernaya-10-3527402"
+   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-260-mm-vysota-2-5-mm-chernaya-10-3527402",
+   "imgSource": "yans"
   },
   {
    "id": "y14543",
@@ -57553,7 +58410,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка без держателя, круглая, d 280 мм, высота 2,5 мм, черная, 10 шт/уп, \"Кондитер\"",
-   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-280-mm-vysota-2-5-mm-chernaya-10-3527502"
+   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-280-mm-vysota-2-5-mm-chernaya-10-3527502",
+   "imgSource": "yans"
   },
   {
    "id": "y111080",
@@ -57608,7 +58466,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта, золотая лам. д-180мм, толщ. 0.8мм, 100 шт/уп",
-   "slug": "podlozhka-dlya-torta-zolotaya-lam-d-180-mm-tolsch-0-8-mm-100-sht-up-35036"
+   "slug": "podlozhka-dlya-torta-zolotaya-lam-d-180-mm-tolsch-0-8-mm-100-sht-up-35036",
+   "imgSource": "yans"
   },
   {
    "id": "y111102",
@@ -57662,7 +58521,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта усиленная, золотая лам. д-280мм, толщ. 2.4мм, 25 шт/уп",
-   "slug": "podlozhka-dlya-torta-usilennaya-zolotaya-lam-d-280-mm-tolsch-2-4-mm-35049"
+   "slug": "podlozhka-dlya-torta-usilennaya-zolotaya-lam-d-280-mm-tolsch-2-4-mm-35049",
+   "imgSource": "yans"
   },
   {
    "id": "y111108",
@@ -57716,7 +58576,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта с держателем, золотая лам. д-90мм, толщ. 0.8мм 100 шт/уп",
-   "slug": "podlozhka-dlya-torta-s-derzhatelem-zolotaya-lam-d-90-mm-tolsch-0-8-mm-35055"
+   "slug": "podlozhka-dlya-torta-s-derzhatelem-zolotaya-lam-d-90-mm-tolsch-0-8-mm-35055",
+   "imgSource": "yans"
   },
   {
    "id": "y27610",
@@ -57768,7 +58629,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "РУКАВ для запекания, 30 см*3 м, 12 мкм, с клипсами в комплекте, «ГОРНИЦА»",
-   "slug": "rukav-dlya-zapekaniya-30-sm-3-m-12-mkm-s-klipsami-v-komplekte-gornitsa-7100501"
+   "slug": "rukav-dlya-zapekaniya-30-sm-3-m-12-mkm-s-klipsami-v-komplekte-gornitsa-7100501",
+   "imgSource": "yans"
   },
   {
    "id": "y9782",
@@ -57822,7 +58684,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тарталетка бумажная, белая, d 50 мм, высота 30 мм, 1000 шт/уп",
-   "slug": "tartaletka-bumazhnaya-belaya-d-50-mm-vysota-30-mm-1000-sht-up-art-35311"
+   "slug": "tartaletka-bumazhnaya-belaya-d-50-mm-vysota-30-mm-1000-sht-up-art-35311",
+   "imgSource": "yans"
   },
   {
    "id": "y13836",
@@ -57878,7 +58741,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка для тортов, d 265",
-   "slug": "kryshka-dlya-tortov-d-265-2202102"
+   "slug": "kryshka-dlya-tortov-d-265-2202102",
+   "imgSource": "yans"
   },
   {
    "id": "y107418",
@@ -57938,7 +58802,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Т-235/2 крышка для пирогов (2148S 60.6.0)",
-   "slug": "t-235-2-kryshka-dlya-pirogov-2148s-60-6-0-2201504"
+   "slug": "t-235-2-kryshka-dlya-pirogov-2148s-60-6-0-2201504",
+   "imgSource": "yans"
   },
   {
    "id": "y109330",
@@ -57994,7 +58859,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Контейнер треугольный (дно) для пирожного КТД Ш, черный",
-   "slug": "konteyner-treugolnyy-dno-dlya-pirozhnogo-ktd-sh-chernyy-22063"
+   "slug": "konteyner-treugolnyy-dno-dlya-pirozhnogo-ktd-sh-chernyy-22063",
+   "imgSource": "yans"
   },
   {
    "id": "y109372",
@@ -58047,7 +58913,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Т-265 крышка для тортов (2942 80.1.0)",
-   "slug": "t-265-kryshka-dlya-tortov-2942-80-1-0-2202105"
+   "slug": "t-265-kryshka-dlya-tortov-2942-80-1-0-2202105",
+   "imgSource": "yans"
   },
   {
    "id": "y28445",
@@ -58100,7 +58967,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка с ажурным краем, круглая, d 300 мм, белая, 250 шт/уп, Deco",
-   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-300-mm-belaya-250-sht-up-deco-3525601"
+   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-300-mm-belaya-250-sht-up-deco-3525601",
+   "imgSource": "yans"
   },
   {
    "id": "y28450",
@@ -58157,7 +59025,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка с ажурным краем, прямоугольная, 200*300 мм, белая, 250 шт/уп, Deco",
-   "slug": "salfetka-s-azhurnym-kraem-pryamougolnaya-200x300-mm-belaya-250-sht-up-3525802"
+   "slug": "salfetka-s-azhurnym-kraem-pryamougolnaya-200x300-mm-belaya-250-sht-up-3525802",
+   "imgSource": "yans"
   },
   {
    "id": "y28451",
@@ -58214,7 +59083,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка с ажурным краем, прямоугольная, 250*350 мм, белая, 250 шт/уп, Deco",
-   "slug": "salfetka-s-azhurnym-kraem-pryamougolnaya-250x350-mm-belaya-250-sht-up-3525803"
+   "slug": "salfetka-s-azhurnym-kraem-pryamougolnaya-250x350-mm-belaya-250-sht-up-3525803",
+   "imgSource": "yans"
   },
   {
    "id": "y29024",
@@ -58269,7 +59139,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка с ажурным краем, круглая, d 280 мм, белая, 250 шт/уп, Deco",
-   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-280-mm-belaya-250-sht-up-deco-3525501"
+   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-280-mm-belaya-250-sht-up-deco-3525501",
+   "imgSource": "yans"
   },
   {
    "id": "y61369",
@@ -58323,7 +59194,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка с ажурным краем, круглая, d 300 мм, белая, 250 шт/уп",
-   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-300-mm-belaya-250-sht-up-3525604"
+   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-300-mm-belaya-250-sht-up-3525604",
+   "imgSource": "yans"
   },
   {
    "id": "y12826",
@@ -58380,7 +59252,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Форма алюминиевая, круглая 130 мл, d 85, Lamina",
-   "slug": "forma-alyuminievaya-kruglaya-130-ml-d-85-lamina-29056"
+   "slug": "forma-alyuminievaya-kruglaya-130-ml-d-85-lamina-29056",
+   "imgSource": "yans"
   },
   {
    "id": "y19435",
@@ -58434,7 +59307,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Лента декоративная, золото, 5 мм, 500 м",
-   "slug": "lenta-dekorativnaya-zoloto-5-mm-500-m-38004"
+   "slug": "lenta-dekorativnaya-zoloto-5-mm-500-m-38004",
+   "imgSource": "yans"
   },
   {
    "id": "y19436",
@@ -58488,7 +59362,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Лента декоративная, оранжевая, 5 мм, 500 м",
-   "slug": "lenta-dekorativnaya-oranzhevaya-5-mm-500-m-38005"
+   "slug": "lenta-dekorativnaya-oranzhevaya-5-mm-500-m-38005",
+   "imgSource": "yans"
   },
   {
    "id": "y19438",
@@ -58542,7 +59417,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Лента декоративная, салатовая, 5 мм, 500 м",
-   "slug": "lenta-dekorativnaya-salatovaya-5-mm-500-m-38007"
+   "slug": "lenta-dekorativnaya-salatovaya-5-mm-500-m-38007",
+   "imgSource": "yans"
   },
   {
    "id": "y19439",
@@ -58597,7 +59473,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Лента атласная, розовая, 12 мм, 25 м",
-   "slug": "lenta-atlasnaya-rozovaya-12-mm-25-m-38008"
+   "slug": "lenta-atlasnaya-rozovaya-12-mm-25-m-38008",
+   "imgSource": "yans"
   },
   {
    "id": "y19444",
@@ -58652,7 +59529,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Лента атласная, салатовая, 25 мм, 25 м",
-   "slug": "lenta-atlasnaya-salatovaya-25-mm-25-m-38011"
+   "slug": "lenta-atlasnaya-salatovaya-25-mm-25-m-38011",
+   "imgSource": "yans"
   },
   {
    "id": "y61355",
@@ -58707,7 +59585,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Лента атласная, белая, 25 мм, 25 м",
-   "slug": "lenta-atlasnaya-belaya-25-mm-25-m-38017"
+   "slug": "lenta-atlasnaya-belaya-25-mm-25-m-38017",
+   "imgSource": "yans"
   },
   {
    "id": "y61740",
@@ -58762,7 +59641,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Лента декоративная, синяя, ширина 5 мм, 500 м",
-   "slug": "lenta-dekorativnaya-sinyaya-shirina-5-mm-500-m-3800602"
+   "slug": "lenta-dekorativnaya-sinyaya-shirina-5-mm-500-m-3800602",
+   "imgSource": "yans"
   },
   {
    "id": "y95972",
@@ -58818,7 +59698,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "ПВХ Пленка пищевая 390мм./14 мкм, 3500 гр",
-   "slug": "pvkh-plenka-pischevaya-390-mm-14-mkm-3500-gr-2701101"
+   "slug": "pvkh-plenka-pischevaya-390-mm-14-mkm-3500-gr-2701101",
+   "imgSource": "yans"
   },
   {
    "id": "y111254",
@@ -58873,7 +59754,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "ПВХ Пленка пищевая в футляре с ножом 45см*300м, 10мкм",
-   "slug": "pvkh-plenka-pischevaya-v-futlyare-s-nozhom-45-sm-300-m-10-mkm-2703408"
+   "slug": "pvkh-plenka-pischevaya-v-futlyare-s-nozhom-45-sm-300-m-10-mkm-2703408",
+   "imgSource": "yans"
   },
   {
    "id": "y111274",
@@ -58927,7 +59809,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "ПВХ Пленка пищевая в футляре с ножом 30см*300м, 10мкм",
-   "slug": "pvkh-plenka-pischevaya-v-futlyare-s-nozhom-30-sm-300-m-10-mkm-2703308"
+   "slug": "pvkh-plenka-pischevaya-v-futlyare-s-nozhom-30-sm-300-m-10-mkm-2703308",
+   "imgSource": "yans"
   },
   {
    "id": "y8739",
@@ -58981,7 +59864,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка без держателя, круглая, d 300 мм, толщина 0,8 мм, золотистая, 100 шт/уп",
-   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-300-mm-tolschina-0-8-mm-35235"
+   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-300-mm-tolschina-0-8-mm-35235",
+   "imgSource": "yans"
   },
   {
    "id": "y14542",
@@ -59036,7 +59920,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка без держателя, круглая, d 300 мм, высота 2,5 мм, белая, 10 шт/уп, \"Кондитер\"",
-   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-300-mm-vysota-2-5-mm-belaya-10-3527601"
+   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-300-mm-vysota-2-5-mm-belaya-10-3527601",
+   "imgSource": "yans"
   },
   {
    "id": "y14544",
@@ -59091,7 +59976,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка без держателя, круглая, d 300 мм, высота 2,5 мм, черная, 10 шт/уп, \"Кондитер\"",
-   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-300-mm-vysota-2-5-mm-chernaya-10-3527602"
+   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-300-mm-vysota-2-5-mm-chernaya-10-3527602",
+   "imgSource": "yans"
   },
   {
    "id": "y18528",
@@ -59146,7 +60032,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка без держателя, круглая, d 220 мм, высота 2,5 мм, черная, 10 шт/уп, \"Кондитер\"",
-   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-220-mm-vysota-2-5-mm-chernaya-10-3527304"
+   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-220-mm-vysota-2-5-mm-chernaya-10-3527304",
+   "imgSource": "yans"
   },
   {
    "id": "y37905",
@@ -59202,7 +60089,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка без держателя, круглая, d 260 мм, высота 2,5 мм, коричневая, 10 шт/уп, \"Кондитер\"",
-   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-260-mm-vysota-2-5-mm-3527405"
+   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-260-mm-vysota-2-5-mm-3527405",
+   "imgSource": "yans"
   },
   {
    "id": "y37931",
@@ -59258,7 +60146,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка без держателя, круглая, d 280 мм, высота 2,5 мм, голубая, 10 шт/уп, \"Кондитер\"",
-   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-280-mm-vysota-2-5-mm-golubaya-10-3527504"
+   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-280-mm-vysota-2-5-mm-golubaya-10-3527504",
+   "imgSource": "yans"
   },
   {
    "id": "y37932",
@@ -59314,7 +60203,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка без держателя, круглая, d 280 мм, высота 2,5 мм, коричневая, 10 шт/уп, \"Кондитер\"",
-   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-280-mm-vysota-2-5-mm-3527505"
+   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-280-mm-vysota-2-5-mm-3527505",
+   "imgSource": "yans"
   },
   {
    "id": "y111078",
@@ -59369,7 +60259,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта, золотая лам. д-140мм, толщ. 0.8мм, 100 шт/уп",
-   "slug": "podlozhka-dlya-torta-zolotaya-lam-d-140-mm-tolsch-0-8-mm-100-sht-up-35034"
+   "slug": "podlozhka-dlya-torta-zolotaya-lam-d-140-mm-tolsch-0-8-mm-100-sht-up-35034",
+   "imgSource": "yans"
   },
   {
    "id": "y111095",
@@ -59423,7 +60314,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта, золотая лам. д-300мм, толщ. 0.8мм, 100 шт/уп",
-   "slug": "podlozhka-dlya-torta-zolotaya-lam-d-300-mm-tolsch-0-8-mm-100-sht-up-35042"
+   "slug": "podlozhka-dlya-torta-zolotaya-lam-d-300-mm-tolsch-0-8-mm-100-sht-up-35042",
+   "imgSource": "yans"
   },
   {
    "id": "y111098",
@@ -59477,7 +60369,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта усиленная, золотая лам. д-200мм, толщ. 2.4мм, 25 шт/уп",
-   "slug": "podlozhka-dlya-torta-usilennaya-zolotaya-lam-d-200-mm-tolsch-2-4-mm-35045"
+   "slug": "podlozhka-dlya-torta-usilennaya-zolotaya-lam-d-200-mm-tolsch-2-4-mm-35045",
+   "imgSource": "yans"
   },
   {
    "id": "y111099",
@@ -59531,7 +60424,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта усиленная, золотая лам. д-220мм",
-   "slug": "podlozhka-dlya-torta-usilennaya-zolotaya-lam-d-220-mm-35046"
+   "slug": "podlozhka-dlya-torta-usilennaya-zolotaya-lam-d-220-mm-35046",
+   "imgSource": "yans"
   },
   {
    "id": "y111101",
@@ -59585,7 +60479,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта усиленная, золотая лам. д-260мм, толщ. 2.4мм, 25 шт/уп",
-   "slug": "podlozhka-dlya-torta-usilennaya-zolotaya-lam-d-260-mm-tolsch-2-4-mm-35048"
+   "slug": "podlozhka-dlya-torta-usilennaya-zolotaya-lam-d-260-mm-tolsch-2-4-mm-35048",
+   "imgSource": "yans"
   },
   {
    "id": "y111104",
@@ -59639,7 +60534,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта усиленная, золотая лам. д-320мм, толщ. 2.4мм, 25 шт/уп",
-   "slug": "podlozhka-dlya-torta-usilennaya-zolotaya-lam-d-320-mm-tolsch-2-4-mm-35051"
+   "slug": "podlozhka-dlya-torta-usilennaya-zolotaya-lam-d-320-mm-tolsch-2-4-mm-35051",
+   "imgSource": "yans"
   },
   {
    "id": "y111105",
@@ -59693,7 +60589,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта усиленная, золотая лам. д-340мм, толщ. 2.4мм, 25 шт/уп",
-   "slug": "podlozhka-dlya-torta-usilennaya-zolotaya-lam-d-340-mm-tolsch-2-4-mm-35052"
+   "slug": "podlozhka-dlya-torta-usilennaya-zolotaya-lam-d-340-mm-tolsch-2-4-mm-35052",
+   "imgSource": "yans"
   },
   {
    "id": "y111107",
@@ -59747,7 +60644,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта с держателем, золотая лам. д-80мм, толщ. 0.8мм 100 шт/уп",
-   "slug": "podlozhka-dlya-torta-s-derzhatelem-zolotaya-lam-d-80-mm-tolsch-0-8-mm-35054"
+   "slug": "podlozhka-dlya-torta-s-derzhatelem-zolotaya-lam-d-80-mm-tolsch-0-8-mm-35054",
+   "imgSource": "yans"
   },
   {
    "id": "y111109",
@@ -59801,7 +60699,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта с держателем, золотая лам. д-100мм, толщ. 0.8мм 100 шт/уп",
-   "slug": "podlozhka-dlya-torta-s-derzhatelem-zolotaya-lam-d-100-mm-tolsch-0-8-35056"
+   "slug": "podlozhka-dlya-torta-s-derzhatelem-zolotaya-lam-d-100-mm-tolsch-0-8-35056",
+   "imgSource": "yans"
   },
   {
    "id": "y111110",
@@ -59856,7 +60755,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта с держателем, золотая лам. 40х130, толщ. 0.8мм 100 шт/уп",
-   "slug": "podlozhka-dlya-torta-s-derzhatelem-zolotaya-lam-40x130-tolsch-0-8-mm-35057"
+   "slug": "podlozhka-dlya-torta-s-derzhatelem-zolotaya-lam-40x130-tolsch-0-8-mm-35057",
+   "imgSource": "yans"
   },
   {
    "id": "y111111",
@@ -59912,7 +60812,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта с держателем, золотая лам. 20х98х48, толщ. 0.8мм 100 шт/уп",
-   "slug": "podlozhka-dlya-torta-s-derzhatelem-zolotaya-lam-20x98x48-tolsch-0-8-35058"
+   "slug": "podlozhka-dlya-torta-s-derzhatelem-zolotaya-lam-20x98x48-tolsch-0-8-35058",
+   "imgSource": "yans"
   },
   {
    "id": "y111112",
@@ -59968,7 +60869,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта с держателем, золотая лам. 75х75х20, толщ. 0.8мм 100 шт/уп",
-   "slug": "podlozhka-dlya-torta-s-derzhatelem-zolotaya-lam-75x75x20-tolsch-0-8-35059"
+   "slug": "podlozhka-dlya-torta-s-derzhatelem-zolotaya-lam-75x75x20-tolsch-0-8-35059",
+   "imgSource": "yans"
   },
   {
    "id": "y111113",
@@ -60024,7 +60926,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта шестиугольная с держателем, золотая лам. 105х88х16, толщ. 0.8мм 100 шт/уп",
-   "slug": "podlozhka-dlya-torta-shestiugolnaya-s-derzhatelem-zolotaya-lam-35060"
+   "slug": "podlozhka-dlya-torta-shestiugolnaya-s-derzhatelem-zolotaya-lam-35060",
+   "imgSource": "yans"
   },
   {
    "id": "y111114",
@@ -60080,7 +60983,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта треугольная с держателем, золотая лам. 125х80х20, толщ. 0.8мм 100 шт/уп",
-   "slug": "podlozhka-dlya-torta-treugolnaya-s-derzhatelem-zolotaya-lam-125x80x20-35061"
+   "slug": "podlozhka-dlya-torta-treugolnaya-s-derzhatelem-zolotaya-lam-125x80x20-35061",
+   "imgSource": "yans"
   },
   {
    "id": "y8783",
@@ -60135,7 +61039,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Форма для кексов и маффинов \"Маффин\", белая, d 50 мм, высота 40 мм, 100 шт/уп",
-   "slug": "forma-dlya-keksov-i-maffinov-maffin-belaya-d-50-mm-vysota-40-mm-100-35359"
+   "slug": "forma-dlya-keksov-i-maffinov-maffin-belaya-d-50-mm-vysota-40-mm-100-35359",
+   "imgSource": "yans"
   },
   {
    "id": "y27771",
@@ -60192,7 +61097,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Упаковка для тарталеток (10 шт)",
-   "slug": "upakovka-dlya-tartaletok-10-sht-2203409"
+   "slug": "upakovka-dlya-tartaletok-10-sht-2203409",
+   "imgSource": "yans"
   },
   {
    "id": "y27772",
@@ -60249,7 +61155,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Упаковка для тарталеток (3 шт)",
-   "slug": "upakovka-dlya-tartaletok-3-sht-2203410"
+   "slug": "upakovka-dlya-tartaletok-3-sht-2203410",
+   "imgSource": "yans"
   },
   {
    "id": "y61371",
@@ -60305,7 +61212,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тарталетка бумажная, белая, d 50 мм, высота 30 мм, 1000 шт/уп",
-   "slug": "tartaletka-bumazhnaya-belaya-d-50-mm-vysota-30-mm-1000-sht-up-art-3531101"
+   "slug": "tartaletka-bumazhnaya-belaya-d-50-mm-vysota-30-mm-1000-sht-up-art-3531101",
+   "imgSource": "yans"
   },
   {
    "id": "y8807",
@@ -60358,7 +61266,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка Т-170 для тортов (Новые технологии)",
-   "slug": "kryshka-t-170-dlya-tortov-novye-tekhnologii-22002"
+   "slug": "kryshka-t-170-dlya-tortov-novye-tekhnologii-22002",
+   "imgSource": "yans"
   },
   {
    "id": "y9513",
@@ -60413,7 +61322,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Дно КД-005, 169*151*20 мм, черное",
-   "slug": "dno-kd-005-169x151x20-mm-chernoe-22062"
+   "slug": "dno-kd-005-169x151x20-mm-chernoe-22062",
+   "imgSource": "yans"
   },
   {
    "id": "y25258",
@@ -60466,7 +61376,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Т-185 дно, упаковка для тортов",
-   "slug": "t-185-dno-upakovka-dlya-tortov-22003"
+   "slug": "t-185-dno-upakovka-dlya-tortov-22003",
+   "imgSource": "yans"
   },
   {
    "id": "y25259",
@@ -60519,7 +61430,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Т-185 крышка для тортов",
-   "slug": "t-185-kryshka-dlya-tortov-22004"
+   "slug": "t-185-kryshka-dlya-tortov-22004",
+   "imgSource": "yans"
   },
   {
    "id": "y37411",
@@ -60572,7 +61484,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка для тортов, Т-195",
-   "slug": "kryshka-dlya-tortov-t-195-art-2200401-2200401"
+   "slug": "kryshka-dlya-tortov-t-195-art-2200401-2200401",
+   "imgSource": "yans"
   },
   {
    "id": "y37412",
@@ -60625,7 +61538,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Дно для тортов, коричневое, Т-195, d 233 мм",
-   "slug": "dno-dlya-tortov-korichnevoe-t-195-d-233-mm-2200301"
+   "slug": "dno-dlya-tortov-korichnevoe-t-195-d-233-mm-2200301",
+   "imgSource": "yans"
   },
   {
    "id": "y95974",
@@ -60680,7 +61594,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Т-165 крышка для тортов, прозрачная",
-   "slug": "t-165-kryshka-dlya-tortov-prozrachnaya-2200403"
+   "slug": "t-165-kryshka-dlya-tortov-prozrachnaya-2200403",
+   "imgSource": "yans"
   },
   {
    "id": "y95976",
@@ -60736,7 +61651,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Т-165 дно для тортов, коричневое",
-   "slug": "t-165-dno-dlya-tortov-korichnevoe-2200303"
+   "slug": "t-165-dno-dlya-tortov-korichnevoe-2200303",
+   "imgSource": "yans"
   },
   {
    "id": "y106396",
@@ -60801,7 +61717,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Т-195 дно для тортов, квадратное, коричневое",
-   "slug": "t-195-dno-dlya-tortov-kvadratnoe-korichnevoe-2200305"
+   "slug": "t-195-dno-dlya-tortov-kvadratnoe-korichnevoe-2200305",
+   "imgSource": "yans"
   },
   {
    "id": "y106397",
@@ -60866,7 +61783,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Т-195 крышка для тортов, прозрачная",
-   "slug": "t-195-kryshka-dlya-tortov-prozrachnaya-2200405"
+   "slug": "t-195-kryshka-dlya-tortov-prozrachnaya-2200405",
+   "imgSource": "yans"
   },
   {
    "id": "y109332",
@@ -60922,7 +61840,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Дно для торта ПТД-1/2 240 Ш, черное",
-   "slug": "dno-dlya-torta-ptd-1-2-240-sh-chernoe-22070"
+   "slug": "dno-dlya-torta-ptd-1-2-240-sh-chernoe-22070",
+   "imgSource": "yans"
   },
   {
    "id": "y109333",
@@ -60978,7 +61897,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка для торта ПТК-1/2 (240 В)",
-   "slug": "kryshka-dlya-torta-ptk-1-2-240-v-22071"
+   "slug": "kryshka-dlya-torta-ptk-1-2-240-v-22071",
+   "imgSource": "yans"
   },
   {
    "id": "y109334",
@@ -61034,7 +61954,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка для торта ПТК-1/2 (240 ВР)",
-   "slug": "kryshka-dlya-torta-ptk-1-2-240-vr-2207101"
+   "slug": "kryshka-dlya-torta-ptk-1-2-240-vr-2207101",
+   "imgSource": "yans"
   },
   {
    "id": "y70439",
@@ -61093,7 +62014,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Фольга \"Особо прочная\", 44 см, 6 м, 14 мкм, Лига Пак",
-   "slug": "folga-osobo-prochnaya-44-sm-6-m-14-mkm-liga-pak-2801501"
+   "slug": "folga-osobo-prochnaya-44-sm-6-m-14-mkm-liga-pak-2801501",
+   "imgSource": "yans"
   },
   {
    "id": "y28441",
@@ -61148,7 +62070,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка с ажурным краем, круглая, d 100 мм, белая, 250 шт/уп, Deco",
-   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-100-mm-belaya-250-sht-up-deco-3524801"
+   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-100-mm-belaya-250-sht-up-deco-3524801",
+   "imgSource": "yans"
   },
   {
    "id": "y61367",
@@ -61204,7 +62127,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка с ажурным краем, круглая, d 240 мм, белая",
-   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-240-mm-belaya-3525303"
+   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-240-mm-belaya-3525303",
+   "imgSource": "yans"
   },
   {
    "id": "y19446",
@@ -61260,7 +62184,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Шпагат полипропиленовый некрученый, белый, 100 м",
-   "slug": "shpagat-polipropilenovyy-nekruchenyy-belyy-100-m-38013"
+   "slug": "shpagat-polipropilenovyy-nekruchenyy-belyy-100-m-38013",
+   "imgSource": "yans"
   },
   {
    "id": "y28443",
@@ -61315,7 +62240,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка с ажурным краем, круглая, d 200 мм, белая, 250 шт/уп, Deco",
-   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-200-mm-belaya-250-sht-up-deco-3525201"
+   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-200-mm-belaya-250-sht-up-deco-3525201",
+   "imgSource": "yans"
   },
   {
    "id": "y28453",
@@ -61372,7 +62298,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка с ажурным краем, прямоугольная, 300*400 мм, белая, 250 шт/уп, Deco",
-   "slug": "salfetka-s-azhurnym-kraem-pryamougolnaya-300x400-mm-belaya-250-sht-up-3525902"
+   "slug": "salfetka-s-azhurnym-kraem-pryamougolnaya-300x400-mm-belaya-250-sht-up-3525902",
+   "imgSource": "yans"
   },
   {
    "id": "y32913",
@@ -61427,7 +62354,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка с ажурным краем, круглая d 120 мм, белая, 250 шт/уп",
-   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-120-mm-belaya-250-sht-up-3524901"
+   "slug": "salfetka-s-azhurnym-kraem-kruglaya-d-120-mm-belaya-250-sht-up-3524901",
+   "imgSource": "yans"
   },
   {
    "id": "y64377",
@@ -61481,7 +62409,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Кондитерский мешок, размер XXL / 55 см, 100 шт/уп",
-   "slug": "konditerskiy-meshok-razmer-xxl-55-sm-100-sht-up-art-3502706-3502706"
+   "slug": "konditerskiy-meshok-razmer-xxl-55-sm-100-sht-up-art-3502706-3502706",
+   "imgSource": "yans"
   },
   {
    "id": "y19440",
@@ -61536,7 +62465,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Лента атласная, красная, 12 мм, 25 м",
-   "slug": "lenta-atlasnaya-krasnaya-12-mm-25-m-38009"
+   "slug": "lenta-atlasnaya-krasnaya-12-mm-25-m-38009",
+   "imgSource": "yans"
   },
   {
    "id": "y19447",
@@ -61592,7 +62522,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Шпагат полипропиленовый некрученый, красный, 100 м",
-   "slug": "shpagat-polipropilenovyy-nekruchenyy-krasnyy-100-m-38014"
+   "slug": "shpagat-polipropilenovyy-nekruchenyy-krasnyy-100-m-38014",
+   "imgSource": "yans"
   },
   {
    "id": "y19448",
@@ -61647,7 +62578,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Шпагат полипропиленовый крученый, разноцветный, 50 м",
-   "slug": "shpagat-polipropilenovyy-kruchenyy-raznotsvetnyy-50-m-38015"
+   "slug": "shpagat-polipropilenovyy-kruchenyy-raznotsvetnyy-50-m-38015",
+   "imgSource": "yans"
   },
   {
    "id": "y61354",
@@ -61702,7 +62634,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Лента атласная, красная, 25 мм, 25 м",
-   "slug": "lenta-atlasnaya-krasnaya-25-mm-25-m-38016"
+   "slug": "lenta-atlasnaya-krasnaya-25-mm-25-m-38016",
+   "imgSource": "yans"
   },
   {
    "id": "y8478",
@@ -61759,7 +62692,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка с держателем, прямоугольная, 90*55 мм, толщина 0,8 мм, золотистая, 100 шт/уп",
-   "slug": "podlozhka-s-derzhatelem-pryamougolnaya-90x55-mm-tolschina-0-8-mm-35011"
+   "slug": "podlozhka-s-derzhatelem-pryamougolnaya-90x55-mm-tolschina-0-8-mm-35011",
+   "imgSource": "yans"
   },
   {
    "id": "y8479",
@@ -61817,7 +62751,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка с держателем, прямоугольная, 130*40 мм, толщина 0,8 мм, золотистая, 100 шт/уп",
-   "slug": "podlozhka-s-derzhatelem-pryamougolnaya-130x40-mm-tolschina-0-8-mm-35012"
+   "slug": "podlozhka-s-derzhatelem-pryamougolnaya-130x40-mm-tolschina-0-8-mm-35012",
+   "imgSource": "yans"
   },
   {
    "id": "y8738",
@@ -61871,7 +62806,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка без держателя, круглая, d 280 мм, толщина 0,8 мм, золотистая, 100 шт/уп",
-   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-280-mm-tolschina-0-8-mm-35234"
+   "slug": "podlozhka-bez-derzhatelya-kruglaya-d-280-mm-tolschina-0-8-mm-35234",
+   "imgSource": "yans"
   },
   {
    "id": "y111103",
@@ -61925,7 +62861,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта усиленная, золотая лам. д-300мм, толщ. 2.4мм, 25 шт/уп",
-   "slug": "podlozhka-dlya-torta-usilennaya-zolotaya-lam-d-300-mm-tolsch-2-4-mm-35050"
+   "slug": "podlozhka-dlya-torta-usilennaya-zolotaya-lam-d-300-mm-tolsch-2-4-mm-35050",
+   "imgSource": "yans"
   },
   {
    "id": "y111106",
@@ -61979,7 +62916,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Подложка для торта усиленная, золотая лам. д-360мм, толщ. 2.4мм, 25 шт/уп",
-   "slug": "podlozhka-dlya-torta-usilennaya-zolotaya-lam-d-360-mm-tolsch-2-4-mm-35053"
+   "slug": "podlozhka-dlya-torta-usilennaya-zolotaya-lam-d-360-mm-tolsch-2-4-mm-35053",
+   "imgSource": "yans"
   },
   {
    "id": "y8782",
@@ -62033,7 +62971,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Форма для кексов и маффинов \"Тюльпан\", коричневая с золотым, d 50 мм, высота 80 мм, 1800 шт/уп",
-   "slug": "forma-dlya-keksov-i-maffinov-tyulpan-korichnevaya-s-zolotym-d-50-mm-35356"
+   "slug": "forma-dlya-keksov-i-maffinov-tyulpan-korichnevaya-s-zolotym-d-50-mm-35356",
+   "imgSource": "yans"
   },
   {
    "id": "y8784",
@@ -62088,7 +63027,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Форма для кексов и маффинов \"Маффин\", коричневая, d 50 мм, высота 40 мм, 100 шт/уп",
-   "slug": "forma-dlya-keksov-i-maffinov-maffin-korichnevaya-d-50-mm-vysota-40-mm-35360"
+   "slug": "forma-dlya-keksov-i-maffinov-maffin-korichnevaya-d-50-mm-vysota-40-mm-35360",
+   "imgSource": "yans"
   },
   {
    "id": "y13837",
@@ -62144,7 +63084,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Дно для тортов, белое, d 265 мм",
-   "slug": "dno-dlya-tortov-beloe-d-265-mm-2202002"
+   "slug": "dno-dlya-tortov-beloe-d-265-mm-2202002",
+   "imgSource": "yans"
   },
   {
    "id": "y109335",
@@ -62199,7 +63140,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Дно для тортов ТД-280 ШВ, черное",
-   "slug": "dno-dlya-tortov-td-280-shv-chernoe-22072"
+   "slug": "dno-dlya-tortov-td-280-shv-chernoe-22072",
+   "imgSource": "yans"
   },
   {
    "id": "y109336",
@@ -62253,7 +63195,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка для торта ТК-280 В",
-   "slug": "kryshka-dlya-torta-tk-280-v-22073"
+   "slug": "kryshka-dlya-torta-tk-280-v-22073",
+   "imgSource": "yans"
   },
   {
    "id": "y109337",
@@ -62308,7 +63251,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крышка для торта ТК-280 ВР",
-   "slug": "kryshka-dlya-torta-tk-280-vr-2207301"
+   "slug": "kryshka-dlya-torta-tk-280-vr-2207301",
+   "imgSource": "yans"
   },
   {
    "id": "y70436",
@@ -62367,7 +63311,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Фольга \"Стандартная\", ширина 29 см, 6 метров, 9 мкм, Лига Пак",
-   "slug": "folga-standartnaya-shirina-29-sm-6-metrov-9-mkm-liga-pak-28014"
+   "slug": "folga-standartnaya-shirina-29-sm-6-metrov-9-mkm-liga-pak-28014",
+   "imgSource": "yans"
   },
   {
    "id": "y70437",
@@ -62426,7 +63371,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Фольга \"Стандартная\", ширина 44 см, 6 метров, 9 мкм, Лига Пак",
-   "slug": "folga-standartnaya-shirina-44-sm-6-metrov-9-mkm-liga-pak-28015"
+   "slug": "folga-standartnaya-shirina-44-sm-6-metrov-9-mkm-liga-pak-28015",
+   "imgSource": "yans"
   },
   {
    "id": "y55206",
@@ -62485,7 +63431,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Мусорный пакет 160 л, 35 мкм, 80*105 см, Verde Vita",
-   "slug": "musornyy-paket-160-l-35-mkm-80x105-sm-verde-vita-6200404"
+   "slug": "musornyy-paket-160-l-35-mkm-80x105-sm-verde-vita-6200404",
+   "imgSource": "yans"
   },
   {
    "id": "y10121",
@@ -62543,7 +63490,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Мусорный пакет без этикетки, 60 л, 20 мкм, 60*80 см, 15 шт/уп",
-   "slug": "musornyy-paket-bez-etiketki-60-l-20-mkm-60x80-sm-15-sht-up-62008"
+   "slug": "musornyy-paket-bez-etiketki-60-l-20-mkm-60x80-sm-15-sht-up-62008",
+   "imgSource": "yans"
   },
   {
    "id": "y50639",
@@ -62599,7 +63547,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямым дном, крафт, 220*120*290 мм",
-   "slug": "paket-s-pryamym-dnom-kraft-220x120x290-mm-3302202"
+   "slug": "paket-s-pryamym-dnom-kraft-220x120x290-mm-3302202",
+   "imgSource": "yans"
   },
   {
    "id": "y7243",
@@ -62653,7 +63602,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет маечка без ручки, в рулоне, прозрачный, 400 шт/уп",
-   "slug": "paket-maechka-bez-ruchki-v-rulone-prozrachnyy-400-sht-up-61006"
+   "slug": "paket-maechka-bez-ruchki-v-rulone-prozrachnyy-400-sht-up-61006",
+   "imgSource": "yans"
   },
   {
    "id": "y10122",
@@ -62711,7 +63661,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Мусорный пакет без этикетки, 30 л, 20 мкм, 50*60 см, 20 шт/уп",
-   "slug": "musornyy-paket-bez-etiketki-30-l-20-mkm-50x60-sm-20-sht-up-62007"
+   "slug": "musornyy-paket-bez-etiketki-30-l-20-mkm-50x60-sm-20-sht-up-62007",
+   "imgSource": "yans"
   },
   {
    "id": "y10120",
@@ -62769,7 +63720,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Мусорный пакет без этикетки, 120 л, 25 мкм, 80*110 см, 10 шт/уп",
-   "slug": "musornyy-paket-bez-etiketki-120-l-25-mkm-80x110-sm-10-sht-up-62009"
+   "slug": "musornyy-paket-bez-etiketki-120-l-25-mkm-80x110-sm-10-sht-up-62009",
+   "imgSource": "yans"
   },
   {
    "id": "y55214",
@@ -62825,7 +63777,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Мусорный пакет 240 л, 40 мкм, 90*130 см, Verde Vita",
-   "slug": "musornyy-paket-240-l-40-mkm-90x130-sm-verde-vita-6200501"
+   "slug": "musornyy-paket-240-l-40-mkm-90x130-sm-verde-vita-6200501",
+   "imgSource": "yans"
   },
   {
    "id": "y55205",
@@ -62884,7 +63837,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Мусорный пакет 120 л, 35 мкм, 70*105 см, Verde Vita",
-   "slug": "musornyy-paket-120-l-35-mkm-70x105-sm-verde-vita-6200306"
+   "slug": "musornyy-paket-120-l-35-mkm-70x105-sm-verde-vita-6200306",
+   "imgSource": "yans"
   },
   {
    "id": "y50656",
@@ -62941,7 +63895,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с V дном, крафт, БУН, 140*60*250 мм",
-   "slug": "paket-s-v-dnom-kraft-bun-140x60x250-mm-3702003"
+   "slug": "paket-s-v-dnom-kraft-bun-140x60x250-mm-3702003",
+   "imgSource": "yans"
   },
   {
    "id": "y109338",
@@ -62998,7 +63953,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет крафт с плоскими ручками 240*140*280",
-   "slug": "paket-kraft-s-ploskimi-ruchkami-240x140x280-3303809"
+   "slug": "paket-kraft-s-ploskimi-ruchkami-240x140x280-3303809",
+   "imgSource": "yans"
   },
   {
    "id": "y8631",
@@ -63052,7 +64008,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Мусорный пакет прочный, 160 л, 40 мкм, Yan's",
-   "slug": "musornyy-paket-prochnyy-160-l-40-mkm-yan-s-6200401"
+   "slug": "musornyy-paket-prochnyy-160-l-40-mkm-yan-s-6200401",
+   "imgSource": "yans"
   },
   {
    "id": "y8568",
@@ -63107,7 +64064,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Мусорный пакет прочный, 120 л, 40 мкм, Yan's",
-   "slug": "musornyy-paket-prochnyy-120-l-40-mkm-yan-s-6200301"
+   "slug": "musornyy-paket-prochnyy-120-l-40-mkm-yan-s-6200301",
+   "imgSource": "yans"
   },
   {
    "id": "y50640",
@@ -63163,7 +64121,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с кручеными ручками, крафт, 260*150*350 мм",
-   "slug": "paket-s-kruchenymi-ruchkami-kraft-260x150x350-mm-art-3302317-3302317"
+   "slug": "paket-s-kruchenymi-ruchkami-kraft-260x150x350-mm-art-3302317-3302317",
+   "imgSource": "yans"
   },
   {
    "id": "y50646",
@@ -63219,7 +64178,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с кручеными ручками, крафт, 220*120*250 мм",
-   "slug": "paket-s-kruchenymi-ruchkami-kraft-220x120x250-mm-3700104"
+   "slug": "paket-s-kruchenymi-ruchkami-kraft-220x120x250-mm-3700104",
+   "imgSource": "yans"
   },
   {
    "id": "y50631",
@@ -63276,7 +64236,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямым дном, крафт, 120*80*250 мм",
-   "slug": "paket-s-pryamym-dnom-kraft-120x80x250-mm-3200401"
+   "slug": "paket-s-pryamym-dnom-kraft-120x80x250-mm-3200401",
+   "imgSource": "yans"
   },
   {
    "id": "y50632",
@@ -63332,7 +64293,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямым дном, крафт, 180*120*290 мм",
-   "slug": "paket-s-pryamym-dnom-kraft-180x120x290-mm-3200501"
+   "slug": "paket-s-pryamym-dnom-kraft-180x120x290-mm-3200501",
+   "imgSource": "yans"
   },
   {
    "id": "y54010",
@@ -63389,7 +64351,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет для фри с V дном, 110*50*150 мм, белый",
-   "slug": "paket-dlya-fri-s-v-dnom-110x50x150-mm-belyy-3703401"
+   "slug": "paket-dlya-fri-s-v-dnom-110x50x150-mm-belyy-3703401",
+   "imgSource": "yans"
   },
   {
    "id": "y83853",
@@ -63447,7 +64410,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с кручеными ручками, крафт, 320*200*370 мм",
-   "slug": "paket-s-kruchenymi-ruchkami-kraft-320x200x370-mm-3700209"
+   "slug": "paket-s-kruchenymi-ruchkami-kraft-320x200x370-mm-3700209",
+   "imgSource": "yans"
   },
   {
    "id": "y50655",
@@ -63504,7 +64468,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с V дном, крафт, БУН, 100*60*300 мм",
-   "slug": "paket-s-v-dnom-kraft-bun-100x60x300-mm-art-3701804-3701804"
+   "slug": "paket-s-v-dnom-kraft-bun-100x60x300-mm-art-3701804-3701804",
+   "imgSource": "yans"
   },
   {
    "id": "y50654",
@@ -63561,7 +64526,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с V дном, крафт, БУН, 90*40*205 мм",
-   "slug": "paket-s-v-dnom-kraft-bun-90x40x205-mm-3701704"
+   "slug": "paket-s-v-dnom-kraft-bun-90x40x205-mm-3701704",
+   "imgSource": "yans"
   },
   {
    "id": "y54008",
@@ -63618,7 +64584,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с плоским дном, крафт, 90*40*240 мм",
-   "slug": "paket-s-ploskim-dnom-kraft-90x40x240-mm-3703204"
+   "slug": "paket-s-ploskim-dnom-kraft-90x40x240-mm-3703204",
+   "imgSource": "yans"
   },
   {
    "id": "y75345",
@@ -63675,7 +64642,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет вакуумный 200*300 мм, прозрачный, 65 мкм",
-   "slug": "paket-vakuumnyy-200x300-mm-prozrachnyy-65-mkm-6300305"
+   "slug": "paket-vakuumnyy-200x300-mm-prozrachnyy-65-mkm-6300305",
+   "imgSource": "yans"
   },
   {
    "id": "y109343",
@@ -63732,7 +64700,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет крафт с плоскими ручками 320*200*370",
-   "slug": "paket-kraft-s-ploskimi-ruchkami-320x200x370-33023034"
+   "slug": "paket-kraft-s-ploskimi-ruchkami-320x200x370-33023034",
+   "imgSource": "yans"
   },
   {
    "id": "y110393",
@@ -63789,7 +64758,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет крафт V-дно БУН 200*100*300",
-   "slug": "paket-kraft-v-dno-bun-200x100x300-3702301"
+   "slug": "paket-kraft-v-dno-bun-200x100x300-3702301",
+   "imgSource": "yans"
   },
   {
    "id": "y50652",
@@ -63845,7 +64815,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямым дном, крафт, 260*150*340 мм",
-   "slug": "paket-s-pryamym-dnom-kraft-260x150x340-mm-3701002"
+   "slug": "paket-s-pryamym-dnom-kraft-260x150x340-mm-3701002",
+   "imgSource": "yans"
   },
   {
    "id": "y9754",
@@ -63901,7 +64872,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Мусорный пакет, 240 л, 60 мкм, 90*140 см, 10 шт/уп, Yan's",
-   "slug": "musornyy-paket-240-l-60-mkm-90x140-sm-10-sht-up-yan-s-62006"
+   "slug": "musornyy-paket-240-l-60-mkm-90x140-sm-10-sht-up-yan-s-62006",
+   "imgSource": "yans"
   },
   {
    "id": "y109341",
@@ -63958,7 +64930,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет белый с крученой ручкой 240*140*280",
-   "slug": "paket-belyy-s-kruchenoy-ruchkoy-240x140x280-3700403"
+   "slug": "paket-belyy-s-kruchenoy-ruchkoy-240x140x280-3700403",
+   "imgSource": "yans"
   },
   {
    "id": "y95970",
@@ -64014,7 +64987,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Маечка без ручки в руллоне, прозрачная ,25*35 см 200 шт. Cyclyc",
-   "slug": "maechka-bez-ruchki-v-rullone-prozrachnaya-25x35-sm-200-sht-cyclyc-6100614"
+   "slug": "maechka-bez-ruchki-v-rullone-prozrachnaya-25x35-sm-200-sht-cyclyc-6100614",
+   "imgSource": "yans"
   },
   {
    "id": "y10118",
@@ -64067,7 +65041,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет \"Спасибо за покупку\", 100 шт/уп",
-   "slug": "paket-spasibo-za-pokupku-100-sht-up-6101002"
+   "slug": "paket-spasibo-za-pokupku-100-sht-up-6101002",
+   "imgSource": "yans"
   },
   {
    "id": "y74672",
@@ -64124,7 +65099,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямым дном, крафт, 320*200*340 мм",
-   "slug": "paket-s-pryamym-dnom-kraft-320x200x340-mm-3701102"
+   "slug": "paket-s-pryamym-dnom-kraft-320x200x340-mm-3701102",
+   "imgSource": "yans"
   },
   {
    "id": "y109342",
@@ -64181,7 +65157,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет белый с крученой ручкой 260*150*350",
-   "slug": "paket-belyy-s-kruchenoy-ruchkoy-260x150x350-3700504"
+   "slug": "paket-belyy-s-kruchenoy-ruchkoy-260x150x350-3700504",
+   "imgSource": "yans"
   },
   {
    "id": "y84169",
@@ -64238,7 +65215,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет вакуумный 160*250 мм, прозрачный, 65 мкм, Lamina",
-   "slug": "paket-vakuumnyy-160x250-mm-prozrachnyy-65-mkm-lamina-6300604"
+   "slug": "paket-vakuumnyy-160x250-mm-prozrachnyy-65-mkm-lamina-6300604",
+   "imgSource": "yans"
   },
   {
    "id": "y109340",
@@ -64296,7 +65274,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет крафт с плоскими ручками, 280*150*320",
-   "slug": "paket-kraft-s-ploskimi-ruchkami-280x150x320-3302321"
+   "slug": "paket-kraft-s-ploskimi-ruchkami-280x150x320-3302321",
+   "imgSource": "yans"
   },
   {
    "id": "y50647",
@@ -64352,7 +65331,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с кручеными ручками, белый, 220*120*250 мм",
-   "slug": "paket-s-kruchenymi-ruchkami-belyy-220x120x250-mm-3700105"
+   "slug": "paket-s-kruchenymi-ruchkami-belyy-220x120x250-mm-3700105",
+   "imgSource": "yans"
   },
   {
    "id": "y84170",
@@ -64408,7 +65388,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет вакуумный 250*350 мм, прозрачный, 65 мкм, Lamina",
-   "slug": "paket-vakuumnyy-250x350-mm-prozrachnyy-65-mkm-lamina-6300704"
+   "slug": "paket-vakuumnyy-250x350-mm-prozrachnyy-65-mkm-lamina-6300704",
+   "imgSource": "yans"
   },
   {
    "id": "y75344",
@@ -64465,7 +65446,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет вакуумный 160*200 мм, прозрачный, 65 мкм, 200 шт/уп",
-   "slug": "paket-vakuumnyy-160x200-mm-prozrachnyy-65-mkm-200-sht-up-6300204"
+   "slug": "paket-vakuumnyy-160x200-mm-prozrachnyy-65-mkm-200-sht-up-6300204",
+   "imgSource": "yans"
   },
   {
    "id": "y84150",
@@ -64522,7 +65504,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет вакуумный 300*400 мм, прозрачный, 65 мкм, Lamina",
-   "slug": "paket-vakuumnyy-300x400-mm-prozrachnyy-65-mkm-lamina-6300404"
+   "slug": "paket-vakuumnyy-300x400-mm-prozrachnyy-65-mkm-lamina-6300404",
+   "imgSource": "yans"
   },
   {
    "id": "y107908",
@@ -64578,7 +65561,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет \"Рыбка\", 300*500 мм, 40пак/уп",
-   "slug": "paket-rybka-300x500-mm-40pak-up-610014"
+   "slug": "paket-rybka-300x500-mm-40pak-up-610014",
+   "imgSource": "yans"
   },
   {
    "id": "y109779",
@@ -64634,7 +65618,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет крафт бумажный 110*55*300",
-   "slug": "paket-kraft-bumazhnyy-110x55x300-3701809"
+   "slug": "paket-kraft-bumazhnyy-110x55x300-3701809",
+   "imgSource": "yans"
   },
   {
    "id": "y96440",
@@ -64688,7 +65673,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Маечка без ручки \"Календарь\", прозрачная ,25*35 см,100 шт. Cyclyc",
-   "slug": "maechka-bez-ruchki-kalendar-prozrachnaya-25x35-sm-100-sht-cyclyc-6100609"
+   "slug": "maechka-bez-ruchki-kalendar-prozrachnaya-25x35-sm-100-sht-cyclyc-6100609",
+   "imgSource": "yans"
   },
   {
    "id": "y109339",
@@ -64746,7 +65732,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет крафт с плоскими ручками 260*150*350",
-   "slug": "paket-kraft-s-ploskimi-ruchkami-260x150x350-3302320"
+   "slug": "paket-kraft-s-ploskimi-ruchkami-260x150x350-3302320",
+   "imgSource": "yans"
   },
   {
    "id": "y74671",
@@ -64803,7 +65790,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямыми ручками, крафт, 320*200*370 мм",
-   "slug": "paket-s-pryamymi-ruchkami-kraft-320x200x370-mm-art-33023033-33023033"
+   "slug": "paket-s-pryamymi-ruchkami-kraft-320x200x370-mm-art-33023033-33023033",
+   "imgSource": "yans"
   },
   {
    "id": "y84168",
@@ -64859,7 +65847,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет вакуумный 110*160 мм, прозрачный, 65 мкм, Lamina",
-   "slug": "paket-vakuumnyy-110x160-mm-prozrachnyy-65-mkm-lamina-6300105"
+   "slug": "paket-vakuumnyy-110x160-mm-prozrachnyy-65-mkm-lamina-6300105",
+   "imgSource": "yans"
   },
   {
    "id": "y8895",
@@ -64917,7 +65906,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Мусорный пакет особо прочный, 360 л, 130*160 см, 10 шт/уп",
-   "slug": "musornyy-paket-osobo-prochnyy-360-l-130x160-sm-10-sht-up-62013"
+   "slug": "musornyy-paket-osobo-prochnyy-360-l-130x160-sm-10-sht-up-62013",
+   "imgSource": "yans"
   },
   {
    "id": "y95971",
@@ -64973,7 +65963,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Маечка без ручки \"удобные\", прозрачная ,25*35 см,200 шт. Cyclyc",
-   "slug": "maechka-bez-ruchki-udobnye-prozrachnaya-25x35-sm-200-sht-cyclyc-6100613"
+   "slug": "maechka-bez-ruchki-udobnye-prozrachnaya-25x35-sm-200-sht-cyclyc-6100613",
+   "imgSource": "yans"
   },
   {
    "id": "y50648",
@@ -65029,7 +66020,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с кручеными ручками, белый, 240*140*280 мм",
-   "slug": "paket-s-kruchenymi-ruchkami-belyy-240x140x280-mm-art-3700402-3700402"
+   "slug": "paket-s-kruchenymi-ruchkami-belyy-240x140x280-mm-art-3700402-3700402",
+   "imgSource": "yans"
   },
   {
    "id": "y75356",
@@ -65087,7 +66079,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет прозрачный со скотч-клапаном, 20*20 см, 25 мкм",
-   "slug": "paket-prozrachnyy-so-skotch-klapanom-20x20-sm-25-mkm-65021"
+   "slug": "paket-prozrachnyy-so-skotch-klapanom-20x20-sm-25-mkm-65021",
+   "imgSource": "yans"
   },
   {
    "id": "y75352",
@@ -65145,7 +66138,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет прозрачный со скотч-клапаном, 16*25 см, 25 мкм",
-   "slug": "paket-prozrachnyy-so-skotch-klapanom-16x25-sm-25-mkm-65017"
+   "slug": "paket-prozrachnyy-so-skotch-klapanom-16x25-sm-25-mkm-65017",
+   "imgSource": "yans"
   },
   {
    "id": "y54123",
@@ -65201,7 +66195,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямым дном, белый, 260*150*340 мм",
-   "slug": "paket-s-pryamym-dnom-belyy-260x150x340-mm-art-3701003-3701003"
+   "slug": "paket-s-pryamym-dnom-belyy-260x150x340-mm-art-3701003-3701003",
+   "imgSource": "yans"
   },
   {
    "id": "y75350",
@@ -65259,7 +66254,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет прозрачный со скотч-клапаном, 12*37 см, 25 мкм",
-   "slug": "paket-prozrachnyy-so-skotch-klapanom-12x37-sm-25-mkm-65015"
+   "slug": "paket-prozrachnyy-so-skotch-klapanom-12x37-sm-25-mkm-65015",
+   "imgSource": "yans"
   },
   {
    "id": "y75311",
@@ -65316,7 +66312,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет бумажный дой-пак с замком зип-лок, 150*240 мм (45+45), с окном 140 мм,140 мкм, крафт",
-   "slug": "paket-bumazhnyy-doy-pak-s-zamkom-zip-lok-150x240-mm-45-45-s-oknom-140-37058"
+   "slug": "paket-bumazhnyy-doy-pak-s-zamkom-zip-lok-150x240-mm-45-45-s-oknom-140-37058",
+   "imgSource": "yans"
   },
   {
    "id": "y109753",
@@ -65372,7 +66369,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет белый с крученными ручками 350*150*450",
-   "slug": "paket-belyy-s-kruchennymi-ruchkami-350x150x450-3700309"
+   "slug": "paket-belyy-s-kruchennymi-ruchkami-350x150x450-3700309",
+   "imgSource": "yans"
   },
   {
    "id": "y75349",
@@ -65430,7 +66428,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет прозрачный со скотч-клапаном, 12*26 см, 25 мкм",
-   "slug": "paket-prozrachnyy-so-skotch-klapanom-12x26-sm-25-mkm-65014"
+   "slug": "paket-prozrachnyy-so-skotch-klapanom-12x26-sm-25-mkm-65014",
+   "imgSource": "yans"
   },
   {
    "id": "y75357",
@@ -65488,7 +66487,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет прозрачный со скотч-клапаном, 20*30 см, 25 мкм",
-   "slug": "paket-prozrachnyy-so-skotch-klapanom-20x30-sm-25-mkm-65022"
+   "slug": "paket-prozrachnyy-so-skotch-klapanom-20x30-sm-25-mkm-65022",
+   "imgSource": "yans"
   },
   {
    "id": "y75333",
@@ -65545,7 +66545,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет металлизированный дой-пак с замком зип-лок, 220*300 мм (50+50), 140 мкм, черный, матовый с окном",
-   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-220x300-mm-50-50-140-37082"
+   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-220x300-mm-50-50-140-37082",
+   "imgSource": "yans"
   },
   {
    "id": "y109752",
@@ -65601,7 +66602,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет белый с крученными ручками 220*120*250",
-   "slug": "paket-belyy-s-kruchennymi-ruchkami-220x120x250-3700108"
+   "slug": "paket-belyy-s-kruchennymi-ruchkami-220x120x250-3700108",
+   "imgSource": "yans"
   },
   {
    "id": "y84171",
@@ -65658,7 +66660,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет вакуумный 400*600 мм, прозрачный, 65 мкм, Lamina",
-   "slug": "paket-vakuumnyy-400x600-mm-prozrachnyy-65-mkm-lamina-6300502"
+   "slug": "paket-vakuumnyy-400x600-mm-prozrachnyy-65-mkm-lamina-6300502",
+   "imgSource": "yans"
   },
   {
    "id": "y75351",
@@ -65716,7 +66719,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет прозрачный со скотч-клапаном, 15*15 см, 25 мкм",
-   "slug": "paket-prozrachnyy-so-skotch-klapanom-15x15-sm-25-mkm-65016"
+   "slug": "paket-prozrachnyy-so-skotch-klapanom-15x15-sm-25-mkm-65016",
+   "imgSource": "yans"
   },
   {
    "id": "y82149",
@@ -65772,7 +66776,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямыми ручками, крафт, 260*150*350 мм, 70 гр/м",
-   "slug": "paket-s-pryamymi-ruchkami-kraft-260x150x350-mm-70-gr-m-33023023"
+   "slug": "paket-s-pryamymi-ruchkami-kraft-260x150x350-mm-70-gr-m-33023023",
+   "imgSource": "yans"
   },
   {
    "id": "y109751",
@@ -65828,7 +66833,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет белый с крученными ручками 320*200*370",
-   "slug": "paket-belyy-s-kruchennymi-ruchkami-320x200x370-3700211"
+   "slug": "paket-belyy-s-kruchennymi-ruchkami-320x200x370-3700211",
+   "imgSource": "yans"
   },
   {
    "id": "y75340",
@@ -65885,7 +66891,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет дой-пак с замком зип-лок, 220*300 мм (40+40), 140 мкм, белый с окном",
-   "slug": "paket-doy-pak-s-zamkom-zip-lok-220x300-mm-40-40-140-mkm-belyy-s-oknom-37089"
+   "slug": "paket-doy-pak-s-zamkom-zip-lok-220x300-mm-40-40-140-mkm-belyy-s-oknom-37089",
+   "imgSource": "yans"
   },
   {
    "id": "y54007",
@@ -65942,7 +66949,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с V дном, белый, ЭДП, 100*60*300 мм",
-   "slug": "paket-s-v-dnom-belyy-edp-100x60x300-mm-3701805"
+   "slug": "paket-s-v-dnom-belyy-edp-100x60x300-mm-3701805",
+   "imgSource": "yans"
   },
   {
    "id": "y85348",
@@ -66001,7 +67009,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Мусорный пакет, 240 л, 85*120",
-   "slug": "musornyy-paket-240-l-85x120-6200604"
+   "slug": "musornyy-paket-240-l-85x120-6200604",
+   "imgSource": "yans"
   },
   {
    "id": "y75347",
@@ -66068,7 +67077,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет прозрачный со скотч-клапаном, 10*15 см, 25 мкм",
-   "slug": "paket-prozrachnyy-so-skotch-klapanom-10x15-sm-25-mkm-65012"
+   "slug": "paket-prozrachnyy-so-skotch-klapanom-10x15-sm-25-mkm-65012",
+   "imgSource": "yans"
   },
   {
    "id": "y75296",
@@ -66125,7 +67135,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет бумажный дой-пак с замком зип-лок, 105*185 мм (35+35), с окном 70 мм,140 мкм, крафт",
-   "slug": "paket-bumazhnyy-doy-pak-s-zamkom-zip-lok-105x185-mm-35-35-s-oknom-70-37054"
+   "slug": "paket-bumazhnyy-doy-pak-s-zamkom-zip-lok-105x185-mm-35-35-s-oknom-70-37054",
+   "imgSource": "yans"
   },
   {
    "id": "y75313",
@@ -66182,7 +67193,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет бумажный дой-пак с замком зип-лок, 200*300 мм (45+45), с окном 70 мм,140 мкм, крафт",
-   "slug": "paket-bumazhnyy-doy-pak-s-zamkom-zip-lok-200x300-mm-45-45-s-oknom-70-37060"
+   "slug": "paket-bumazhnyy-doy-pak-s-zamkom-zip-lok-200x300-mm-45-45-s-oknom-70-37060",
+   "imgSource": "yans"
   },
   {
    "id": "y111242",
@@ -66239,7 +67251,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет крафт с V дном, 100*60*300 мм",
-   "slug": "paket-kraft-s-v-dnom-100x60x300-mm-3701810"
+   "slug": "paket-kraft-s-v-dnom-100x60x300-mm-3701810",
+   "imgSource": "yans"
   },
   {
    "id": "y75354",
@@ -66306,7 +67319,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет прозрачный со скотч-клапаном, 16*30 см, 25 мкм",
-   "slug": "paket-prozrachnyy-so-skotch-klapanom-16x30-sm-25-mkm-65019"
+   "slug": "paket-prozrachnyy-so-skotch-klapanom-16x30-sm-25-mkm-65019",
+   "imgSource": "yans"
   },
   {
    "id": "y75309",
@@ -66363,7 +67377,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет бумажный дой-пак с замком зип-лок, 135*225 мм (35+35), с окном 70 мм,140 мкм, крафт",
-   "slug": "paket-bumazhnyy-doy-pak-s-zamkom-zip-lok-135x225-mm-35-35-s-oknom-70-37056"
+   "slug": "paket-bumazhnyy-doy-pak-s-zamkom-zip-lok-135x225-mm-35-35-s-oknom-70-37056",
+   "imgSource": "yans"
   },
   {
    "id": "y75310",
@@ -66420,7 +67435,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет бумажный дой-пак с замком зип-лок, 135*225 мм (35+35), с окном 90 мм,140 мкм, крафт",
-   "slug": "paket-bumazhnyy-doy-pak-s-zamkom-zip-lok-135x225-mm-35-35-s-oknom-90-37057"
+   "slug": "paket-bumazhnyy-doy-pak-s-zamkom-zip-lok-135x225-mm-35-35-s-oknom-90-37057",
+   "imgSource": "yans"
   },
   {
    "id": "y75319",
@@ -66477,7 +67493,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет металлизированный дой-пак с замком зип-лок, 280*380 мм (45+45), 140 мкм белый, матовый",
-   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-280x380-mm-45-45-140-37067"
+   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-280x380-mm-45-45-140-37067",
+   "imgSource": "yans"
   },
   {
    "id": "y75324",
@@ -66534,7 +67551,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет металлизированный дой-пак с замком зип-лок, 210*330 мм (40+40), 140 мкм, прозрачный",
-   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-210x330-mm-40-40-140-37072"
+   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-210x330-mm-40-40-140-37072",
+   "imgSource": "yans"
   },
   {
    "id": "y75328",
@@ -66591,7 +67609,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет металлизированный дой-пак с замком зип-лок, 135*225 мм (40+40), 140 мкм, черный, матовый",
-   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-135x225-mm-40-40-140-37076"
+   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-135x225-mm-40-40-140-37076",
+   "imgSource": "yans"
   },
   {
    "id": "y85377",
@@ -66647,7 +67666,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет метализированный дой-пак с замком зип-лок, 170*265 мм (45+45), 140 мкм, черный, матовый с окном",
-   "slug": "paket-metalizirovannyy-doy-pak-s-zamkom-zip-lok-170x265-mm-45-45-140-3706501"
+   "slug": "paket-metalizirovannyy-doy-pak-s-zamkom-zip-lok-170x265-mm-45-45-140-3706501",
+   "imgSource": "yans"
   },
   {
    "id": "y11467",
@@ -66703,7 +67723,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямым дном, белый, 260*150*340 мм",
-   "slug": "paket-s-pryamym-dnom-belyy-260x150x340-mm-art-3701001-3701001"
+   "slug": "paket-s-pryamym-dnom-belyy-260x150x340-mm-art-3701001-3701001",
+   "imgSource": "yans"
   },
   {
    "id": "y75348",
@@ -66761,7 +67782,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет прозрачный со скотч-клапаном, 10*20 см, 25 мкм",
-   "slug": "paket-prozrachnyy-so-skotch-klapanom-10x20-sm-25-mkm-65013"
+   "slug": "paket-prozrachnyy-so-skotch-klapanom-10x20-sm-25-mkm-65013",
+   "imgSource": "yans"
   },
   {
    "id": "y75355",
@@ -66819,7 +67841,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет прозрачный со скотч-клапаном, 20*40 см, 25 мкм",
-   "slug": "paket-prozrachnyy-so-skotch-klapanom-20x40-sm-25-mkm-65020"
+   "slug": "paket-prozrachnyy-so-skotch-klapanom-20x40-sm-25-mkm-65020",
+   "imgSource": "yans"
   },
   {
    "id": "y75326",
@@ -66876,7 +67899,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет металлизированный дой-пак с замком зип-лок, 105*150 мм (35+35), 140 мкм, черный, матовый",
-   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-105x150-mm-35-35-140-37074"
+   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-105x150-mm-35-35-140-37074",
+   "imgSource": "yans"
   },
   {
    "id": "y75327",
@@ -66933,7 +67957,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет металлизированный дой-пак с замком зип-лок, 105*195 мм (35+35), 140 мкм, черный, матовый",
-   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-105x195-mm-35-35-140-37075"
+   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-105x195-mm-35-35-140-37075",
+   "imgSource": "yans"
   },
   {
    "id": "y5412",
@@ -66991,7 +68016,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет без ручки B, крафт, 290*180*120 мм",
-   "slug": "paket-bez-ruchki-b-kraft-290x180x120-mm-32005"
+   "slug": "paket-bez-ruchki-b-kraft-290x180x120-mm-32005",
+   "imgSource": "yans"
   },
   {
    "id": "y8487",
@@ -67044,7 +68070,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гриппер (пакет с замком) 120*170 мм",
-   "slug": "gripper-paket-s-zamkom-120x170-mm-64006"
+   "slug": "gripper-paket-s-zamkom-120x170-mm-64006",
+   "imgSource": "yans"
   },
   {
    "id": "y75353",
@@ -67102,7 +68129,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет прозрачный со скотч-клапаном, 16*20 см, 25 мкм",
-   "slug": "paket-prozrachnyy-so-skotch-klapanom-16x20-sm-25-mkm-65018"
+   "slug": "paket-prozrachnyy-so-skotch-klapanom-16x20-sm-25-mkm-65018",
+   "imgSource": "yans"
   },
   {
    "id": "y75312",
@@ -67159,7 +68187,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет бумажный дой-пак с замком зип-лок, 200*260 мм (45+45), с окном 40 мм,140 мкм, крафт",
-   "slug": "paket-bumazhnyy-doy-pak-s-zamkom-zip-lok-200x260-mm-45-45-s-oknom-40-37059"
+   "slug": "paket-bumazhnyy-doy-pak-s-zamkom-zip-lok-200x260-mm-45-45-s-oknom-40-37059",
+   "imgSource": "yans"
   },
   {
    "id": "y75314",
@@ -67216,7 +68245,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет металлизированный дой-пак с замком зип-лок, 160*250 мм (40+40), 140 мкм, крафт",
-   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-160x250-mm-40-40-140-37062"
+   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-160x250-mm-40-40-140-37062",
+   "imgSource": "yans"
   },
   {
    "id": "y75320",
@@ -67273,7 +68303,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет металлизированный дой-пак с замком зип-лок, 105*150 мм (35+35), 140 мкм, прозрачный",
-   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-105x150-mm-35-35-140-37068"
+   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-105x150-mm-35-35-140-37068",
+   "imgSource": "yans"
   },
   {
    "id": "y75321",
@@ -67330,7 +68361,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет металлизированный дой-пак с замком зип-лок, 105*215 мм (35+35), 140 мкм, прозрачный",
-   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-105x215-mm-35-35-140-37069"
+   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-105x215-mm-35-35-140-37069",
+   "imgSource": "yans"
   },
   {
    "id": "y75323",
@@ -67387,7 +68419,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет металлизированный дой-пак с замком зип-лок, 140*210 мм (40+40), 140 мкм, прозрачный",
-   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-140x210-mm-40-40-140-37071"
+   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-140x210-mm-40-40-140-37071",
+   "imgSource": "yans"
   },
   {
    "id": "y75330",
@@ -67444,7 +68477,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет металлизированный дой-пак с замком зип-лок, 200*300 мм (45+45), 140 мкм, черный, матовый",
-   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-200x300-mm-45-45-140-37078"
+   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-200x300-mm-45-45-140-37078",
+   "imgSource": "yans"
   },
   {
    "id": "y11360",
@@ -67496,7 +68530,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Мешок для мусора 60л, зеленые",
-   "slug": "meshok-dlya-musora-60-l-zelenye-62021"
+   "slug": "meshok-dlya-musora-60-l-zelenye-62021",
+   "imgSource": "yans"
   },
   {
    "id": "y75358",
@@ -67554,7 +68589,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет прозрачный со скотч-клапаном, 25*40 см, 25 мкм",
-   "slug": "paket-prozrachnyy-so-skotch-klapanom-25x40-sm-25-mkm-65023"
+   "slug": "paket-prozrachnyy-so-skotch-klapanom-25x40-sm-25-mkm-65023",
+   "imgSource": "yans"
   },
   {
    "id": "y75295",
@@ -67611,7 +68647,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет бумажный дой-пак с замком зип-лок, 160*250 мм (40+40), 140 мкм, крафт",
-   "slug": "paket-bumazhnyy-doy-pak-s-zamkom-zip-lok-160x250-mm-40-40-140-mkm-37052"
+   "slug": "paket-bumazhnyy-doy-pak-s-zamkom-zip-lok-160x250-mm-40-40-140-mkm-37052",
+   "imgSource": "yans"
   },
   {
    "id": "y75301",
@@ -67668,7 +68705,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет бумажный дой-пак с замком зип-лок, 120*185 мм (30+30), с окном 100 мм,140 мкм, крафт",
-   "slug": "paket-bumazhnyy-doy-pak-s-zamkom-zip-lok-120x185-mm-30-30-s-oknom-100-37055"
+   "slug": "paket-bumazhnyy-doy-pak-s-zamkom-zip-lok-120x185-mm-30-30-s-oknom-100-37055",
+   "imgSource": "yans"
   },
   {
    "id": "y75315",
@@ -67725,7 +68763,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет металлизированный дой-пак с замком зип-лок, 105*190 мм (35+35), 140 мкм белый, матовый",
-   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-105x190-mm-35-35-140-37063"
+   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-105x190-mm-35-35-140-37063",
+   "imgSource": "yans"
   },
   {
    "id": "y75316",
@@ -67782,7 +68821,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет металлизированный дой-пак с замком зип-лок, 135*225 мм (45+45), 140 мкм белый, матовый",
-   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-135x225-mm-45-45-140-37064"
+   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-135x225-mm-45-45-140-37064",
+   "imgSource": "yans"
   },
   {
    "id": "y75317",
@@ -67839,7 +68879,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет металлизированый дой-пак с замком зип-лок, 170*260 мм (45+45), 140 мкм белый, матовый",
-   "slug": "paket-metallizirovanyy-doy-pak-s-zamkom-zip-lok-170x260-mm-45-45-140-37065"
+   "slug": "paket-metallizirovanyy-doy-pak-s-zamkom-zip-lok-170x260-mm-45-45-140-37065",
+   "imgSource": "yans"
   },
   {
    "id": "y75318",
@@ -67896,7 +68937,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет металлизированный дой-пак с замком зип-лок, 200*300 мм (45+45), 140 мкм белый, матовый",
-   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-200x300-mm-45-45-140-37066"
+   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-200x300-mm-45-45-140-37066",
+   "imgSource": "yans"
   },
   {
    "id": "y75322",
@@ -67953,7 +68995,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет металлизированный дой-пак с замком зип-лок, 130*130 мм (35+35), 140 мкм, прозрачный",
-   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-130x130-mm-35-35-140-37070"
+   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-130x130-mm-35-35-140-37070",
+   "imgSource": "yans"
   },
   {
    "id": "y75329",
@@ -68010,7 +69053,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет металлизированный дой-пак с замком зип-лок, 160*250 мм (45+45), 140 мкм, черный, матовый",
-   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-160x250-mm-45-45-140-37077"
+   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-160x250-mm-45-45-140-37077",
+   "imgSource": "yans"
   },
   {
    "id": "y75331",
@@ -68065,7 +69109,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет металлизированный дой-пак с замком зип-лок, 105*190 мм (35+35), 140 мкм, черный, матовый с окном",
-   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-105x190-mm-35-35-140-37080"
+   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-105x190-mm-35-35-140-37080",
+   "imgSource": "yans"
   },
   {
    "id": "y75332",
@@ -68122,7 +69167,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет металлизированный дой-пак с замком зип-лок, 135*225 мм (40+40), 140 мкм, черный, матовый с окном",
-   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-135x225-mm-40-40-140-37081"
+   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-135x225-mm-40-40-140-37081",
+   "imgSource": "yans"
   },
   {
    "id": "y75334",
@@ -68180,7 +69226,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет металлизированный дой-пак с замком зип-лок,105*150 мм (40+40), 140 мкм",
-   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-105x150-mm-40-40-140-37083"
+   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-105x150-mm-40-40-140-37083",
+   "imgSource": "yans"
   },
   {
    "id": "y75335",
@@ -68237,7 +69284,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет металлизированный дой-пак с замком зип-лок,135*225 мм (40+40), 140 мкм",
-   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-135x225-mm-40-40-140-37084"
+   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-135x225-mm-40-40-140-37084",
+   "imgSource": "yans"
   },
   {
    "id": "y75336",
@@ -68294,7 +69342,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет метализированный дой-пак с замком зип-лок, 170*265 мм (45+45), 140 мкм",
-   "slug": "paket-metalizirovannyy-doy-pak-s-zamkom-zip-lok-170x265-mm-45-45-140-37085"
+   "slug": "paket-metalizirovannyy-doy-pak-s-zamkom-zip-lok-170x265-mm-45-45-140-37085",
+   "imgSource": "yans"
   },
   {
    "id": "y75337",
@@ -68351,7 +69400,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет металлизированный дой-пак с замком зип-лок, 210*330 мм (40+40), 140 мкм",
-   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-210x330-mm-40-40-140-37086"
+   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-210x330-mm-40-40-140-37086",
+   "imgSource": "yans"
   },
   {
    "id": "y75338",
@@ -68408,7 +69458,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет дой-пак с замком зип-лок, 105*190 мм (40+40), 140 мкм, белый с окном",
-   "slug": "paket-doy-pak-s-zamkom-zip-lok-105x190-mm-40-40-140-mkm-belyy-s-oknom-37087"
+   "slug": "paket-doy-pak-s-zamkom-zip-lok-105x190-mm-40-40-140-mkm-belyy-s-oknom-37087",
+   "imgSource": "yans"
   },
   {
    "id": "y75339",
@@ -68465,7 +69516,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет дой-пак с замком зип-лок, 135*225 мм (40+40), 140 мкм, белый с окном",
-   "slug": "paket-doy-pak-s-zamkom-zip-lok-135x225-mm-40-40-140-mkm-belyy-s-oknom-37088"
+   "slug": "paket-doy-pak-s-zamkom-zip-lok-135x225-mm-40-40-140-mkm-belyy-s-oknom-37088",
+   "imgSource": "yans"
   },
   {
    "id": "y50992",
@@ -68521,7 +69573,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с кручеными ручками, крафт, 240*140*280 мм",
-   "slug": "paket-s-kruchenymi-ruchkami-kraft-240x140x280-mm-3302398"
+   "slug": "paket-s-kruchenymi-ruchkami-kraft-240x140x280-mm-3302398",
+   "imgSource": "yans"
   },
   {
    "id": "y8899",
@@ -68577,7 +69630,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет маечка с ручкой, матовый, 100 шт/уп, 300*550 мм",
-   "slug": "paket-maechka-s-ruchkoy-matovyy-100-sht-up-300x550-mm-61013"
+   "slug": "paket-maechka-s-ruchkoy-matovyy-100-sht-up-300x550-mm-61013",
+   "imgSource": "yans"
   },
   {
    "id": "y16659",
@@ -68632,7 +69686,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет маечка с ручкой, 100 шт/уп, 300*500 мм",
-   "slug": "paket-maechka-s-ruchkoy-100-sht-up-300x500-mm-6100104"
+   "slug": "paket-maechka-s-ruchkoy-100-sht-up-300x500-mm-6100104",
+   "imgSource": "yans"
   },
   {
    "id": "y101127",
@@ -68685,7 +69740,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с вырезами для коробки под пиццу",
-   "slug": "paket-s-vyrezami-dlya-korobki-pod-pitstsu-6101104"
+   "slug": "paket-s-vyrezami-dlya-korobki-pod-pitstsu-6101104",
+   "imgSource": "yans"
   },
   {
    "id": "y99026",
@@ -68738,7 +69794,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет маечка с ручкой, в рулоне, прозрачный, 250 шт/уп",
-   "slug": "paket-maechka-s-ruchkoy-v-rulone-prozrachnyy-250-sht-up-6100716"
+   "slug": "paket-maechka-s-ruchkoy-v-rulone-prozrachnyy-250-sht-up-6100716",
+   "imgSource": "yans"
   },
   {
    "id": "y73720",
@@ -68795,7 +69852,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с плоскими ручками, крафт, 280*150*320 мм",
-   "slug": "paket-s-ploskimi-ruchkami-kraft-280x150x320-mm-art-33023101-33023101"
+   "slug": "paket-s-ploskimi-ruchkami-kraft-280x150x320-mm-art-33023101-33023101",
+   "imgSource": "yans"
   },
   {
    "id": "y55695",
@@ -68850,7 +69908,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет маечка с ручкой, прозрачный, 100 шт/уп",
-   "slug": "paket-maechka-s-ruchkoy-prozrachnyy-100-sht-up-6100709"
+   "slug": "paket-maechka-s-ruchkoy-prozrachnyy-100-sht-up-6100709",
+   "imgSource": "yans"
   },
   {
    "id": "y106134",
@@ -68908,7 +69967,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с V дном, крафт, БУН, 100*60*300 мм",
-   "slug": "paket-s-v-dnom-kraft-bun-100x60x300-mm-art-3701808-3701808"
+   "slug": "paket-s-v-dnom-kraft-bun-100x60x300-mm-art-3701808-3701808",
+   "imgSource": "yans"
   },
   {
    "id": "y61800",
@@ -68965,7 +70025,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с V дном, белый, ЭДП, 140*60*250 мм",
-   "slug": "paket-s-v-dnom-belyy-edp-140x60x250-mm-3702005"
+   "slug": "paket-s-v-dnom-belyy-edp-140x60x250-mm-3702005",
+   "imgSource": "yans"
   },
   {
    "id": "y73725",
@@ -69022,7 +70083,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с плоскими ручками, крафт, 240*140*280 мм",
-   "slug": "paket-s-ploskimi-ruchkami-kraft-240x140x280-mm-3303807"
+   "slug": "paket-s-ploskimi-ruchkami-kraft-240x140x280-mm-3303807",
+   "imgSource": "yans"
   },
   {
    "id": "y61799",
@@ -69078,7 +70140,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с V дном, белый, 90*40*205 мм",
-   "slug": "paket-s-v-dnom-belyy-90x40x205-mm-3701705"
+   "slug": "paket-s-v-dnom-belyy-90x40x205-mm-3701705",
+   "imgSource": "yans"
   },
   {
    "id": "y109457",
@@ -69130,7 +70193,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет маечка с ручкой, прозрачный, 60 шт/уп",
-   "slug": "paket-maechka-s-ruchkoy-prozrachnyy-60-sht-up-6100711"
+   "slug": "paket-maechka-s-ruchkoy-prozrachnyy-60-sht-up-6100711",
+   "imgSource": "yans"
   },
   {
    "id": "y75325",
@@ -69188,7 +70252,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет металлизированный дой-пак с замком зип-лок, 80*120 мм (35+35), 140 мкм, черный, матовый",
-   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-80x120-mm-35-35-140-37073"
+   "slug": "paket-metallizirovannyy-doy-pak-s-zamkom-zip-lok-80x120-mm-35-35-140-37073",
+   "imgSource": "yans"
   },
   {
    "id": "y10816",
@@ -69245,7 +70310,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с плоским дном, крафт, 170*70*300 мм",
-   "slug": "paket-s-ploskim-dnom-kraft-170x70x300-mm-37021"
+   "slug": "paket-s-ploskim-dnom-kraft-170x70x300-mm-37021",
+   "imgSource": "yans"
   },
   {
    "id": "y85349",
@@ -69302,7 +70368,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с V дном, крафт, 200*90*250 мм",
-   "slug": "paket-s-v-dnom-kraft-200x90x250-mm-37022011"
+   "slug": "paket-s-v-dnom-kraft-200x90x250-mm-37022011",
+   "imgSource": "yans"
   },
   {
    "id": "y14049",
@@ -69360,7 +70427,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с плоскими ручками, крафт, 280*150*320 мм",
-   "slug": "paket-s-ploskimi-ruchkami-kraft-280x150x320-mm-art-3302310-3302310"
+   "slug": "paket-s-ploskimi-ruchkami-kraft-280x150x320-mm-art-3302310-3302310",
+   "imgSource": "yans"
   },
   {
    "id": "y20327",
@@ -69416,7 +70484,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с кручеными ручками, белый, 350*150*450 мм",
-   "slug": "paket-s-kruchenymi-ruchkami-belyy-350x150x450-mm-art-3700304-3700304"
+   "slug": "paket-s-kruchenymi-ruchkami-belyy-350x150x450-mm-art-3700304-3700304",
+   "imgSource": "yans"
   },
   {
    "id": "y55854",
@@ -69472,7 +70541,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с кручеными ручками, белый, 320*200*370 мм",
-   "slug": "paket-s-kruchenymi-ruchkami-belyy-320x200x370-mm-3700207"
+   "slug": "paket-s-kruchenymi-ruchkami-belyy-320x200x370-mm-3700207",
+   "imgSource": "yans"
   },
   {
    "id": "y64167",
@@ -69528,7 +70598,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гриппер Aquila (пакет с замком) 200*250 мм",
-   "slug": "gripper-aquila-paket-s-zamkom-200x250-mm-6400704"
+   "slug": "gripper-aquila-paket-s-zamkom-200x250-mm-6400704",
+   "imgSource": "yans"
   },
   {
    "id": "y95969",
@@ -69583,7 +70654,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Маечка без ручки в руллоне, прозрачная ,17,5*22,5 см 250 шт. Cyclyc",
-   "slug": "maechka-bez-ruchki-v-rullone-prozrachnaya-17-5x22-5-sm-250-sht-cyclyc-6100612"
+   "slug": "maechka-bez-ruchki-v-rullone-prozrachnaya-17-5x22-5-sm-250-sht-cyclyc-6100612",
+   "imgSource": "yans"
   },
   {
    "id": "y50651",
@@ -69639,7 +70711,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямым дном, крафт, 240*140*400 мм, 50 шт/уп",
-   "slug": "paket-s-pryamym-dnom-kraft-240x140x400-mm-50-sht-up-3700901"
+   "slug": "paket-s-pryamym-dnom-kraft-240x140x400-mm-50-sht-up-3700901",
+   "imgSource": "yans"
   },
   {
    "id": "y104048",
@@ -69696,7 +70769,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет белый, с плоским дном  140*60*250",
-   "slug": "paket-belyy-s-ploskim-dnom-140x60x250-3702006"
+   "slug": "paket-belyy-s-ploskim-dnom-140x60x250-3702006",
+   "imgSource": "yans"
   },
   {
    "id": "y15208",
@@ -69752,7 +70826,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с кручеными ручками, белый, 240*140*280 мм",
-   "slug": "paket-s-kruchenymi-ruchkami-belyy-240x140x280-mm-art-3700401-3700401"
+   "slug": "paket-s-kruchenymi-ruchkami-belyy-240x140x280-mm-art-3700401-3700401",
+   "imgSource": "yans"
   },
   {
    "id": "y70815",
@@ -69809,7 +70884,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с кручеными ручками, черный, 220*120*250 мм",
-   "slug": "paket-s-kruchenymi-ruchkami-chernyy-220x120x250-mm-3700106"
+   "slug": "paket-s-kruchenymi-ruchkami-chernyy-220x120x250-mm-3700106",
+   "imgSource": "yans"
   },
   {
    "id": "y7052",
@@ -69866,7 +70942,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет вакуумный 300*400 мм, прозрачный, 65 мкм",
-   "slug": "paket-vakuumnyy-300x400-mm-prozrachnyy-65-mkm-63004"
+   "slug": "paket-vakuumnyy-300x400-mm-prozrachnyy-65-mkm-63004",
+   "imgSource": "yans"
   },
   {
    "id": "y14636",
@@ -69922,7 +70999,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет вакуумный 400*600 мм, прозрачный, 65 мкм",
-   "slug": "paket-vakuumnyy-400x600-mm-prozrachnyy-65-mkm-6300501"
+   "slug": "paket-vakuumnyy-400x600-mm-prozrachnyy-65-mkm-6300501",
+   "imgSource": "yans"
   },
   {
    "id": "y64161",
@@ -69978,7 +71056,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гриппер Aquila (пакет с замком) 80*120 мм",
-   "slug": "gripper-aquila-paket-s-zamkom-80x120-mm-6400403"
+   "slug": "gripper-aquila-paket-s-zamkom-80x120-mm-6400403",
+   "imgSource": "yans"
   },
   {
    "id": "y64163",
@@ -70034,7 +71113,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гриппер Aquila (пакет с замком) 100*100 мм",
-   "slug": "gripper-aquila-paket-s-zamkom-100x100-mm-6400301"
+   "slug": "gripper-aquila-paket-s-zamkom-100x100-mm-6400301",
+   "imgSource": "yans"
   },
   {
    "id": "y64164",
@@ -70090,7 +71170,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гриппер Aquila (пакет с замком) 100*150 мм",
-   "slug": "gripper-aquila-paket-s-zamkom-100x150-mm-6400502"
+   "slug": "gripper-aquila-paket-s-zamkom-100x150-mm-6400502",
+   "imgSource": "yans"
   },
   {
    "id": "y64165",
@@ -70146,7 +71227,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гриппер Aquila (пакет с замком) 120*170 мм",
-   "slug": "gripper-aquila-paket-s-zamkom-120x170-mm-6400602"
+   "slug": "gripper-aquila-paket-s-zamkom-120x170-mm-6400602",
+   "imgSource": "yans"
   },
   {
    "id": "y64166",
@@ -70202,7 +71284,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гриппер Aquila (пакет с замком) 150*200 мм",
-   "slug": "gripper-aquila-paket-s-zamkom-150x200-mm-6400703"
+   "slug": "gripper-aquila-paket-s-zamkom-150x200-mm-6400703",
+   "imgSource": "yans"
   },
   {
    "id": "y64168",
@@ -70258,7 +71341,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гриппер Aquila (пакет с замком) 250*350 мм",
-   "slug": "gripper-aquila-paket-s-zamkom-250x350-mm-6401002"
+   "slug": "gripper-aquila-paket-s-zamkom-250x350-mm-6401002",
+   "imgSource": "yans"
   },
   {
    "id": "y64169",
@@ -70314,7 +71398,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гриппер Aquila (пакет с замком) 300*400 мм",
-   "slug": "gripper-aquila-paket-s-zamkom-300x400-mm-6401102"
+   "slug": "gripper-aquila-paket-s-zamkom-300x400-mm-6401102",
+   "imgSource": "yans"
   },
   {
    "id": "y64171",
@@ -70370,7 +71455,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гриппер Aquila (пакет с замком) 400*500 мм",
-   "slug": "gripper-aquila-paket-s-zamkom-400x500-mm-6401201"
+   "slug": "gripper-aquila-paket-s-zamkom-400x500-mm-6401201",
+   "imgSource": "yans"
   },
   {
    "id": "y20505",
@@ -70424,7 +71510,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Держатель для 3х стаканов",
-   "slug": "derzhatel-dlya-3kh-stakanov-1203107"
+   "slug": "derzhatel-dlya-3kh-stakanov-1203107",
+   "imgSource": "yans"
   },
   {
    "id": "y25350",
@@ -70477,7 +71564,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет маечка с ручкой, в рулоне, прозрачный, 200 шт/уп",
-   "slug": "paket-maechka-s-ruchkoy-v-rulone-prozrachnyy-200-sht-up-6100705"
+   "slug": "paket-maechka-s-ruchkoy-v-rulone-prozrachnyy-200-sht-up-6100705",
+   "imgSource": "yans"
   },
   {
    "id": "y95966",
@@ -70532,7 +71620,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет матовый, без нанесения 300*550 мм, 100 шт. Cyclyc",
-   "slug": "paket-matovyy-bez-naneseniya-300x550-mm-100-sht-cyclyc-6101304"
+   "slug": "paket-matovyy-bez-naneseniya-300x550-mm-100-sht-cyclyc-6101304",
+   "imgSource": "yans"
   },
   {
    "id": "y95967",
@@ -70587,7 +71676,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Маечка без ручки в руллоне, прозрачная ,25*35 см,500 г. Cyclyc",
-   "slug": "maechka-bez-ruchki-v-rullone-prozrachnaya-25x35-sm-500-g-cyclyc-6100610"
+   "slug": "maechka-bez-ruchki-v-rullone-prozrachnaya-25x35-sm-500-g-cyclyc-6100610",
+   "imgSource": "yans"
   },
   {
    "id": "y95968",
@@ -70643,7 +71733,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Маечка без ручки в руллоне, прозрачная ,25*35 см,1000 г. Cyclyc",
-   "slug": "maechka-bez-ruchki-v-rullone-prozrachnaya-25x35-sm-1000-g-cyclyc-6100611"
+   "slug": "maechka-bez-ruchki-v-rullone-prozrachnaya-25x35-sm-1000-g-cyclyc-6100611",
+   "imgSource": "yans"
   },
   {
    "id": "y10839",
@@ -70698,7 +71789,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямым дном, крафт, 80*50*170 мм",
-   "slug": "paket-s-pryamym-dnom-kraft-80x50x170-mm-37006"
+   "slug": "paket-s-pryamym-dnom-kraft-80x50x170-mm-37006",
+   "imgSource": "yans"
   },
   {
    "id": "y10843",
@@ -70754,7 +71846,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямым дном, белый, 180*120*290 мм",
-   "slug": "paket-s-pryamym-dnom-belyy-180x120x290-mm-37013"
+   "slug": "paket-s-pryamym-dnom-belyy-180x120x290-mm-37013",
+   "imgSource": "yans"
   },
   {
    "id": "y11025",
@@ -70809,7 +71902,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямым дном, белый, 120*80*250 мм",
-   "slug": "paket-s-pryamym-dnom-belyy-120x80x250-mm-37012"
+   "slug": "paket-s-pryamym-dnom-belyy-120x80x250-mm-37012",
+   "imgSource": "yans"
   },
   {
    "id": "y11468",
@@ -70865,7 +71959,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямым дном, крафт, 240*140*400 мм",
-   "slug": "paket-s-pryamym-dnom-kraft-240x140x400-mm-37009"
+   "slug": "paket-s-pryamym-dnom-kraft-240x140x400-mm-37009",
+   "imgSource": "yans"
   },
   {
    "id": "y25123",
@@ -70920,7 +72015,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямым дном, белый, 80*50*170 мм",
-   "slug": "paket-s-pryamym-dnom-belyy-80x50x170-mm-3700601"
+   "slug": "paket-s-pryamym-dnom-belyy-80x50x170-mm-3700601",
+   "imgSource": "yans"
   },
   {
    "id": "y28468",
@@ -70975,7 +72071,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямым дном, белый, 220*120*290 мм",
-   "slug": "paket-s-pryamym-dnom-belyy-220x120x290-mm-3700801"
+   "slug": "paket-s-pryamym-dnom-belyy-220x120x290-mm-3700801",
+   "imgSource": "yans"
   },
   {
    "id": "y69165",
@@ -71031,7 +72128,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямым дном, белый, 120*80*250 мм, 50 шт/уп",
-   "slug": "paket-s-pryamym-dnom-belyy-120x80x250-mm-50-sht-up-3200402"
+   "slug": "paket-s-pryamym-dnom-belyy-120x80x250-mm-50-sht-up-3200402",
+   "imgSource": "yans"
   },
   {
    "id": "y10819",
@@ -71087,7 +72185,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с плоским дном, с окном, белый, 100*50*640 мм",
-   "slug": "paket-s-ploskim-dnom-s-oknom-belyy-100x50x640-mm-37024"
+   "slug": "paket-s-ploskim-dnom-s-oknom-belyy-100x50x640-mm-37024",
+   "imgSource": "yans"
   },
   {
    "id": "y10820",
@@ -71143,7 +72242,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с плоским дном, с окном, белый, 110*40*260 мм",
-   "slug": "paket-s-ploskim-dnom-s-oknom-belyy-110x40x260-mm-37025"
+   "slug": "paket-s-ploskim-dnom-s-oknom-belyy-110x40x260-mm-37025",
+   "imgSource": "yans"
   },
   {
    "id": "y10821",
@@ -71200,7 +72300,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с плоским дном, с окном, белый, 140*60*250 мм",
-   "slug": "paket-s-ploskim-dnom-s-oknom-belyy-140x60x250-mm-37026"
+   "slug": "paket-s-ploskim-dnom-s-oknom-belyy-140x60x250-mm-37026",
+   "imgSource": "yans"
   },
   {
    "id": "y10845",
@@ -71255,7 +72356,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямым дном, с круглым окном, крафт, 1 слой, 100*60*200 мм",
-   "slug": "paket-s-pryamym-dnom-s-kruglym-oknom-kraft-1-sloy-100x60x200-mm-37015"
+   "slug": "paket-s-pryamym-dnom-s-kruglym-oknom-kraft-1-sloy-100x60x200-mm-37015",
+   "imgSource": "yans"
   },
   {
    "id": "y32492",
@@ -71313,7 +72415,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямым дном, с круглым окном, крафт, 1 слой, 80*50*170 мм",
-   "slug": "paket-s-pryamym-dnom-s-kruglym-oknom-kraft-1-sloy-80x50x170-mm-3701401"
+   "slug": "paket-s-pryamym-dnom-s-kruglym-oknom-kraft-1-sloy-80x50x170-mm-3701401",
+   "imgSource": "yans"
   },
   {
    "id": "y32693",
@@ -71372,7 +72475,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямым дном, с круглым окном, крафт, 1 слой, 120*80*250 мм",
-   "slug": "paket-s-pryamym-dnom-s-kruglym-oknom-kraft-1-sloy-120x80x250-mm-3701603"
+   "slug": "paket-s-pryamym-dnom-s-kruglym-oknom-kraft-1-sloy-120x80x250-mm-3701603",
+   "imgSource": "yans"
   },
   {
    "id": "y10811",
@@ -71428,7 +72532,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с плоским дном, белый, 100*60*300 мм",
-   "slug": "paket-s-ploskim-dnom-belyy-100x60x300-mm-3701801"
+   "slug": "paket-s-ploskim-dnom-belyy-100x60x300-mm-3701801",
+   "imgSource": "yans"
   },
   {
    "id": "y10812",
@@ -71484,7 +72589,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с плоским дном, крафт, 110*50*610 мм",
-   "slug": "paket-s-ploskim-dnom-kraft-110x50x610-mm-37019"
+   "slug": "paket-s-ploskim-dnom-kraft-110x50x610-mm-37019",
+   "imgSource": "yans"
   },
   {
    "id": "y10813",
@@ -71540,7 +72646,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с плоским дном, белый, 110*50*610 мм",
-   "slug": "paket-s-ploskim-dnom-belyy-110x50x610-mm-3701901"
+   "slug": "paket-s-ploskim-dnom-belyy-110x50x610-mm-3701901",
+   "imgSource": "yans"
   },
   {
    "id": "y10814",
@@ -71597,7 +72704,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с плоским дном, крафт, 140*60*250 мм",
-   "slug": "paket-s-ploskim-dnom-kraft-140x60x250-mm-37020"
+   "slug": "paket-s-ploskim-dnom-kraft-140x60x250-mm-37020",
+   "imgSource": "yans"
   },
   {
    "id": "y10815",
@@ -71654,7 +72762,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с плоским дном, белый, 140*60*250 мм",
-   "slug": "paket-s-ploskim-dnom-belyy-140x60x250-mm-3702001"
+   "slug": "paket-s-ploskim-dnom-belyy-140x60x250-mm-3702001",
+   "imgSource": "yans"
   },
   {
    "id": "y10846",
@@ -71710,7 +72819,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с плоским дном, крафт, 250*100*390 мм",
-   "slug": "paket-s-ploskim-dnom-kraft-250x100x390-mm-37022"
+   "slug": "paket-s-ploskim-dnom-kraft-250x100x390-mm-37022",
+   "imgSource": "yans"
   },
   {
    "id": "y101133",
@@ -71766,7 +72876,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с плоским дном, крафт, 170*70*310 мм",
-   "slug": "paket-s-ploskim-dnom-kraft-170x70x310-mm-3702106"
+   "slug": "paket-s-ploskim-dnom-kraft-170x70x310-mm-3702106",
+   "imgSource": "yans"
   },
   {
    "id": "y11003",
@@ -71822,7 +72933,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с плоскими ручками, белый, 240*140*290 мм",
-   "slug": "paket-s-ploskimi-ruchkami-belyy-240x140x290-mm-3303804"
+   "slug": "paket-s-ploskimi-ruchkami-belyy-240x140x290-mm-3303804",
+   "imgSource": "yans"
   },
   {
    "id": "y14312",
@@ -71878,7 +72990,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямыми ручками, белый, 350*150*450 мм",
-   "slug": "paket-s-pryamymi-ruchkami-belyy-350x150x450-mm-art-33023071-33023071"
+   "slug": "paket-s-pryamymi-ruchkami-belyy-350x150x450-mm-art-33023071-33023071",
+   "imgSource": "yans"
   },
   {
    "id": "y18251",
@@ -71933,7 +73046,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет для бутылок с кручеными ручками, крафт, 120*80*330 мм",
-   "slug": "paket-dlya-butylok-s-kruchenymi-ruchkami-kraft-120x80x330-mm-3700701"
+   "slug": "paket-dlya-butylok-s-kruchenymi-ruchkami-kraft-120x80x330-mm-3700701",
+   "imgSource": "yans"
   },
   {
    "id": "y20328",
@@ -71990,7 +73104,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямыми ручками, крафт, 350*150*450 мм",
-   "slug": "paket-s-pryamymi-ruchkami-kraft-350x150x450-mm-3302366"
+   "slug": "paket-s-pryamymi-ruchkami-kraft-350x150x450-mm-3302366",
+   "imgSource": "yans"
   },
   {
    "id": "y20329",
@@ -72046,7 +73161,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямыми ручками, белый, 350*150*450 мм",
-   "slug": "paket-s-pryamymi-ruchkami-belyy-350x150x450-mm-art-3302367-3302367"
+   "slug": "paket-s-pryamymi-ruchkami-belyy-350x150x450-mm-art-3302367-3302367",
+   "imgSource": "yans"
   },
   {
    "id": "y21919",
@@ -72102,7 +73218,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с кручеными ручками, белый, 260*150*350 мм",
-   "slug": "paket-s-kruchenymi-ruchkami-belyy-260x150x350-mm-art-3700502-3700502"
+   "slug": "paket-s-kruchenymi-ruchkami-belyy-260x150x350-mm-art-3700502-3700502",
+   "imgSource": "yans"
   },
   {
    "id": "y36873",
@@ -72158,7 +73275,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с кручеными ручками, крафт, 260*150*350 мм",
-   "slug": "paket-s-kruchenymi-ruchkami-kraft-260x150x350-mm-art-3302316-3302316"
+   "slug": "paket-s-kruchenymi-ruchkami-kraft-260x150x350-mm-art-3302316-3302316",
+   "imgSource": "yans"
   },
   {
    "id": "y36890",
@@ -72214,7 +73332,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с прямыми ручками, крафт, 320*200*370 мм",
-   "slug": "paket-s-pryamymi-ruchkami-kraft-320x200x370-mm-art-33023032-33023032"
+   "slug": "paket-s-pryamymi-ruchkami-kraft-320x200x370-mm-art-33023032-33023032",
+   "imgSource": "yans"
   },
   {
    "id": "y47391",
@@ -72270,7 +73389,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с кручеными ручками, черный, 260*150*350 мм",
-   "slug": "paket-s-kruchenymi-ruchkami-chernyy-260x150x350-mm-3302318"
+   "slug": "paket-s-kruchenymi-ruchkami-chernyy-260x150x350-mm-3302318",
+   "imgSource": "yans"
   },
   {
    "id": "y50644",
@@ -72326,7 +73446,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с кручеными ручками, черный, 260*150*350 мм, 50 шт/уп",
-   "slug": "paket-s-kruchenymi-ruchkami-chernyy-260x150x350-mm-50-sht-up-3302319"
+   "slug": "paket-s-kruchenymi-ruchkami-chernyy-260x150x350-mm-50-sht-up-3302319",
+   "imgSource": "yans"
   },
   {
    "id": "y50650",
@@ -72382,7 +73503,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с кручеными ручками, белый, 260*150*350 мм",
-   "slug": "paket-s-kruchenymi-ruchkami-belyy-260x150x350-mm-art-3700503-3700503"
+   "slug": "paket-s-kruchenymi-ruchkami-belyy-260x150x350-mm-art-3700503-3700503",
+   "imgSource": "yans"
   },
   {
    "id": "y66477",
@@ -72438,7 +73560,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с кручеными ручками, черный, 240*140*280 мм, 50 шт/уп",
-   "slug": "paket-s-kruchenymi-ruchkami-chernyy-240x140x280-mm-50-sht-up-3302396"
+   "slug": "paket-s-kruchenymi-ruchkami-chernyy-240x140x280-mm-50-sht-up-3302396",
+   "imgSource": "yans"
   },
   {
    "id": "y72014",
@@ -72496,7 +73619,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с кручеными ручками, белый, 350*150*450 мм",
-   "slug": "paket-s-kruchenymi-ruchkami-belyy-350x150x450-mm-art-3700305-3700305"
+   "slug": "paket-s-kruchenymi-ruchkami-belyy-350x150x450-mm-art-3700305-3700305",
+   "imgSource": "yans"
   },
   {
    "id": "y73723",
@@ -72553,7 +73677,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с плоскими ручками, белый, 280*150*320 мм",
-   "slug": "paket-s-ploskimi-ruchkami-belyy-280x150x320-mm-33023111"
+   "slug": "paket-s-ploskimi-ruchkami-belyy-280x150x320-mm-33023111",
+   "imgSource": "yans"
   },
   {
    "id": "y73724",
@@ -72611,7 +73736,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с плоскими ручками, крафт, 220*120*250 мм",
-   "slug": "paket-s-ploskimi-ruchkami-kraft-220x120x250-mm-3700107"
+   "slug": "paket-s-ploskimi-ruchkami-kraft-220x120x250-mm-3700107",
+   "imgSource": "yans"
   },
   {
    "id": "y75680",
@@ -72668,7 +73794,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет с плоскими ручками, белый, 240*140*280 мм",
-   "slug": "paket-s-ploskimi-ruchkami-belyy-240x140x280-mm-3303808"
+   "slug": "paket-s-ploskimi-ruchkami-belyy-240x140x280-mm-3303808",
+   "imgSource": "yans"
   },
   {
    "id": "y85386",
@@ -72724,7 +73851,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет белый с кручеными ручками 280*150*320",
-   "slug": "paket-belyy-s-kruchenymi-ruchkami-280x150x320-33023112"
+   "slug": "paket-belyy-s-kruchenymi-ruchkami-280x150x320-33023112",
+   "imgSource": "yans"
   },
   {
    "id": "y101131",
@@ -72780,7 +73908,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пакет белый, с крученой ручкой, 320*180*370 мм",
-   "slug": "paket-belyy-s-kruchenoy-ruchkoy-320x180x370-mm-3700210"
+   "slug": "paket-belyy-s-kruchenoy-ruchkoy-320x180x370-mm-3700210",
+   "imgSource": "yans"
   },
   {
    "id": "y94091",
@@ -72835,7 +73964,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка из микрофибры  \"Универсальная\" 35*35 см SyncPro (4 цвета.,шт/уп)",
-   "slug": "salfetka-iz-mikrofibry-universalnaya-35x35-sm-syncpro-4-tsveta-sht-up-4300714"
+   "slug": "salfetka-iz-mikrofibry-universalnaya-35x35-sm-syncpro-4-tsveta-sht-up-4300714",
+   "imgSource": "yans"
   },
   {
    "id": "y16628",
@@ -72890,7 +74020,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки из полиэтилена, прозрачные, 100 шт/уп, VerdeVita",
-   "slug": "perchatki-iz-polietilena-prozrachnye-100-sht-up-verdevita-5101508"
+   "slug": "perchatki-iz-polietilena-prozrachnye-100-sht-up-verdevita-5101508",
+   "imgSource": "yans"
   },
   {
    "id": "y63041",
@@ -72942,7 +74073,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки виниловые, прозрачные, размер М, VerdeVita",
-   "slug": "perchatki-vinilovye-prozrachnye-razmer-m-verdevita-5100812"
+   "slug": "perchatki-vinilovye-prozrachnye-razmer-m-verdevita-5100812",
+   "imgSource": "yans"
   },
   {
    "id": "y63040",
@@ -72997,7 +74129,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки из нитровинила смотровые, черные, размер L, VerdeVita",
-   "slug": "perchatki-iz-nitrovinila-smotrovye-chernye-razmer-l-verdevita-5100978"
+   "slug": "perchatki-iz-nitrovinila-smotrovye-chernye-razmer-l-verdevita-5100978",
+   "imgSource": "yans"
   },
   {
    "id": "y63039",
@@ -73051,7 +74184,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки из нитровинила смотровые, черные, размер М, VerdeVita",
-   "slug": "perchatki-iz-nitrovinila-smotrovye-chernye-razmer-m-verdevita-5100967"
+   "slug": "perchatki-iz-nitrovinila-smotrovye-chernye-razmer-m-verdevita-5100967",
+   "imgSource": "yans"
   },
   {
    "id": "y63034",
@@ -73103,7 +74237,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки виниловые, прозрачные, размер L, VerdeVita",
-   "slug": "perchatki-vinilovye-prozrachnye-razmer-l-verdevita-5100821"
+   "slug": "perchatki-vinilovye-prozrachnye-razmer-l-verdevita-5100821",
+   "imgSource": "yans"
   },
   {
    "id": "y85391",
@@ -73159,7 +74294,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство Для мытья посуды в канистре \"Лимон\" Jaraisyn 5л.",
-   "slug": "sredstvo-dlya-mytya-posudy-v-kanistre-limon-jaraisyn-5-l-4102910"
+   "slug": "sredstvo-dlya-mytya-posudy-v-kanistre-limon-jaraisyn-5-l-4102910",
+   "imgSource": "yans"
   },
   {
    "id": "y38170",
@@ -73212,7 +74348,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Губка металлическая, 10 шт/уп",
-   "slug": "gubka-metallicheskaya-10-sht-up-7108444"
+   "slug": "gubka-metallicheskaya-10-sht-up-7108444",
+   "imgSource": "yans"
   },
   {
    "id": "y64087",
@@ -73266,7 +74403,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для уборки \"Белизна\", 15%, 1 л",
-   "slug": "sredstvo-dlya-uborki-belizna-15-1-l-4201309"
+   "slug": "sredstvo-dlya-uborki-belizna-15-1-l-4201309",
+   "imgSource": "yans"
   },
   {
    "id": "y36765",
@@ -73318,7 +74456,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки резиновые, размер М, Verde Vita",
-   "slug": "perchatki-rezinovye-razmer-m-verde-vita-7101509"
+   "slug": "perchatki-rezinovye-razmer-m-verde-vita-7101509",
+   "imgSource": "yans"
   },
   {
    "id": "y54794",
@@ -73370,7 +74509,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки из нитровинила смотровые, черные, размер М, Wally Plastic",
-   "slug": "perchatki-iz-nitrovinila-smotrovye-chernye-razmer-m-wally-plastic-5100998"
+   "slug": "perchatki-iz-nitrovinila-smotrovye-chernye-razmer-m-wally-plastic-5100998",
+   "imgSource": "yans"
   },
   {
    "id": "y85509",
@@ -73426,7 +74566,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Шапочка \"Шарлота\", белая, 21 см, Verde Vita",
-   "slug": "shapochka-sharlota-belaya-21-sm-verde-vita-5100504"
+   "slug": "shapochka-sharlota-belaya-21-sm-verde-vita-5100504",
+   "imgSource": "yans"
   },
   {
    "id": "y106994",
@@ -73480,7 +74621,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Вафельное полотенце, 40см*50м (плот. 170гр)",
-   "slug": "vafelnoe-polotentse-40-sm-50-m-plot-170gr-art-43005103-43005103"
+   "slug": "vafelnoe-polotentse-40-sm-50-m-plot-170gr-art-43005103-43005103",
+   "imgSource": "yans"
   },
   {
    "id": "y8155",
@@ -73533,7 +74675,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки нитриловые смотровые, черные, размер Լ",
-   "slug": "perchatki-nitrilovye-smotrovye-chernye-razmer-5100905"
+   "slug": "perchatki-nitrilovye-smotrovye-chernye-razmer-5100905",
+   "imgSource": "yans"
   },
   {
    "id": "y49682",
@@ -73586,7 +74729,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Губка кухонная крупнопористая, 5 шт/уп, Intensive",
-   "slug": "gubka-kukhonnaya-krupnoporistaya-5-sht-up-intensive-7104902"
+   "slug": "gubka-kukhonnaya-krupnoporistaya-5-sht-up-intensive-7104902",
+   "imgSource": "yans"
   },
   {
    "id": "y38611",
@@ -73639,7 +74783,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для санузлов и ванных комнат \"Арко\" Турбо Утя, 1 л",
-   "slug": "sredstvo-dlya-sanuzlov-i-vannykh-komnat-arko-turbo-utya-1-l-4203509"
+   "slug": "sredstvo-dlya-sanuzlov-i-vannykh-komnat-arko-turbo-utya-1-l-4203509",
+   "imgSource": "yans"
   },
   {
    "id": "y31372",
@@ -73693,7 +74838,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Бахилы синие, 10 мкм",
-   "slug": "bakhily-sinie-10-mkm-5100210"
+   "slug": "bakhily-sinie-10-mkm-5100210",
+   "imgSource": "yans"
   },
   {
    "id": "y78349",
@@ -73748,7 +74894,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки резиновые, размер L, Verde Vita",
-   "slug": "perchatki-rezinovye-razmer-l-verde-vita-7101609"
+   "slug": "perchatki-rezinovye-razmer-l-verde-vita-7101609",
+   "imgSource": "yans"
   },
   {
    "id": "y8154",
@@ -73802,7 +74949,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки нитриловые смотровые, черные, размер М",
-   "slug": "perchatki-nitrilovye-smotrovye-chernye-razmer-m-5100904"
+   "slug": "perchatki-nitrilovye-smotrovye-chernye-razmer-m-5100904",
+   "imgSource": "yans"
   },
   {
    "id": "y80196",
@@ -73858,7 +75006,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка для стекол из микрофибры 35*35, 265 гсм, SyncPro(зеленая)",
-   "slug": "salfetka-dlya-stekol-iz-mikrofibry-35x35-265-gsm-syncpro-zelenaya-4300710"
+   "slug": "salfetka-dlya-stekol-iz-mikrofibry-35x35-265-gsm-syncpro-zelenaya-4300710",
+   "imgSource": "yans"
   },
   {
    "id": "y49680",
@@ -73911,7 +75060,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Губка кухонная крупнопористая, 5 шт/уп, Comfort",
-   "slug": "gubka-kukhonnaya-krupnoporistaya-5-sht-up-comfort-7104904"
+   "slug": "gubka-kukhonnaya-krupnoporistaya-5-sht-up-comfort-7104904",
+   "imgSource": "yans"
   },
   {
    "id": "y49353",
@@ -73967,7 +75117,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тряпка для стекол и зеркал из микрофибры, 30*30 см, Perfera",
-   "slug": "tryapka-dlya-stekol-i-zerkal-iz-mikrofibry-30x30-sm-perfera-4300310"
+   "slug": "tryapka-dlya-stekol-i-zerkal-iz-mikrofibry-30x30-sm-perfera-4300310",
+   "imgSource": "yans"
   },
   {
    "id": "y64083",
@@ -74021,7 +75172,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Жидкое мыло для рук \"Voka\", Жемчужное, 5 л",
-   "slug": "zhidkoe-mylo-dlya-ruk-voka-zhemchuzhnoe-5-l-4102807"
+   "slug": "zhidkoe-mylo-dlya-ruk-voka-zhemchuzhnoe-5-l-4102807",
+   "imgSource": "yans"
   },
   {
    "id": "y51068",
@@ -74076,7 +75228,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка из микрофибры 30*30 см. STANDART (красная)",
-   "slug": "salfetka-iz-mikrofibry-30x30-sm-standart-krasnaya-4300314"
+   "slug": "salfetka-iz-mikrofibry-30x30-sm-standart-krasnaya-4300314",
+   "imgSource": "yans"
   },
   {
    "id": "y10494",
@@ -74131,7 +75284,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для мытья посуды \"Жайка\", 4,7 л",
-   "slug": "sredstvo-dlya-mytya-posudy-zhayka-4-7-l-4100201"
+   "slug": "sredstvo-dlya-mytya-posudy-zhayka-4-7-l-4100201",
+   "imgSource": "yans"
   },
   {
    "id": "y38664",
@@ -74186,7 +75340,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тряпка из микрофибры, синяя, 30*30 см, Стандарт",
-   "slug": "tryapka-iz-mikrofibry-sinyaya-30x30-sm-standart-4300305"
+   "slug": "tryapka-iz-mikrofibry-sinyaya-30x30-sm-standart-4300305",
+   "imgSource": "yans"
   },
   {
    "id": "y11402",
@@ -74239,7 +75394,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для мытья полов и стен \"Арко\", в канистре, 5 л",
-   "slug": "sredstvo-dlya-mytya-polov-i-sten-arko-v-kanistre-5-l-41037"
+   "slug": "sredstvo-dlya-mytya-polov-i-sten-arko-v-kanistre-5-l-41037",
+   "imgSource": "yans"
   },
   {
    "id": "y79406",
@@ -74294,7 +75450,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ветошь для пола, ширина 70 см, 125 cм, 150 гр",
-   "slug": "vetosh-dlya-pola-shirina-70-sm-125-sm-150-gr-4300420"
+   "slug": "vetosh-dlya-pola-shirina-70-sm-125-sm-150-gr-4300420",
+   "imgSource": "yans"
   },
   {
    "id": "y8686",
@@ -74347,7 +75504,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Спрей для стеклянных поверхностей \"Арко\", 0,5 л",
-   "slug": "sprey-dlya-steklyannykh-poverkhnostey-arko-0-5-l-42042"
+   "slug": "sprey-dlya-steklyannykh-poverkhnostey-arko-0-5-l-42042",
+   "imgSource": "yans"
   },
   {
    "id": "y64159",
@@ -74400,7 +75558,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для стеклянных поверхностей \"Voka\", морской бриз, 0,5 л",
-   "slug": "sredstvo-dlya-steklyannykh-poverkhnostey-voka-morskoy-briz-0-5-l-4204203"
+   "slug": "sredstvo-dlya-steklyannykh-poverkhnostey-voka-morskoy-briz-0-5-l-4204203",
+   "imgSource": "yans"
   },
   {
    "id": "y38662",
@@ -74455,7 +75614,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тряпка из микрофибры, синяя, 35*35 см, Комфорт",
-   "slug": "tryapka-iz-mikrofibry-sinyaya-35x35-sm-komfort-4300307"
+   "slug": "tryapka-iz-mikrofibry-sinyaya-35x35-sm-komfort-4300307",
+   "imgSource": "yans"
   },
   {
    "id": "y51326",
@@ -74511,7 +75671,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Губка кухонная, размер XXL, 5 шт/уп, Мистер Бульк",
-   "slug": "gubka-kukhonnaya-razmer-xxl-5-sht-up-mister-bulk-7104911"
+   "slug": "gubka-kukhonnaya-razmer-xxl-5-sht-up-mister-bulk-7104911",
+   "imgSource": "yans"
   },
   {
    "id": "y8680",
@@ -74565,7 +75726,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для мытья посуды \"Арко\", лимон, 4,7 л",
-   "slug": "sredstvo-dlya-mytya-posudy-arko-limon-4-7-l-41029"
+   "slug": "sredstvo-dlya-mytya-posudy-arko-limon-4-7-l-41029",
+   "imgSource": "yans"
   },
   {
    "id": "y8682",
@@ -74620,7 +75782,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для очистки плит \"Зверь\", в канистре, 5 л",
-   "slug": "sredstvo-dlya-ochistki-plit-zver-v-kanistre-5-l-41031"
+   "slug": "sredstvo-dlya-ochistki-plit-zver-v-kanistre-5-l-41031",
+   "imgSource": "yans"
   },
   {
    "id": "y64157",
@@ -74673,7 +75836,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Чистящий порошок для ванной комнаты \"Voka\", 500 г",
-   "slug": "chistyaschiy-poroshok-dlya-vannoy-komnaty-voka-500-g-4202802"
+   "slug": "chistyaschiy-poroshok-dlya-vannoy-komnaty-voka-500-g-4202802",
+   "imgSource": "yans"
   },
   {
    "id": "y57333",
@@ -74725,7 +75889,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки из нитровинила смотровые, черные, размер S, Wally Plastic",
-   "slug": "perchatki-iz-nitrovinila-smotrovye-chernye-razmer-s-wally-plastic-5100997"
+   "slug": "perchatki-iz-nitrovinila-smotrovye-chernye-razmer-s-wally-plastic-5100997",
+   "imgSource": "yans"
   },
   {
    "id": "y48971",
@@ -74781,7 +75946,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Губка кухонная крупнопористая Color Plus, 5 шт/уп, Мистер Бульк",
-   "slug": "gubka-kukhonnaya-krupnoporistaya-color-plus-5-sht-up-mister-bulk-7104916"
+   "slug": "gubka-kukhonnaya-krupnoporistaya-color-plus-5-sht-up-mister-bulk-7104916",
+   "imgSource": "yans"
   },
   {
    "id": "y64084",
@@ -74835,7 +76001,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для мытья посуды \"Voka\", лимон, 5 л",
-   "slug": "sredstvo-dlya-mytya-posudy-voka-limon-5-l-4100202"
+   "slug": "sredstvo-dlya-mytya-posudy-voka-limon-5-l-4100202",
+   "imgSource": "yans"
   },
   {
    "id": "y19326",
@@ -74889,7 +76056,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для мытья посуды \"Арко\" Муравей, 5 л",
-   "slug": "sredstvo-dlya-mytya-posudy-arko-muravey-5-l-art-4103201-4103201"
+   "slug": "sredstvo-dlya-mytya-posudy-arko-muravey-5-l-art-4103201-4103201",
+   "imgSource": "yans"
   },
   {
    "id": "y64086",
@@ -74943,7 +76111,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Жидкое мыло для рук \"Чистый Домик\", Жемчужное, 5 л",
-   "slug": "zhidkoe-mylo-dlya-ruk-chistyy-domik-zhemchuzhnoe-5-l-4102808"
+   "slug": "zhidkoe-mylo-dlya-ruk-chistyy-domik-zhemchuzhnoe-5-l-4102808",
+   "imgSource": "yans"
   },
   {
    "id": "y48938",
@@ -74999,7 +76168,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Губка кухонная, размер L, 5 шт/уп, Мистер Бульк",
-   "slug": "gubka-kukhonnaya-razmer-l-5-sht-up-mister-bulk-7104909"
+   "slug": "gubka-kukhonnaya-razmer-l-5-sht-up-mister-bulk-7104909",
+   "imgSource": "yans"
   },
   {
    "id": "y109804",
@@ -75052,7 +76222,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки ПНД VerdeVita прозрачные 100 шт/уп",
-   "slug": "perchatki-pnd-verdevita-prozrachnye-100-sht-up-5101566"
+   "slug": "perchatki-pnd-verdevita-prozrachnye-100-sht-up-5101566",
+   "imgSource": "yans"
   },
   {
    "id": "y51069",
@@ -75106,7 +76277,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка из микрофибры 35*35, Comfort",
-   "slug": "salfetka-iz-mikrofibry-35x35-comfort-4300708"
+   "slug": "salfetka-iz-mikrofibry-35x35-comfort-4300708",
+   "imgSource": "yans"
   },
   {
    "id": "y48936",
@@ -75162,7 +76334,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Губка кухонная, размер М, 5 шт/уп, Мистер Бульк",
-   "slug": "gubka-kukhonnaya-razmer-m-5-sht-up-mister-bulk-7104908"
+   "slug": "gubka-kukhonnaya-razmer-m-5-sht-up-mister-bulk-7104908",
+   "imgSource": "yans"
   },
   {
    "id": "y85382",
@@ -75218,7 +76391,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ветошь для пола, 140*125 см, плотность 150 гр",
-   "slug": "vetosh-dlya-pola-140x125-sm-plotnost-150-gr-4300423"
+   "slug": "vetosh-dlya-pola-140x125-sm-plotnost-150-gr-4300423",
+   "imgSource": "yans"
   },
   {
    "id": "y110394",
@@ -75271,7 +76445,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Хлор в таблетках, 1кг",
-   "slug": "khlor-v-tabletkakh-1-kg-4102504"
+   "slug": "khlor-v-tabletkakh-1-kg-4102504",
+   "imgSource": "yans"
   },
   {
    "id": "y64108",
@@ -75325,7 +76500,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для стеклянных поверхностей \"Voka\", Морской бриз, 5 л",
-   "slug": "sredstvo-dlya-steklyannykh-poverkhnostey-voka-morskoy-briz-5-l-4204202"
+   "slug": "sredstvo-dlya-steklyannykh-poverkhnostey-voka-morskoy-briz-5-l-4204202",
+   "imgSource": "yans"
   },
   {
    "id": "y94096",
@@ -75381,7 +76557,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка голубая из микрофибры 35*35 см, 350 гсм Sync Pro",
-   "slug": "salfetka-golubaya-iz-mikrofibry-35x35-sm-350-gsm-sync-pro-4300718"
+   "slug": "salfetka-golubaya-iz-mikrofibry-35x35-sm-350-gsm-sync-pro-4300718",
+   "imgSource": "yans"
   },
   {
    "id": "y83846",
@@ -75437,7 +76614,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки смотровые из нитровинила, неопудренные, черные, размер S, VerdeVita",
-   "slug": "perchatki-smotrovye-iz-nitrovinila-neopudrennye-chernye-razmer-s-5100968"
+   "slug": "perchatki-smotrovye-iz-nitrovinila-neopudrennye-chernye-razmer-s-5100968",
+   "imgSource": "yans"
   },
   {
    "id": "y49348",
@@ -75493,7 +76671,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тряпка из микрофибры для пола, 60*50 см, Мистер Бульк",
-   "slug": "tryapka-iz-mikrofibry-dlya-pola-60x50-sm-mister-bulk-4300409"
+   "slug": "tryapka-iz-mikrofibry-dlya-pola-60x50-sm-mister-bulk-4300409",
+   "imgSource": "yans"
   },
   {
    "id": "y85510",
@@ -75551,7 +76730,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Шапочка \"Шарлота\", синяя, 21 см, Verde Vita",
-   "slug": "shapochka-sharlota-sinyaya-21-sm-verde-vita-5100605"
+   "slug": "shapochka-sharlota-sinyaya-21-sm-verde-vita-5100605",
+   "imgSource": "yans"
   },
   {
    "id": "y83844",
@@ -75605,7 +76785,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки виниловые, прозрачные, размер S, VerdeVita",
-   "slug": "perchatki-vinilovye-prozrachnye-razmer-s-verdevita-5100814"
+   "slug": "perchatki-vinilovye-prozrachnye-razmer-s-verdevita-5100814",
+   "imgSource": "yans"
   },
   {
    "id": "y38608",
@@ -75659,7 +76840,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для мытья полов и стен \"Арко\", 10 л",
-   "slug": "sredstvo-dlya-mytya-polov-i-sten-arko-10-l-4103702"
+   "slug": "sredstvo-dlya-mytya-polov-i-sten-arko-10-l-4103702",
+   "imgSource": "yans"
   },
   {
    "id": "y85380",
@@ -75714,7 +76896,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство Для мытья посуды \"Лимон\" Blitz Blank 5л.",
-   "slug": "sredstvo-dlya-mytya-posudy-limon-blitz-blank-5-l-4102906"
+   "slug": "sredstvo-dlya-mytya-posudy-limon-blitz-blank-5-l-4102906",
+   "imgSource": "yans"
   },
   {
    "id": "y49352",
@@ -75770,7 +76953,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тряпка из микрофибры, 30*30 см, Perfera",
-   "slug": "tryapka-iz-mikrofibry-30x30-sm-perfera-4300309"
+   "slug": "tryapka-iz-mikrofibry-30x30-sm-perfera-4300309",
+   "imgSource": "yans"
   },
   {
    "id": "y48926",
@@ -75826,7 +77010,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тряпка универсальная, 38*30 см, 3 шт/уп, Мистер Бульк",
-   "slug": "tryapka-universalnaya-38x30-sm-3-sht-up-mister-bulk-4300108"
+   "slug": "tryapka-universalnaya-38x30-sm-3-sht-up-mister-bulk-4300108",
+   "imgSource": "yans"
   },
   {
    "id": "y97470",
@@ -75880,7 +77065,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки нитриловые, смотровые, неопудренные, черные размер S Verde Vita",
-   "slug": "perchatki-nitrilovye-smotrovye-neopudrennye-chernye-razmer-s-verde-5100915"
+   "slug": "perchatki-nitrilovye-smotrovye-neopudrennye-chernye-razmer-s-verde-5100915",
+   "imgSource": "yans"
   },
   {
    "id": "y80191",
@@ -75935,7 +77121,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Насадка для швабры микрофибра, 130 г, 2 шт/уп",
-   "slug": "nasadka-dlya-shvabry-mikrofibra-130-g-2-sht-up-7110301"
+   "slug": "nasadka-dlya-shvabry-mikrofibra-130-g-2-sht-up-7110301",
+   "imgSource": "yans"
   },
   {
    "id": "y64148",
@@ -75989,7 +77176,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для чистки духовок и грилей \"Антижир\", 5 л",
-   "slug": "sredstvo-dlya-chistki-dukhovok-i-griley-antizhir-5-l-4100401"
+   "slug": "sredstvo-dlya-chistki-dukhovok-i-griley-antizhir-5-l-4100401",
+   "imgSource": "yans"
   },
   {
    "id": "y17885",
@@ -76042,7 +77230,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Отбеливающий гель \"Целиноградская Белизна\", 1 литр",
-   "slug": "otbelivayuschiy-gel-tselinogradskaya-belizna-1-litr-4201308"
+   "slug": "otbelivayuschiy-gel-tselinogradskaya-belizna-1-litr-4201308",
+   "imgSource": "yans"
   },
   {
    "id": "y8679",
@@ -76096,7 +77285,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крем мыло для рук \"Арко\", магнолия, 4,7 л",
-   "slug": "krem-mylo-dlya-ruk-arko-magnoliya-4-7-l-41028"
+   "slug": "krem-mylo-dlya-ruk-arko-magnoliya-4-7-l-41028",
+   "imgSource": "yans"
   },
   {
    "id": "y38607",
@@ -76149,7 +77339,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для мытья полов и стен \"Арко\" 1 л",
-   "slug": "sredstvo-dlya-mytya-polov-i-sten-arko-1-l-4103701"
+   "slug": "sredstvo-dlya-mytya-polov-i-sten-arko-1-l-4103701",
+   "imgSource": "yans"
   },
   {
    "id": "y19762",
@@ -76206,7 +77397,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Швабра для мытья полов Chenille, с насадкой, длина 120 см",
-   "slug": "shvabra-dlya-mytya-polov-chenille-s-nasadkoy-dlina-120-sm-7103202"
+   "slug": "shvabra-dlya-mytya-polov-chenille-s-nasadkoy-dlina-120-sm-7103202",
+   "imgSource": "yans"
   },
   {
    "id": "y80202",
@@ -76265,7 +77457,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка из микрофибры с длинным ворсом 30*30, 320 гсм, SyncPro (салатовая)",
-   "slug": "salfetka-iz-mikrofibry-s-dlinnym-vorsom-30x30-320-gsm-syncpro-4300317"
+   "slug": "salfetka-iz-mikrofibry-s-dlinnym-vorsom-30x30-320-gsm-syncpro-4300317",
+   "imgSource": "yans"
   },
   {
    "id": "y11808",
@@ -76321,7 +77514,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Хозяйственное мыло \"Эффект\", 280 г",
-   "slug": "khozyaystvennoe-mylo-effekt-280-g-4203601"
+   "slug": "khozyaystvennoe-mylo-effekt-280-g-4203601",
+   "imgSource": "yans"
   },
   {
    "id": "y68426",
@@ -76374,7 +77568,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Спрей против налета и ржавчины \"Cif\" (\"Сиф\"), кислотный, 0,5 л",
-   "slug": "sprey-protiv-naleta-i-rzhavchiny-cif-sif-kislotnyy-0-5-l-42081"
+   "slug": "sprey-protiv-naleta-i-rzhavchiny-cif-sif-kislotnyy-0-5-l-42081",
+   "imgSource": "yans"
   },
   {
    "id": "y83847",
@@ -76430,7 +77625,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки смотровые, из нитровинила, неопудренные, черные, размер XL, VerdeVita",
-   "slug": "perchatki-smotrovye-iz-nitrovinila-neopudrennye-chernye-razmer-xl-5100970"
+   "slug": "perchatki-smotrovye-iz-nitrovinila-neopudrennye-chernye-razmer-xl-5100970",
+   "imgSource": "yans"
   },
   {
    "id": "y38618",
@@ -76484,7 +77680,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Жидкое мыло \"Арко\", яблоко, 4,7 л",
-   "slug": "zhidkoe-mylo-arko-yabloko-4-7-l-4102806"
+   "slug": "zhidkoe-mylo-arko-yabloko-4-7-l-4102806",
+   "imgSource": "yans"
   },
   {
    "id": "y8588",
@@ -76538,7 +77735,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для мытья посуды \"Арко\" Люкс, лимон, в канистре, 5 л",
-   "slug": "sredstvo-dlya-mytya-posudy-arko-lyuks-limon-v-kanistre-5-l-41032"
+   "slug": "sredstvo-dlya-mytya-posudy-arko-lyuks-limon-v-kanistre-5-l-41032",
+   "imgSource": "yans"
   },
   {
    "id": "y49350",
@@ -76594,7 +77792,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тряпка из микрофибры для пола, 70*60 см, мистер Бульк",
-   "slug": "tryapka-iz-mikrofibry-dlya-pola-70x60-sm-mister-bulk-4300410"
+   "slug": "tryapka-iz-mikrofibry-dlya-pola-70x60-sm-mister-bulk-4300410",
+   "imgSource": "yans"
   },
   {
    "id": "y48969",
@@ -76650,7 +77849,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Губка кухонная с ребристой поверхностью, 5 шт/уп, Мистер Бульк",
-   "slug": "gubka-kukhonnaya-s-rebristoy-poverkhnostyu-5-sht-up-mister-bulk-7104915"
+   "slug": "gubka-kukhonnaya-s-rebristoy-poverkhnostyu-5-sht-up-mister-bulk-7104915",
+   "imgSource": "yans"
   },
   {
    "id": "y49681",
@@ -76703,7 +77903,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Губка кухонная крупнопористая, 7 шт/уп, Optimal",
-   "slug": "gubka-kukhonnaya-krupnoporistaya-7-sht-up-optimal-7104905"
+   "slug": "gubka-kukhonnaya-krupnoporistaya-7-sht-up-optimal-7104905",
+   "imgSource": "yans"
   },
   {
    "id": "y85390",
@@ -76757,7 +77958,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для мытья посуды \"Арко\" Муравей, 1 л",
-   "slug": "sredstvo-dlya-mytya-posudy-arko-muravey-1-l-4102909"
+   "slug": "sredstvo-dlya-mytya-posudy-arko-muravey-1-l-4102909",
+   "imgSource": "yans"
   },
   {
    "id": "y83845",
@@ -76811,7 +78013,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки виниловые, прозрачные, размер XL, VerdeVita",
-   "slug": "perchatki-vinilovye-prozrachnye-razmer-xl-verdevita-5100815"
+   "slug": "perchatki-vinilovye-prozrachnye-razmer-xl-verdevita-5100815",
+   "imgSource": "yans"
   },
   {
    "id": "y49683",
@@ -76864,7 +78067,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Губка кухонная крупнопористая, 3 шт/уп, Multy-Effect",
-   "slug": "gubka-kukhonnaya-krupnoporistaya-3-sht-up-multy-effect-7104903"
+   "slug": "gubka-kukhonnaya-krupnoporistaya-3-sht-up-multy-effect-7104903",
+   "imgSource": "yans"
   },
   {
    "id": "y85387",
@@ -76916,7 +78120,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гель для стирки, 5 л., Арко (в канистре)",
-   "slug": "gel-dlya-stirki-5-l-arko-v-kanistre-4103305"
+   "slug": "gel-dlya-stirki-5-l-arko-v-kanistre-4103305",
+   "imgSource": "yans"
   },
   {
    "id": "y38169",
@@ -76969,7 +78174,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Губка металлическая абразивная спиральная, 30 г",
-   "slug": "gubka-metallicheskaya-abrazivnaya-spiralnaya-30-g-art-7108433-7108433"
+   "slug": "gubka-metallicheskaya-abrazivnaya-spiralnaya-30-g-art-7108433-7108433",
+   "imgSource": "yans"
   },
   {
    "id": "y8685",
@@ -77022,7 +78228,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Спрей для плит \"Арко\" Зверь, 0,75 л",
-   "slug": "sprey-dlya-plit-arko-zver-0-75-l-42041"
+   "slug": "sprey-dlya-plit-arko-zver-0-75-l-42041",
+   "imgSource": "yans"
   },
   {
    "id": "y8582",
@@ -77075,7 +78282,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки х/б, белые, 12 пар/уп",
-   "slug": "perchatki-kh-b-belye-12-par-up-71067"
+   "slug": "perchatki-kh-b-belye-12-par-up-71067",
+   "imgSource": "yans"
   },
   {
    "id": "y38602",
@@ -77127,7 +78335,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Жидкое крем-мыло \"Арко\", белая магнолия, 1 л",
-   "slug": "zhidkoe-krem-mylo-arko-belaya-magnoliya-1-l-4102802"
+   "slug": "zhidkoe-krem-mylo-arko-belaya-magnoliya-1-l-4102802",
+   "imgSource": "yans"
   },
   {
    "id": "y13087",
@@ -77186,7 +78395,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Фартук одноразовый, белый, 100 шт/уп, VerdeVita",
-   "slug": "fartuk-odnorazovyy-belyy-100-sht-up-verdevita-5101301"
+   "slug": "fartuk-odnorazovyy-belyy-100-sht-up-verdevita-5101301",
+   "imgSource": "yans"
   },
   {
    "id": "y61342",
@@ -77243,7 +78453,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки из полиэтилена Extra Premium, прозрачные, размер L, 400 шт/уп",
-   "slug": "perchatki-iz-polietilena-extra-premium-prozrachnye-razmer-l-400-sht-up-5101555"
+   "slug": "perchatki-iz-polietilena-extra-premium-prozrachnye-razmer-l-400-sht-up-5101555",
+   "imgSource": "yans"
   },
   {
    "id": "y63046",
@@ -77296,7 +78507,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки из нитровинила смотровые, черные, размер XL, Wally Plastic",
-   "slug": "perchatki-iz-nitrovinila-smotrovye-chernye-razmer-xl-wally-plastic-5100900"
+   "slug": "perchatki-iz-nitrovinila-smotrovye-chernye-razmer-xl-wally-plastic-5100900",
+   "imgSource": "yans"
   },
   {
    "id": "y27492",
@@ -77349,7 +78561,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Освежитель воздуха \"Gold wind\", Океан",
-   "slug": "osvezhitel-vozdukha-gold-wind-okean-4204405"
+   "slug": "osvezhitel-vozdukha-gold-wind-okean-4204405",
+   "imgSource": "yans"
   },
   {
    "id": "y49679",
@@ -77402,7 +78615,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Губка кухонная c ребристой поверхностью, 5 шт/уп, Fresh and Clear",
-   "slug": "gubka-kukhonnaya-s-rebristoy-poverkhnostyu-5-sht-up-fresh-and-clear-7104906"
+   "slug": "gubka-kukhonnaya-s-rebristoy-poverkhnostyu-5-sht-up-fresh-and-clear-7104906",
+   "imgSource": "yans"
   },
   {
    "id": "y80201",
@@ -77459,7 +78673,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка микрофибра для пола 70*60 см., 350 гсм (синяя) SyncPro",
-   "slug": "salfetka-mikrofibra-dlya-pola-70x60-sm-350-gsm-sinyaya-syncpro-4300422"
+   "slug": "salfetka-mikrofibra-dlya-pola-70x60-sm-350-gsm-sinyaya-syncpro-4300422",
+   "imgSource": "yans"
   },
   {
    "id": "y18016",
@@ -77512,7 +78727,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Освежитель воздуха \"Мелодия ароматов\", Морской",
-   "slug": "osvezhitel-vozdukha-melodiya-aromatov-morskoy-4201603"
+   "slug": "osvezhitel-vozdukha-melodiya-aromatov-morskoy-4201603",
+   "imgSource": "yans"
   },
   {
    "id": "y48928",
@@ -77565,7 +78781,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тряпка пефорированная, 38*34 см, 3 шт/уп, Мистер Бульк",
-   "slug": "tryapka-peforirovannaya-38x34-sm-3-sht-up-mister-bulk-4300110"
+   "slug": "tryapka-peforirovannaya-38x34-sm-3-sht-up-mister-bulk-4300110",
+   "imgSource": "yans"
   },
   {
    "id": "y79569",
@@ -77617,7 +78834,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для мытья посуды \"Арко\" Муравей, 5 л",
-   "slug": "sredstvo-dlya-mytya-posudy-arko-muravey-5-l-art-4103202-4103202"
+   "slug": "sredstvo-dlya-mytya-posudy-arko-muravey-5-l-art-4103202-4103202",
+   "imgSource": "yans"
   },
   {
    "id": "y48940",
@@ -77673,7 +78891,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Губка кухонная, размер XL, 5 шт/уп, Мистер Бульк",
-   "slug": "gubka-kukhonnaya-razmer-xl-5-sht-up-mister-bulk-7104910"
+   "slug": "gubka-kukhonnaya-razmer-xl-5-sht-up-mister-bulk-7104910",
+   "imgSource": "yans"
   },
   {
    "id": "y80198",
@@ -77730,7 +78949,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка из микрофибры 30*30, 280 гсм, SyncPro(красная)",
-   "slug": "salfetka-iz-mikrofibry-30x30-280-gsm-syncpro-krasnaya-4300315"
+   "slug": "salfetka-iz-mikrofibry-30x30-280-gsm-syncpro-krasnaya-4300315",
+   "imgSource": "yans"
   },
   {
    "id": "y97471",
@@ -77784,7 +79004,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки нитриловые, смотровые, неопудренные, черные размер XL Verde Vita",
-   "slug": "perchatki-nitrilovye-smotrovye-neopudrennye-chernye-razmer-xl-verde-5100916"
+   "slug": "perchatki-nitrilovye-smotrovye-neopudrennye-chernye-razmer-xl-verde-5100916",
+   "imgSource": "yans"
   },
   {
    "id": "y49365",
@@ -77840,7 +79061,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тряпка антипыль из микрофибры, 30*30 см, Perfera",
-   "slug": "tryapka-antipyl-iz-mikrofibry-30x30-sm-perfera-4300311"
+   "slug": "tryapka-antipyl-iz-mikrofibry-30x30-sm-perfera-4300311",
+   "imgSource": "yans"
   },
   {
    "id": "y36773",
@@ -77898,7 +79120,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Фартук одноразовый, белый, 81*125 см, VerdeVita",
-   "slug": "fartuk-odnorazovyy-belyy-81x125-sm-verdevita-5101401"
+   "slug": "fartuk-odnorazovyy-belyy-81x125-sm-verdevita-5101401",
+   "imgSource": "yans"
   },
   {
    "id": "y48962",
@@ -77954,7 +79177,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Губка кухонная, размер S, 5 шт/уп, Мистер Бульк",
-   "slug": "gubka-kukhonnaya-razmer-s-5-sht-up-mister-bulk-7104907"
+   "slug": "gubka-kukhonnaya-razmer-s-5-sht-up-mister-bulk-7104907",
+   "imgSource": "yans"
   },
   {
    "id": "y48957",
@@ -78010,7 +79234,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Губка для деликатной уборки, 110 мм, 2 шт/уп, Мистер Бульк",
-   "slug": "gubka-dlya-delikatnoy-uborki-110-mm-2-sht-up-mister-bulk-7104912"
+   "slug": "gubka-dlya-delikatnoy-uborki-110-mm-2-sht-up-mister-bulk-7104912",
+   "imgSource": "yans"
   },
   {
    "id": "y48964",
@@ -78066,7 +79291,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Губка абразивная, 3 шт/уп, Мистер Бульк",
-   "slug": "gubka-abrazivnaya-3-sht-up-mister-bulk-7104914"
+   "slug": "gubka-abrazivnaya-3-sht-up-mister-bulk-7104914",
+   "imgSource": "yans"
   },
   {
    "id": "y38613",
@@ -78118,7 +79344,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для мытья посуды \"Арко\", лимон, 1 л",
-   "slug": "sredstvo-dlya-mytya-posudy-arko-limon-1-l-4102901"
+   "slug": "sredstvo-dlya-mytya-posudy-arko-limon-1-l-4102901",
+   "imgSource": "yans"
   },
   {
    "id": "y27493",
@@ -78171,7 +79398,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Освежитель воздуха \"Gold wind\", После дождя",
-   "slug": "osvezhitel-vozdukha-gold-wind-posle-dozhdya-4204406"
+   "slug": "osvezhitel-vozdukha-gold-wind-posle-dozhdya-4204406",
+   "imgSource": "yans"
   },
   {
    "id": "y48930",
@@ -78227,7 +79455,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тряпка для пола, 60*50 см, Мистер Бульк",
-   "slug": "tryapka-dlya-pola-60x50-sm-mister-bulk-4300411"
+   "slug": "tryapka-dlya-pola-60x50-sm-mister-bulk-4300411",
+   "imgSource": "yans"
   },
   {
    "id": "y80199",
@@ -78283,7 +79512,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка из микрофибры 30*30, 280 гсм, SyncPro (желтая)",
-   "slug": "salfetka-iz-mikrofibry-30x30-280-gsm-syncpro-zheltaya-4300316"
+   "slug": "salfetka-iz-mikrofibry-30x30-280-gsm-syncpro-zheltaya-4300316",
+   "imgSource": "yans"
   },
   {
    "id": "y80192",
@@ -78341,7 +79571,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Швабра для уборки 130 см, 40*10 см, ПП",
-   "slug": "shvabra-dlya-uborki-130-sm-40x10-sm-pp-71104"
+   "slug": "shvabra-dlya-uborki-130-sm-40x10-sm-pp-71104",
+   "imgSource": "yans"
   },
   {
    "id": "y80819",
@@ -78399,7 +79630,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Швабра плоская с ведром 6 л, с двумя отсеками для отжима, LV-F02",
-   "slug": "shvabra-ploskaya-s-vedrom-6-l-s-dvumya-otsekami-dlya-otzhima-lv-f02-71106"
+   "slug": "shvabra-ploskaya-s-vedrom-6-l-s-dvumya-otsekami-dlya-otzhima-lv-f02-71106",
+   "imgSource": "yans"
   },
   {
    "id": "y97474",
@@ -78453,7 +79685,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки голубые  нитриловые, смотровые, неопудренные, размер L, Verde Vita",
-   "slug": "perchatki-golubye-nitrilovye-smotrovye-neopudrennye-razmer-l-verde-5100925"
+   "slug": "perchatki-golubye-nitrilovye-smotrovye-neopudrennye-razmer-l-verde-5100925",
+   "imgSource": "yans"
   },
   {
    "id": "y68431",
@@ -78507,7 +79740,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Спрей-пятновыводитель \"Cif\" (\"Сиф\"), 0,5 л",
-   "slug": "sprey-pyatnovyvoditel-cif-sif-0-5-l-42084"
+   "slug": "sprey-pyatnovyvoditel-cif-sif-0-5-l-42084",
+   "imgSource": "yans"
   },
   {
    "id": "y10485",
@@ -78564,7 +79798,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Жидкое мыло для рук \"Жайка\", 4,7 л",
-   "slug": "zhidkoe-mylo-dlya-ruk-zhayka-4-7-l-4100101"
+   "slug": "zhidkoe-mylo-dlya-ruk-zhayka-4-7-l-4100101",
+   "imgSource": "yans"
   },
   {
    "id": "y10486",
@@ -78618,7 +79853,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Жидкое хозяйственное мыло \"Арко\", антибактериальное, 4,7 л",
-   "slug": "zhidkoe-khozyaystvennoe-mylo-arko-antibakterialnoe-4-7-l-41038"
+   "slug": "zhidkoe-khozyaystvennoe-mylo-arko-antibakterialnoe-4-7-l-41038",
+   "imgSource": "yans"
   },
   {
    "id": "y49346",
@@ -78675,7 +79911,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тряпка универсальная, целлюлозная, 15*15 см, Мистер Бульк",
-   "slug": "tryapka-universalnaya-tsellyuloznaya-15x15-sm-mister-bulk-4300111"
+   "slug": "tryapka-universalnaya-tsellyuloznaya-15x15-sm-mister-bulk-4300111",
+   "imgSource": "yans"
   },
   {
    "id": "y49347",
@@ -78731,7 +79968,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тряпка из микрофибры, 30*30 см, Мистер Бульк",
-   "slug": "tryapka-iz-mikrofibry-30x30-sm-mister-bulk-4300313"
+   "slug": "tryapka-iz-mikrofibry-30x30-sm-mister-bulk-4300313",
+   "imgSource": "yans"
   },
   {
    "id": "y80197",
@@ -78787,7 +80025,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка из микрофибры 35*35, 280 гсм, SyncPro (желтая)",
-   "slug": "salfetka-iz-mikrofibry-35x35-280-gsm-syncpro-zheltaya-4300712"
+   "slug": "salfetka-iz-mikrofibry-35x35-280-gsm-syncpro-zheltaya-4300712",
+   "imgSource": "yans"
   },
   {
    "id": "y38610",
@@ -78840,7 +80079,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для труб \"Арко\" УниКРОТ, 0,9 л",
-   "slug": "sredstvo-dlya-trub-arko-unikrot-0-9-l-4101804"
+   "slug": "sredstvo-dlya-trub-arko-unikrot-0-9-l-4101804",
+   "imgSource": "yans"
   },
   {
    "id": "y8590",
@@ -78895,7 +80135,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Кондиц. для белья \"Комфорт\", 4,7 л., голубой, Арко",
-   "slug": "kondits-dlya-belya-komfort-4-7-l-goluboy-arko-41034"
+   "slug": "kondits-dlya-belya-komfort-4-7-l-goluboy-arko-41034",
+   "imgSource": "yans"
   },
   {
    "id": "y14299",
@@ -78948,7 +80189,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство дезинфецирующее \"Антисепт\", 5 л",
-   "slug": "sredstvo-dezinfetsiruyuschee-antisept-5-l-3140903"
+   "slug": "sredstvo-dezinfetsiruyuschee-antisept-5-l-3140903",
+   "imgSource": "yans"
   },
   {
    "id": "y94094",
@@ -79004,7 +80246,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка розовая из микрофибры 35*35 см Sync Pro",
-   "slug": "salfetka-rozovaya-iz-mikrofibry-35x35-sm-sync-pro-4300717"
+   "slug": "salfetka-rozovaya-iz-mikrofibry-35x35-sm-sync-pro-4300717",
+   "imgSource": "yans"
   },
   {
    "id": "y94095",
@@ -79061,7 +80304,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка микрофибра для пола 50*60 см., 220 гсм SyncPro (красная)",
-   "slug": "salfetka-mikrofibra-dlya-pola-50x60-sm-220-gsm-syncpro-krasnaya-4300424"
+   "slug": "salfetka-mikrofibra-dlya-pola-50x60-sm-220-gsm-syncpro-krasnaya-4300424",
+   "imgSource": "yans"
   },
   {
    "id": "y9039",
@@ -79113,7 +80357,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Запаска для швабры \"HIT\"",
-   "slug": "zapaska-dlya-shvabry-hit-71087"
+   "slug": "zapaska-dlya-shvabry-hit-71087",
+   "imgSource": "yans"
   },
   {
    "id": "y80190",
@@ -79172,7 +80417,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Швабра с ведром и отжимом 5,5 л, в комплекте 1 запаска",
-   "slug": "shvabra-s-vedrom-i-otzhimom-5-5-l-v-komplekte-1-zapaska-71103"
+   "slug": "shvabra-s-vedrom-i-otzhimom-5-5-l-v-komplekte-1-zapaska-71103",
+   "imgSource": "yans"
   },
   {
    "id": "y12785",
@@ -79228,7 +80474,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Диспенсер для бумажных полотенец Z укладки, белый",
-   "slug": "dispenser-dlya-bumazhnykh-polotenets-z-ukladki-belyy-3102602"
+   "slug": "dispenser-dlya-bumazhnykh-polotenets-z-ukladki-belyy-3102602",
+   "imgSource": "yans"
   },
   {
    "id": "y85376",
@@ -79281,7 +80528,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для мытья посуды \"Ярко\" Тетя Гуля 1 л. Лимон",
-   "slug": "sredstvo-dlya-mytya-posudy-yarko-tetya-gulya-1-l-limon-4102904"
+   "slug": "sredstvo-dlya-mytya-posudy-yarko-tetya-gulya-1-l-limon-4102904",
+   "imgSource": "yans"
   },
   {
    "id": "y103727",
@@ -79334,7 +80582,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для мытья посуды \"Ярко\" Тетя Гуля 1 л. Яблоко",
-   "slug": "sredstvo-dlya-mytya-posudy-yarko-tetya-gulya-1-l-yabloko-410290401"
+   "slug": "sredstvo-dlya-mytya-posudy-yarko-tetya-gulya-1-l-yabloko-410290401",
+   "imgSource": "yans"
   },
   {
    "id": "y78345",
@@ -79386,7 +80635,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Жидкий стиральный порошок \"Ярко\", для цветного, 2 л",
-   "slug": "zhidkiy-stiralnyy-poroshok-yarko-dlya-tsvetnogo-2-l-4103304"
+   "slug": "zhidkiy-stiralnyy-poroshok-yarko-dlya-tsvetnogo-2-l-4103304",
+   "imgSource": "yans"
   },
   {
    "id": "y14297",
@@ -79439,7 +80689,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Дезинфицирующее средство \"Антисепт\", 1 л",
-   "slug": "dezinfitsiruyuschee-sredstvo-antisept-1-l-3140902"
+   "slug": "dezinfitsiruyuschee-sredstvo-antisept-1-l-3140902",
+   "imgSource": "yans"
   },
   {
    "id": "y49345",
@@ -79495,7 +80746,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тряпка бытовая для пола, 75*65 см, Мистер Бульк",
-   "slug": "tryapka-bytovaya-dlya-pola-75x65-sm-mister-bulk-4300408"
+   "slug": "tryapka-bytovaya-dlya-pola-75x65-sm-mister-bulk-4300408",
+   "imgSource": "yans"
   },
   {
    "id": "y80194",
@@ -79548,7 +80800,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ветошь в рулоне, ширина 140 см, 100 м, 150 гр",
-   "slug": "vetosh-v-rulone-shirina-140-sm-100-m-150-gr-4300419"
+   "slug": "vetosh-v-rulone-shirina-140-sm-100-m-150-gr-4300419",
+   "imgSource": "yans"
   },
   {
    "id": "y38614",
@@ -79602,7 +80855,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для мытья посуды \"Арко\", лимон, 10 л",
-   "slug": "sredstvo-dlya-mytya-posudy-arko-limon-10-l-4102902"
+   "slug": "sredstvo-dlya-mytya-posudy-arko-limon-10-l-4102902",
+   "imgSource": "yans"
   },
   {
    "id": "y27718",
@@ -79655,7 +80909,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Чистящее средство для плит и духовок \"Это самое средство\", морская свежесть, 0,45 л",
-   "slug": "chistyaschee-sredstvo-dlya-plit-i-dukhovok-eto-samoe-sredstvo-4200403"
+   "slug": "chistyaschee-sredstvo-dlya-plit-i-dukhovok-eto-samoe-sredstvo-4200403",
+   "imgSource": "yans"
   },
   {
    "id": "y80846",
@@ -79708,7 +80963,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Жидкое мыло для рук \"Autograph\", 5 л, Royal Spring",
-   "slug": "zhidkoe-mylo-dlya-ruk-autograph-5-l-royal-spring-81110"
+   "slug": "zhidkoe-mylo-dlya-ruk-autograph-5-l-royal-spring-81110",
+   "imgSource": "yans"
   },
   {
    "id": "y90614",
@@ -79763,7 +81019,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крем для рук \"Autograph\", 500 мл, Royal Spring",
-   "slug": "krem-dlya-ruk-autograph-500-ml-royal-spring-8110501"
+   "slug": "krem-dlya-ruk-autograph-500-ml-royal-spring-8110501",
+   "imgSource": "yans"
   },
   {
    "id": "y80195",
@@ -79820,7 +81077,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка из микрофибры 35*35, 280 гсм, SyncPro (красная)",
-   "slug": "salfetka-iz-mikrofibry-35x35-280-gsm-syncpro-krasnaya-4300711"
+   "slug": "salfetka-iz-mikrofibry-35x35-280-gsm-syncpro-krasnaya-4300711",
+   "imgSource": "yans"
   },
   {
    "id": "y80203",
@@ -79877,7 +81135,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка из микрофибры с длинным ворсом 35*35, 320 гсм, SyncPro (салатовая)",
-   "slug": "salfetka-iz-mikrofibry-s-dlinnym-vorsom-35x35-320-gsm-syncpro-4300713"
+   "slug": "salfetka-iz-mikrofibry-s-dlinnym-vorsom-35x35-320-gsm-syncpro-4300713",
+   "imgSource": "yans"
   },
   {
    "id": "y94092",
@@ -79934,7 +81193,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка голубая из микрофибры 35*35 см Sync Pro",
-   "slug": "salfetka-golubaya-iz-mikrofibry-35x35-sm-sync-pro-4300715"
+   "slug": "salfetka-golubaya-iz-mikrofibry-35x35-sm-sync-pro-4300715",
+   "imgSource": "yans"
   },
   {
    "id": "y80817",
@@ -79992,7 +81252,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Швабра с ведром и отжимом LV-A04 (2 насадки в комплекте)",
-   "slug": "shvabra-s-vedrom-i-otzhimom-lv-a04-2-nasadki-v-komplekte-71105"
+   "slug": "shvabra-s-vedrom-i-otzhimom-lv-a04-2-nasadki-v-komplekte-71105",
+   "imgSource": "yans"
   },
   {
    "id": "y93615",
@@ -80045,7 +81306,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Швабра-флеттер 40 см., телескопическая, ALevica Синель",
-   "slug": "shvabra-fletter-40-sm-teleskopicheskaya-alevica-sinel-7103213"
+   "slug": "shvabra-fletter-40-sm-teleskopicheskaya-alevica-sinel-7103213",
+   "imgSource": "yans"
   },
   {
    "id": "y56538",
@@ -80100,7 +81362,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Набор из совка и черной щетки, OfficeClean Professional",
-   "slug": "nabor-iz-sovka-i-chernoy-schetki-officeclean-professional-7103410"
+   "slug": "nabor-iz-sovka-i-chernoy-schetki-officeclean-professional-7103410",
+   "imgSource": "yans"
   },
   {
    "id": "y64149",
@@ -80153,7 +81416,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Универсальное средство от следов \"KILLER\", кислотное, 0,75 л",
-   "slug": "universalnoe-sredstvo-ot-sledov-killer-kislotnoe-0-75-l-4200702"
+   "slug": "universalnoe-sredstvo-ot-sledov-killer-kislotnoe-0-75-l-4200702",
+   "imgSource": "yans"
   },
   {
    "id": "y49366",
@@ -80210,7 +81474,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тряпка целллюлозная, 20*18 см, 2 шт/уп, Perfera",
-   "slug": "tryapka-tselllyuloznaya-20x18-sm-2-sht-up-perfera-4300312"
+   "slug": "tryapka-tselllyuloznaya-20x18-sm-2-sht-up-perfera-4300312",
+   "imgSource": "yans"
   },
   {
    "id": "y80200",
@@ -80267,7 +81532,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка микрофибра для пола 50*80 см., 350 см. SyncPro (синяя)",
-   "slug": "salfetka-mikrofibra-dlya-pola-50x80-sm-350-sm-syncpro-sinyaya-4300421"
+   "slug": "salfetka-mikrofibra-dlya-pola-50x80-sm-350-sm-syncpro-sinyaya-4300421",
+   "imgSource": "yans"
   },
   {
    "id": "y56536",
@@ -80322,7 +81588,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Швабра для мытья полов \"Чистые руки\", с насадкой 12*46 см",
-   "slug": "shvabra-dlya-mytya-polov-chistye-ruki-s-nasadkoy-12x46-sm-7103204"
+   "slug": "shvabra-dlya-mytya-polov-chistye-ruki-s-nasadkoy-12x46-sm-7103204",
+   "imgSource": "yans"
   },
   {
    "id": "y106995",
@@ -80374,7 +81641,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Швабра МОП \"Professional\" Chenile 60 см.",
-   "slug": "shvabra-mop-professional-chenile-60-sm-71030"
+   "slug": "shvabra-mop-professional-chenile-60-sm-71030",
+   "imgSource": "yans"
   },
   {
    "id": "y56537",
@@ -80429,7 +81697,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Набор из совка и серой щетки, OfficeClean Professional",
-   "slug": "nabor-iz-sovka-i-seroy-schetki-officeclean-professional-7103409"
+   "slug": "nabor-iz-sovka-i-seroy-schetki-officeclean-professional-7103409",
+   "imgSource": "yans"
   },
   {
    "id": "y80821",
@@ -80485,7 +81754,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Совок и щетка с длинной ручкой, модель LV-B04",
-   "slug": "sovok-i-schetka-s-dlinnoy-ruchkoy-model-lv-b04-71108"
+   "slug": "sovok-i-schetka-s-dlinnoy-ruchkoy-model-lv-b04-71108",
+   "imgSource": "yans"
   },
   {
    "id": "y100757",
@@ -80539,7 +81809,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки голубые  нитриловые, смотровые, неопудренные, размер S, Verde Vita",
-   "slug": "perchatki-golubye-nitrilovye-smotrovye-neopudrennye-razmer-s-verde-5100923"
+   "slug": "perchatki-golubye-nitrilovye-smotrovye-neopudrennye-razmer-s-verde-5100923",
+   "imgSource": "yans"
   },
   {
    "id": "y8589",
@@ -80593,7 +81864,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гель для стирки \"Арко\", 4,7 л",
-   "slug": "gel-dlya-stirki-arko-4-7-l-41033"
+   "slug": "gel-dlya-stirki-arko-4-7-l-41033",
+   "imgSource": "yans"
   },
   {
    "id": "y80845",
@@ -80646,7 +81918,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крем для рук \"Autograph\", 5 л, Oriental Muse",
-   "slug": "krem-dlya-ruk-autograph-5-l-oriental-muse-81109"
+   "slug": "krem-dlya-ruk-autograph-5-l-oriental-muse-81109",
+   "imgSource": "yans"
   },
   {
    "id": "y80848",
@@ -80699,7 +81972,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Жидкое мыло для рук \"Autograph\", 5 л, Orchid Shades",
-   "slug": "zhidkoe-mylo-dlya-ruk-autograph-5-l-orchid-shades-81112"
+   "slug": "zhidkoe-mylo-dlya-ruk-autograph-5-l-orchid-shades-81112",
+   "imgSource": "yans"
   },
   {
    "id": "y80849",
@@ -80752,7 +82026,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крем для рук \"Autograph\", 5 л, Orchid Shades",
-   "slug": "krem-dlya-ruk-autograph-5-l-orchid-shades-81113"
+   "slug": "krem-dlya-ruk-autograph-5-l-orchid-shades-81113",
+   "imgSource": "yans"
   },
   {
    "id": "y48963",
@@ -80808,7 +82083,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Губка для деликатной уборки, 90 мм, 2 шт/уп, Мистер Бульк",
-   "slug": "gubka-dlya-delikatnoy-uborki-90-mm-2-sht-up-mister-bulk-7104913"
+   "slug": "gubka-dlya-delikatnoy-uborki-90-mm-2-sht-up-mister-bulk-7104913",
+   "imgSource": "yans"
   },
   {
    "id": "y11783",
@@ -80861,7 +82137,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Вискозная салфетка, 3 шт., \"Comfort\"",
-   "slug": "viskoznaya-salfetka-3-sht-comfort-4300101"
+   "slug": "viskoznaya-salfetka-3-sht-comfort-4300101",
+   "imgSource": "yans"
   },
   {
    "id": "y78382",
@@ -80915,7 +82192,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Вафельное полотенце, 40см*50м (плот. 170гр)",
-   "slug": "vafelnoe-polotentse-40-sm-50-m-plot-170gr-art-43005101-43005101"
+   "slug": "vafelnoe-polotentse-40-sm-50-m-plot-170gr-art-43005101-43005101",
+   "imgSource": "yans"
   },
   {
    "id": "y80188",
@@ -80973,7 +82251,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Швабра ПВА 120 см, с телескопической ручкой",
-   "slug": "shvabra-pva-120-sm-s-teleskopicheskoy-ruchkoy-71102"
+   "slug": "shvabra-pva-120-sm-s-teleskopicheskoy-ruchkoy-71102",
+   "imgSource": "yans"
   },
   {
    "id": "y80820",
@@ -81029,7 +82308,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Совок и щетка с длинной ручкой LV-B03",
-   "slug": "sovok-i-schetka-s-dlinnoy-ruchkoy-lv-b03-71107"
+   "slug": "sovok-i-schetka-s-dlinnoy-ruchkoy-lv-b03-71107",
+   "imgSource": "yans"
   },
   {
    "id": "y82650",
@@ -81086,7 +82366,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Совок и щетка с длинной ручкой 78 см",
-   "slug": "sovok-i-schetka-s-dlinnoy-ruchkoy-78-sm-7103210"
+   "slug": "sovok-i-schetka-s-dlinnoy-ruchkoy-78-sm-7103210",
+   "imgSource": "yans"
   },
   {
    "id": "y82653",
@@ -81144,7 +82425,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Щетка, ПП, с металлической ручкой, 120 см, размер щетки 29*16,5*9 см",
-   "slug": "schetka-pp-s-metallicheskoy-ruchkoy-120-sm-razmer-schetki-29x16-5x9-sm-7103212"
+   "slug": "schetka-pp-s-metallicheskoy-ruchkoy-120-sm-razmer-schetki-29x16-5x9-sm-7103212",
+   "imgSource": "yans"
   },
   {
    "id": "y12786",
@@ -81197,7 +82479,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Диспенсер для рулонной туалетной бумаги",
-   "slug": "dispenser-dlya-rulonnoy-tualetnoy-bumagi-3102502"
+   "slug": "dispenser-dlya-rulonnoy-tualetnoy-bumagi-3102502",
+   "imgSource": "yans"
   },
   {
    "id": "y80816",
@@ -81252,7 +82535,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Помпа для бутыли 5 л",
-   "slug": "pompa-dlya-butyli-5-l-81114"
+   "slug": "pompa-dlya-butyli-5-l-81114",
+   "imgSource": "yans"
   },
   {
    "id": "y97473",
@@ -81306,7 +82590,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки голубые  нитриловые, смотровые, неопудренные, размер M, Verde Vita",
-   "slug": "perchatki-golubye-nitrilovye-smotrovye-neopudrennye-razmer-m-verde-5100924"
+   "slug": "perchatki-golubye-nitrilovye-smotrovye-neopudrennye-razmer-m-verde-5100924",
+   "imgSource": "yans"
   },
   {
    "id": "y97475",
@@ -81360,7 +82645,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки голубые  нитриловые, смотровые, неопудренные, размер XL, Verde Vita",
-   "slug": "perchatki-golubye-nitrilovye-smotrovye-neopudrennye-razmer-xl-verde-5100926"
+   "slug": "perchatki-golubye-nitrilovye-smotrovye-neopudrennye-razmer-xl-verde-5100926",
+   "imgSource": "yans"
   },
   {
    "id": "y38615",
@@ -81412,7 +82698,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для мытья посуды \"Арко\" Тетя Гуля, лимон, 0,9 л",
-   "slug": "sredstvo-dlya-mytya-posudy-arko-tetya-gulya-limon-0-9-l-4102903"
+   "slug": "sredstvo-dlya-mytya-posudy-arko-tetya-gulya-limon-0-9-l-4102903",
+   "imgSource": "yans"
   },
   {
    "id": "y80844",
@@ -81465,7 +82752,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Жидкое мыло для рук \"Autograph\", 5 л, Oriental Muse",
-   "slug": "zhidkoe-mylo-dlya-ruk-autograph-5-l-oriental-muse-81108"
+   "slug": "zhidkoe-mylo-dlya-ruk-autograph-5-l-oriental-muse-81108",
+   "imgSource": "yans"
   },
   {
    "id": "y8684",
@@ -81519,7 +82807,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гель для душа \"Арко\", в канистре, 5 л",
-   "slug": "gel-dlya-dusha-arko-v-kanistre-5-l-41036"
+   "slug": "gel-dlya-dusha-arko-v-kanistre-5-l-41036",
+   "imgSource": "yans"
   },
   {
    "id": "y37128",
@@ -81574,7 +82863,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Шампунь во флаконе, 40 мл",
-   "slug": "shampun-vo-flakone-40-ml-4400501"
+   "slug": "shampun-vo-flakone-40-ml-4400501",
+   "imgSource": "yans"
   },
   {
    "id": "y80186",
@@ -81631,7 +82921,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Швабра 120 см, с распылителем для мытья полов, резервуар 600 мл",
-   "slug": "shvabra-120-sm-s-raspylitelem-dlya-mytya-polov-rezervuar-600-ml-71100"
+   "slug": "shvabra-120-sm-s-raspylitelem-dlya-mytya-polov-rezervuar-600-ml-71100",
+   "imgSource": "yans"
   },
   {
    "id": "y80187",
@@ -81688,7 +82979,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Насадка для швабры, микрофибра 40*14 см, 42 г",
-   "slug": "nasadka-dlya-shvabry-mikrofibra-40x14-sm-42-g-71101"
+   "slug": "nasadka-dlya-shvabry-mikrofibra-40x14-sm-42-g-71101",
+   "imgSource": "yans"
   },
   {
    "id": "y90612",
@@ -81749,7 +83041,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Держатель для мыла \"Autograph\", одинарный",
-   "slug": "derzhatel-dlya-myla-autograph-odinarnyy-8110001"
+   "slug": "derzhatel-dlya-myla-autograph-odinarnyy-8110001",
+   "imgSource": "yans"
   },
   {
    "id": "y8523",
@@ -81802,7 +83095,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Настольный диспенсер для салфеток, стандарт белый",
-   "slug": "nastolnyy-dispenser-dlya-salfetok-standart-belyy-31009"
+   "slug": "nastolnyy-dispenser-dlya-salfetok-standart-belyy-31009",
+   "imgSource": "yans"
   },
   {
    "id": "y37084",
@@ -81859,7 +83153,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Диспенсер для бумажных полотенец Z укладки, 285*370*100, хром серебристый",
-   "slug": "dispenser-dlya-bumazhnykh-polotenets-z-ukladki-285x370x100-khrom-3102603"
+   "slug": "dispenser-dlya-bumazhnykh-polotenets-z-ukladki-285x370x100-khrom-3102603",
+   "imgSource": "yans"
   },
   {
    "id": "y37086",
@@ -81916,7 +83211,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Диспенсер для бумажных полотенец Z укладки, 280*260*102, хром серебристый",
-   "slug": "dispenser-dlya-bumazhnykh-polotenets-z-ukladki-280x260x102-khrom-3102605"
+   "slug": "dispenser-dlya-bumazhnykh-polotenets-z-ukladki-280x260x102-khrom-3102605",
+   "imgSource": "yans"
   },
   {
    "id": "y68430",
@@ -81970,7 +83266,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство против ржавчины и налета \"Cif\" (\"Сиф\"), 5 л",
-   "slug": "sredstvo-protiv-rzhavchiny-i-naleta-cif-sif-5-l-42086"
+   "slug": "sredstvo-protiv-rzhavchiny-i-naleta-cif-sif-5-l-42086",
+   "imgSource": "yans"
   },
   {
    "id": "y15899",
@@ -82025,7 +83322,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "ПАД абразивный STRONG, черный, ТЕХТОР",
-   "slug": "pad-abrazivnyy-strong-chernyy-tekhtor-7105005"
+   "slug": "pad-abrazivnyy-strong-chernyy-tekhtor-7105005",
+   "imgSource": "yans"
   },
   {
    "id": "y9044",
@@ -82078,7 +83376,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка перфорированная, 5 шт/уп, TZLine",
-   "slug": "salfetka-perforirovannaya-5-sht-up-tzline-71089"
+   "slug": "salfetka-perforirovannaya-5-sht-up-tzline-71089",
+   "imgSource": "yans"
   },
   {
    "id": "y11780",
@@ -82131,7 +83430,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ветошь из микрофибры д/пола 50*60",
-   "slug": "vetosh-iz-mikrofibry-d-pola-50x60-4300404"
+   "slug": "vetosh-iz-mikrofibry-d-pola-50x60-4300404",
+   "imgSource": "yans"
   },
   {
    "id": "y11781",
@@ -82183,7 +83483,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ветошь (салфетка) из микрофибры д/пола 60*70 TEXTOP",
-   "slug": "vetosh-salfetka-iz-mikrofibry-d-pola-60x70-textop-4300405"
+   "slug": "vetosh-salfetka-iz-mikrofibry-d-pola-60x70-textop-4300405",
+   "imgSource": "yans"
   },
   {
    "id": "y11793",
@@ -82236,7 +83537,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка красная из микрофибры, , 29*29 см, 1 шт., TEXTOP (50 шт./упак.)",
-   "slug": "salfetka-krasnaya-iz-mikrofibry-29x29-sm-1-sht-textop-50-sht-up-4300701"
+   "slug": "salfetka-krasnaya-iz-mikrofibry-29x29-sm-1-sht-textop-50-sht-up-4300701",
+   "imgSource": "yans"
   },
   {
    "id": "y14644",
@@ -82287,7 +83589,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Рукоятка 115 см.",
-   "slug": "rukoyatka-115-sm-7106001"
+   "slug": "rukoyatka-115-sm-7106001",
+   "imgSource": "yans"
   },
   {
    "id": "y56531",
@@ -82343,7 +83646,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ведро с механическим отжимом, на колёсах, 36 л",
-   "slug": "vedro-s-mekhanicheskim-otzhimom-na-kolesakh-36-l-710100"
+   "slug": "vedro-s-mekhanicheskim-otzhimom-na-kolesakh-36-l-710100",
+   "imgSource": "yans"
   },
   {
    "id": "y56535",
@@ -82398,7 +83702,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Швабра для мытья полов \"Чистые руки\", с насадкой 15*46 см",
-   "slug": "shvabra-dlya-mytya-polov-chistye-ruki-s-nasadkoy-15x46-sm-7103203"
+   "slug": "shvabra-dlya-mytya-polov-chistye-ruki-s-nasadkoy-15x46-sm-7103203",
+   "imgSource": "yans"
   },
   {
    "id": "y56543",
@@ -82450,7 +83755,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Швабра для мытья полов с веревочной насадкой, OfficeClean",
-   "slug": "shvabra-dlya-mytya-polov-s-verevochnoy-nasadkoy-officeclean-7103205"
+   "slug": "shvabra-dlya-mytya-polov-s-verevochnoy-nasadkoy-officeclean-7103205",
+   "imgSource": "yans"
   },
   {
    "id": "y80189",
@@ -82508,7 +83814,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Насадка для швабры ПВА, 28 см",
-   "slug": "nasadka-dlya-shvabry-pva-28-sm-7110201"
+   "slug": "nasadka-dlya-shvabry-pva-28-sm-7110201",
+   "imgSource": "yans"
   },
   {
    "id": "y82651",
@@ -82565,7 +83872,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Швабра плоская с ведром 4 л, 2 отсека",
-   "slug": "shvabra-ploskaya-s-vedrom-4-l-2-otseka-7103211"
+   "slug": "shvabra-ploskaya-s-vedrom-4-l-2-otseka-7103211",
+   "imgSource": "yans"
   },
   {
    "id": "y80814",
@@ -82622,7 +83930,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Держатель для мыла \"Autograph\" двойной",
-   "slug": "derzhatel-dlya-myla-autograph-dvoynoy-81100"
+   "slug": "derzhatel-dlya-myla-autograph-dvoynoy-81100",
+   "imgSource": "yans"
   },
   {
    "id": "y80815",
@@ -82678,7 +83987,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Держатель для мыла \"Autograph\" двойной, с верхней застежкой",
-   "slug": "derzhatel-dlya-myla-autograph-dvoynoy-s-verkhney-zastezhkoy-81101"
+   "slug": "derzhatel-dlya-myla-autograph-dvoynoy-s-verkhney-zastezhkoy-81101",
+   "imgSource": "yans"
   },
   {
    "id": "y37085",
@@ -82734,7 +84044,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Диспенсер для бумажных полотенец Z укладки, 285*370*100, хром черный",
-   "slug": "dispenser-dlya-bumazhnykh-polotenets-z-ukladki-285x370x100-khrom-3102604"
+   "slug": "dispenser-dlya-bumazhnykh-polotenets-z-ukladki-285x370x100-khrom-3102604",
+   "imgSource": "yans"
   },
   {
    "id": "y37102",
@@ -82791,7 +84102,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Диспенсер для туалетной листовой бумаги Z-укладки, 125*260*100 мм, хром серебристый",
-   "slug": "dispenser-dlya-tualetnoy-listovoy-bumagi-z-ukladki-125x260x100-mm-3102607"
+   "slug": "dispenser-dlya-tualetnoy-listovoy-bumagi-z-ukladki-125x260x100-mm-3102607",
+   "imgSource": "yans"
   },
   {
    "id": "y38578",
@@ -82843,7 +84155,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "А103-1 Концентрат ополаскиватель кислотный для посудомоечных машин, 1 л",
-   "slug": "a103-1-kontsentrat-opolaskivatel-kislotnyy-dlya-posudomoechnykh-41125"
+   "slug": "a103-1-kontsentrat-opolaskivatel-kislotnyy-dlya-posudomoechnykh-41125",
+   "imgSource": "yans"
   },
   {
    "id": "y37092",
@@ -82901,7 +84214,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Мыло прямоугольное, 9 гр",
-   "slug": "mylo-pryamougolnoe-9-gr-44003"
+   "slug": "mylo-pryamougolnoe-9-gr-44003",
+   "imgSource": "yans"
   },
   {
    "id": "y37093",
@@ -82956,7 +84270,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Мыло круглое, 25 гр",
-   "slug": "mylo-krugloe-25-gr-44004"
+   "slug": "mylo-krugloe-25-gr-44004",
+   "imgSource": "yans"
   },
   {
    "id": "y80847",
@@ -83009,7 +84324,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Крем для рук \"Autograph\", 5 л, Royal Spring",
-   "slug": "krem-dlya-ruk-autograph-5-l-royal-spring-81111"
+   "slug": "krem-dlya-ruk-autograph-5-l-royal-spring-81111",
+   "imgSource": "yans"
   },
   {
    "id": "y37095",
@@ -83064,7 +84380,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Одноразовый гель для душа, 8 мл",
-   "slug": "odnorazovyy-gel-dlya-dusha-8-ml-44006"
+   "slug": "odnorazovyy-gel-dlya-dusha-8-ml-44006",
+   "imgSource": "yans"
   },
   {
    "id": "y37096",
@@ -83119,7 +84436,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гель для душа во флаконе, 40 мл",
-   "slug": "gel-dlya-dusha-vo-flakone-40-ml-4400601"
+   "slug": "gel-dlya-dusha-vo-flakone-40-ml-4400601",
+   "imgSource": "yans"
   },
   {
    "id": "y37098",
@@ -83174,7 +84492,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Лосьон для тела, 40 мл",
-   "slug": "loson-dlya-tela-40-ml-44008"
+   "slug": "loson-dlya-tela-40-ml-44008",
+   "imgSource": "yans"
   },
   {
    "id": "y37094",
@@ -83229,7 +84548,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Одноразовый шампунь, 8 мл",
-   "slug": "odnorazovyy-shampun-8-ml-44005"
+   "slug": "odnorazovyy-shampun-8-ml-44005",
+   "imgSource": "yans"
   },
   {
    "id": "y37097",
@@ -83284,7 +84604,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Кондиционер для волос, 40 мл",
-   "slug": "konditsioner-dlya-volos-40-ml-44007"
+   "slug": "konditsioner-dlya-volos-40-ml-44007",
+   "imgSource": "yans"
   },
   {
    "id": "y37101",
@@ -83339,7 +84660,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тряпочка для обуви",
-   "slug": "tryapochka-dlya-obuvi-44011"
+   "slug": "tryapochka-dlya-obuvi-44011",
+   "imgSource": "yans"
   },
   {
    "id": "y111115",
@@ -83394,7 +84716,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пепельница бумажная одноразовая",
-   "slug": "pepelnitsa-bumazhnaya-odnorazovaya-3110102"
+   "slug": "pepelnitsa-bumazhnaya-odnorazovaya-3110102",
+   "imgSource": "yans"
   },
   {
    "id": "y54795",
@@ -83446,7 +84769,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки из нитровинила смотровые, черные, размер L, Wally Plastic",
-   "slug": "perchatki-iz-nitrovinila-smotrovye-chernye-razmer-l-wally-plastic-5100999"
+   "slug": "perchatki-iz-nitrovinila-smotrovye-chernye-razmer-l-wally-plastic-5100999",
+   "imgSource": "yans"
   },
   {
    "id": "y19763",
@@ -83503,7 +84827,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Сменная насадка для швабры Chenille из микрофибры",
-   "slug": "smennaya-nasadka-dlya-shvabry-chenille-iz-mikrofibry-7103302"
+   "slug": "smennaya-nasadka-dlya-shvabry-chenille-iz-mikrofibry-7103302",
+   "imgSource": "yans"
   },
   {
    "id": "y78371",
@@ -83557,7 +84882,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Вафельное полотенце, 40 см, 50 м, 130 гр",
-   "slug": "vafelnoe-polotentse-40-sm-50-m-130-gr-43005091"
+   "slug": "vafelnoe-polotentse-40-sm-50-m-130-gr-43005091",
+   "imgSource": "yans"
   },
   {
    "id": "y8681",
@@ -83611,7 +84937,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для мытья посуды \"Арко\", яблоко, 4,7 л",
-   "slug": "sredstvo-dlya-mytya-posudy-arko-yabloko-4-7-l-41030"
+   "slug": "sredstvo-dlya-mytya-posudy-arko-yabloko-4-7-l-41030",
+   "imgSource": "yans"
   },
   {
    "id": "y84172",
@@ -83664,7 +84991,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для мытья посуды Sync Pro \"Лимон\", 5 л",
-   "slug": "sredstvo-dlya-mytya-posudy-sync-pro-limon-5-l-4102908"
+   "slug": "sredstvo-dlya-mytya-posudy-sync-pro-limon-5-l-4102908",
+   "imgSource": "yans"
   },
   {
    "id": "y19449",
@@ -83719,7 +85047,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Сменная насадка для швабры с длинным ворсом, белая, 50*15 см, Verde Vita",
-   "slug": "smennaya-nasadka-dlya-shvabry-s-dlinnym-vorsom-belaya-50x15-sm-verde-7106501"
+   "slug": "smennaya-nasadka-dlya-shvabry-s-dlinnym-vorsom-belaya-50x15-sm-verde-7106501",
+   "imgSource": "yans"
   },
   {
    "id": "y85375",
@@ -83772,7 +85101,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для стекол Blitz blanck 5 л. Лимон",
-   "slug": "sredstvo-dlya-stekol-blitz-blanck-5-l-limon-4204206"
+   "slug": "sredstvo-dlya-stekol-blitz-blanck-5-l-limon-4204206",
+   "imgSource": "yans"
   },
   {
    "id": "y94090",
@@ -83826,7 +85156,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка из микрофибры  \"Универсальная\" 30*30 см SyncPro (4 цвета.,шт/уп)",
-   "slug": "salfetka-iz-mikrofibry-universalnaya-30x30-sm-syncpro-4-tsveta-sht-up-4300318"
+   "slug": "salfetka-iz-mikrofibry-universalnaya-30x30-sm-syncpro-4-tsveta-sht-up-4300318",
+   "imgSource": "yans"
   },
   {
    "id": "y90383",
@@ -83879,7 +85210,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Гель для стирки \"Арко\", для цветного, 3 л",
-   "slug": "gel-dlya-stirki-arko-dlya-tsvetnogo-3-l-4103306"
+   "slug": "gel-dlya-stirki-arko-dlya-tsvetnogo-3-l-4103306",
+   "imgSource": "yans"
   },
   {
    "id": "y27494",
@@ -83932,7 +85264,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Освежитель воздуха для диспенсера \"Do-re-mi\" Дыхание моря, 0,25 л",
-   "slug": "osvezhitel-vozdukha-dlya-dispensera-do-re-mi-dykhanie-morya-0-25-l-42016011"
+   "slug": "osvezhitel-vozdukha-dlya-dispensera-do-re-mi-dykhanie-morya-0-25-l-42016011",
+   "imgSource": "yans"
   },
   {
    "id": "y38660",
@@ -83988,7 +85321,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тряпка из микрофибры для стекла, 35*35 см",
-   "slug": "tryapka-iz-mikrofibry-dlya-stekla-35x35-sm-art-7105404-7105404"
+   "slug": "tryapka-iz-mikrofibry-dlya-stekla-35x35-sm-art-7105404-7105404",
+   "imgSource": "yans"
   },
   {
    "id": "y82652",
@@ -84045,7 +85379,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Насадка для швабры 32x10 см",
-   "slug": "nasadka-dlya-shvabry-32x10-sm-710321101"
+   "slug": "nasadka-dlya-shvabry-32x10-sm-710321101",
+   "imgSource": "yans"
   },
   {
    "id": "y19611",
@@ -84098,7 +85433,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки смотровые, витрил  неопудренные, размер М, синие",
-   "slug": "perchatki-smotrovye-vitril-neopudrennye-razmer-m-sinie-5100944"
+   "slug": "perchatki-smotrovye-vitril-neopudrennye-razmer-m-sinie-5100944",
+   "imgSource": "yans"
   },
   {
    "id": "y38606",
@@ -84150,7 +85486,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Жидкое хозяйственное мыло 72% \"Арко\", 1 л",
-   "slug": "zhidkoe-khozyaystvennoe-mylo-72-arko-1-l-4103801"
+   "slug": "zhidkoe-khozyaystvennoe-mylo-72-arko-1-l-4103801",
+   "imgSource": "yans"
   },
   {
    "id": "y96439",
@@ -84202,7 +85539,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки резиновые, VerdeVita размер М",
-   "slug": "perchatki-rezinovye-verdevita-razmer-m-71015091"
+   "slug": "perchatki-rezinovye-verdevita-razmer-m-71015091",
+   "imgSource": "yans"
   },
   {
    "id": "y19327",
@@ -84255,7 +85593,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Пенное мыло для дозаторов \"Арко\", 5 л",
-   "slug": "pennoe-mylo-dlya-dozatorov-arko-5-l-4102801"
+   "slug": "pennoe-mylo-dlya-dozatorov-arko-5-l-4102801",
+   "imgSource": "yans"
   },
   {
    "id": "y80838",
@@ -84309,7 +85648,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Жидкое мыло для рук \"Autograph\", 500 мл, Oriental Muse",
-   "slug": "zhidkoe-mylo-dlya-ruk-autograph-500-ml-oriental-muse-81102"
+   "slug": "zhidkoe-mylo-dlya-ruk-autograph-500-ml-oriental-muse-81102",
+   "imgSource": "yans"
   },
   {
    "id": "y10154",
@@ -84362,7 +85702,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Чистящий крем \"Cif\" (\"Сиф\"), 0,5 л",
-   "slug": "chistyaschiy-krem-cif-sif-0-5-l-42048"
+   "slug": "chistyaschiy-krem-cif-sif-0-5-l-42048",
+   "imgSource": "yans"
   },
   {
    "id": "y27496",
@@ -84416,7 +85757,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Средство для очистки труб \"Бахташ\", 1 л",
-   "slug": "sredstvo-dlya-ochistki-trub-bakhtash-1-l-4101802"
+   "slug": "sredstvo-dlya-ochistki-trub-bakhtash-1-l-4101802",
+   "imgSource": "yans"
   },
   {
    "id": "y18015",
@@ -84469,7 +85811,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Освежитель воздуха \"Мелодия ароматов\", После дождя",
-   "slug": "osvezhitel-vozdukha-melodiya-aromatov-posle-dozhdya-4201602"
+   "slug": "osvezhitel-vozdukha-melodiya-aromatov-posle-dozhdya-4201602",
+   "imgSource": "yans"
   },
   {
    "id": "y67035",
@@ -84523,7 +85866,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ветошь в рулоне, ширина 70 см, 50 м, 220 гр",
-   "slug": "vetosh-v-rulone-shirina-70-sm-50-m-220-gr-4300415"
+   "slug": "vetosh-v-rulone-shirina-70-sm-50-m-220-gr-4300415",
+   "imgSource": "yans"
   },
   {
    "id": "y94093",
@@ -84579,7 +85923,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка желтая из микрофибры 35*30 см Sync Pro",
-   "slug": "salfetka-zheltaya-iz-mikrofibry-35x30-sm-sync-pro-4300716"
+   "slug": "salfetka-zheltaya-iz-mikrofibry-35x30-sm-sync-pro-4300716",
+   "imgSource": "yans"
   },
   {
    "id": "y93599",
@@ -84632,7 +85977,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Перчатки ЧЕРНЫЕ нитриловые, неопудренные, размер L, 100шт/уп",
-   "slug": "perchatki-chernye-nitrilovye-neopudrennye-razmer-l-100-sht-up-51009032"
+   "slug": "perchatki-chernye-nitrilovye-neopudrennye-razmer-l-100-sht-up-51009032",
+   "imgSource": "yans"
   },
   {
    "id": "y68425",
@@ -84685,7 +86031,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Спрей \"Cif\" (\"Сиф\") 2в1: моющий и дезинфицирующий, 0,5 л",
-   "slug": "sprey-cif-sif-2v1-moyuschiy-i-dezinfitsiruyuschiy-0-5-l-42083"
+   "slug": "sprey-cif-sif-2v1-moyuschiy-i-dezinfitsiruyuschiy-0-5-l-42083",
+   "imgSource": "yans"
   },
   {
    "id": "y38603",
@@ -84738,7 +86085,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Жидкое крем-мыло \"Арко\", белая магнолия, в канистре 10 л",
-   "slug": "zhidkoe-krem-mylo-arko-belaya-magnoliya-v-kanistre-10-l-4102803"
+   "slug": "zhidkoe-krem-mylo-arko-belaya-magnoliya-v-kanistre-10-l-4102803",
+   "imgSource": "yans"
   },
   {
    "id": "y90613",
@@ -84793,7 +86141,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Жидкое мыло для рук \"Autograph\", 500 мл, Royal Spring",
-   "slug": "zhidkoe-mylo-dlya-ruk-autograph-500-ml-royal-spring-8110401"
+   "slug": "zhidkoe-mylo-dlya-ruk-autograph-500-ml-royal-spring-8110401",
+   "imgSource": "yans"
   },
   {
    "id": "y8683",
@@ -84848,7 +86197,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Шампунь для волос \"Арко\", 5 л",
-   "slug": "shampun-dlya-volos-arko-5-l-41035"
+   "slug": "shampun-dlya-volos-arko-5-l-41035",
+   "imgSource": "yans"
   },
   {
    "id": "y11776",
@@ -84901,7 +86251,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Губка металлическая абразивная, 15 г",
-   "slug": "gubka-metallicheskaya-abrazivnaya-15-g-7108401"
+   "slug": "gubka-metallicheskaya-abrazivnaya-15-g-7108401",
+   "imgSource": "yans"
   },
   {
    "id": "y11777",
@@ -84953,7 +86304,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Губка металлическая абразивная спиральная, 30 г",
-   "slug": "gubka-metallicheskaya-abrazivnaya-spiralnaya-30-g-art-7108402-7108402"
+   "slug": "gubka-metallicheskaya-abrazivnaya-spiralnaya-30-g-art-7108402-7108402",
+   "imgSource": "yans"
   },
   {
    "id": "y11778",
@@ -85006,7 +86358,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Губка металлическая абразивная, 40 г",
-   "slug": "gubka-metallicheskaya-abrazivnaya-40-g-7108403"
+   "slug": "gubka-metallicheskaya-abrazivnaya-40-g-7108403",
+   "imgSource": "yans"
   },
   {
    "id": "y15901",
@@ -85062,7 +86415,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тряпки губчатые целлюлозные, 14*16 см, 3 шт/уп, Textop Premium",
-   "slug": "tryapki-gubchatye-tsellyuloznye-14x16-sm-3-sht-up-textop-premium-7107702"
+   "slug": "tryapki-gubchatye-tsellyuloznye-14x16-sm-3-sht-up-textop-premium-7107702",
+   "imgSource": "yans"
   },
   {
    "id": "y7452",
@@ -85114,7 +86468,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Микрофибровая салфетка 360*340 мм, для стекла GLASS",
-   "slug": "mikrofibrovaya-salfetka-360x340-mm-dlya-stekla-glass-71054"
+   "slug": "mikrofibrovaya-salfetka-360x340-mm-dlya-stekla-glass-71054",
+   "imgSource": "yans"
   },
   {
    "id": "y7453",
@@ -85166,7 +86521,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тряпка универсальная из микрофибры, 35*35 см, TZLine",
-   "slug": "tryapka-universalnaya-iz-mikrofibry-35x35-sm-tzline-71055"
+   "slug": "tryapka-universalnaya-iz-mikrofibry-35x35-sm-tzline-71055",
+   "imgSource": "yans"
   },
   {
    "id": "y11787",
@@ -85218,7 +86574,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка из микрофибры Standard, 1 шт., 29*29 см",
-   "slug": "salfetka-iz-mikrofibry-standard-1-sht-29x29-sm-4300301"
+   "slug": "salfetka-iz-mikrofibry-standard-1-sht-29x29-sm-4300301",
+   "imgSource": "yans"
   },
   {
    "id": "y11789",
@@ -85270,7 +86627,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Салфетка из микрофибры MEGA   размер   40*40  , 1шт",
-   "slug": "salfetka-iz-mikrofibry-mega-razmer-40x40-1-sht-4300303"
+   "slug": "salfetka-iz-mikrofibry-mega-razmer-40x40-1-sht-4300303",
+   "imgSource": "yans"
   },
   {
    "id": "y38249",
@@ -85322,7 +86680,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ветошь в рулоне, ширина 160 см, 50 м, 220 гр",
-   "slug": "vetosh-v-rulone-shirina-160-sm-50-m-220-gr-4300414"
+   "slug": "vetosh-v-rulone-shirina-160-sm-50-m-220-gr-4300414",
+   "imgSource": "yans"
   },
   {
    "id": "y38661",
@@ -85377,7 +86736,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Тряпка из микрофибры для стекла, 35*35 см",
-   "slug": "tryapka-iz-mikrofibry-dlya-stekla-35x35-sm-art-7105405-7105405"
+   "slug": "tryapka-iz-mikrofibry-dlya-stekla-35x35-sm-art-7105405-7105405",
+   "imgSource": "yans"
   },
   {
    "id": "y67036",
@@ -85431,7 +86791,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ветошь в связке, ширина 70 см, 50 м, 150 гр",
-   "slug": "vetosh-v-svyazke-shirina-70-sm-50-m-150-gr-4300416"
+   "slug": "vetosh-v-svyazke-shirina-70-sm-50-m-150-gr-4300416",
+   "imgSource": "yans"
   },
   {
    "id": "y67038",
@@ -85484,7 +86845,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ветошь в рулоне, ширина 140 см, 50 м, 150 гр",
-   "slug": "vetosh-v-rulone-shirina-140-sm-50-m-150-gr-4300417"
+   "slug": "vetosh-v-rulone-shirina-140-sm-50-m-150-gr-4300417",
+   "imgSource": "yans"
   },
   {
    "id": "y69320",
@@ -85539,7 +86901,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Полотенце вафельное в рулоне, ширина 40 см, 50 м, 170 гр",
-   "slug": "polotentse-vafelnoe-v-rulone-shirina-40-sm-50-m-170-gr-4300510"
+   "slug": "polotentse-vafelnoe-v-rulone-shirina-40-sm-50-m-170-gr-4300510",
+   "imgSource": "yans"
   },
   {
    "id": "y7460",
@@ -85591,7 +86954,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Швабра окномойка с телескопической ручкой, 95 см",
-   "slug": "shvabra-oknomoyka-s-teleskopicheskoy-ruchkoy-95-sm-71031"
+   "slug": "shvabra-oknomoyka-s-teleskopicheskoy-ruchkoy-95-sm-71031",
+   "imgSource": "yans"
   },
   {
    "id": "y8987",
@@ -85643,7 +87007,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Швабра окномойка с телескопической ручкой, 50 см",
-   "slug": "shvabra-oknomoyka-s-teleskopicheskoy-ruchkoy-50-sm-7103101"
+   "slug": "shvabra-oknomoyka-s-teleskopicheskoy-ruchkoy-50-sm-7103101",
+   "imgSource": "yans"
   },
   {
    "id": "y14642",
@@ -85694,7 +87059,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Держатель пластиковый для швабры \"Кентукки\"",
-   "slug": "derzhatel-plastikovyy-dlya-shvabry-kentukki-7107205"
+   "slug": "derzhatel-plastikovyy-dlya-shvabry-kentukki-7107205",
+   "imgSource": "yans"
   },
   {
    "id": "y56532",
@@ -85750,7 +87116,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Ведро с механическим отжимом, на колёсах, 20 л",
-   "slug": "vedro-s-mekhanicheskim-otzhimom-na-kolesakh-20-l-710101"
+   "slug": "vedro-s-mekhanicheskim-otzhimom-na-kolesakh-20-l-710101",
+   "imgSource": "yans"
   },
   {
    "id": "y56534",
@@ -85804,7 +87171,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Швабра для окон с салфеткой из микрофибры и водосгоном",
-   "slug": "shvabra-dlya-okon-s-salfetkoy-iz-mikrofibry-i-vodosgonom-7103102"
+   "slug": "shvabra-dlya-okon-s-salfetkoy-iz-mikrofibry-i-vodosgonom-7103102",
+   "imgSource": "yans"
   },
   {
    "id": "y35683",
@@ -85859,7 +87227,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Чековая термолента R-Keeper, 80 мм, 60 м, Verde Vita",
-   "slug": "chekovaya-termolenta-r-keeper-80-mm-60-m-verde-vita-8100809"
+   "slug": "chekovaya-termolenta-r-keeper-80-mm-60-m-verde-vita-8100809",
+   "imgSource": "yans"
   },
   {
    "id": "y32384",
@@ -85914,7 +87283,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Чековая термолента R-Keeper, 80 мм, 36 м, Verde Vita",
-   "slug": "chekovaya-termolenta-r-keeper-80-mm-36-m-verde-vita-8100808"
+   "slug": "chekovaya-termolenta-r-keeper-80-mm-36-m-verde-vita-8100808",
+   "imgSource": "yans"
   },
   {
    "id": "y36772",
@@ -85971,7 +87341,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Термоэтикетка для весов, наклейка 58*40 мм, 500 шт/рулон, Verde Vita",
-   "slug": "termoetiketka-dlya-vesov-nakleyka-58x40-mm-500-sht-rulon-verde-vita-8100204"
+   "slug": "termoetiketka-dlya-vesov-nakleyka-58x40-mm-500-sht-rulon-verde-vita-8100204",
+   "imgSource": "yans"
   },
   {
    "id": "y26405",
@@ -86026,7 +87397,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Скотч \"Гигант\", прозрачный, 60 мм, 150 м",
-   "slug": "skotch-gigant-prozrachnyy-60-mm-150-m-2703203"
+   "slug": "skotch-gigant-prozrachnyy-60-mm-150-m-2703203",
+   "imgSource": "yans"
   },
   {
    "id": "y32383",
@@ -86084,7 +87456,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Чековая термолента, 57 мм, 15 м, Verde Vita",
-   "slug": "chekovaya-termolenta-57-mm-15-m-verde-vita-8100604"
+   "slug": "chekovaya-termolenta-57-mm-15-m-verde-vita-8100604",
+   "imgSource": "yans"
   },
   {
    "id": "y111253",
@@ -86139,7 +87512,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Весовая лента 58х30х500 этикеток, желтая Verde Vita",
-   "slug": "vesovaya-lenta-58x30x500-etiketok-zheltaya-verde-vita-8100207"
+   "slug": "vesovaya-lenta-58x30x500-etiketok-zheltaya-verde-vita-8100207",
+   "imgSource": "yans"
   },
   {
    "id": "y35647",
@@ -86197,7 +87571,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Чековая термолента, 57 мм, 7 м, Verde Vita",
-   "slug": "chekovaya-termolenta-57-mm-7-m-verde-vita-8100605"
+   "slug": "chekovaya-termolenta-57-mm-7-m-verde-vita-8100605",
+   "imgSource": "yans"
   },
   {
    "id": "y107417",
@@ -86252,7 +87627,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Весовая лента 58х40х400 этикеток",
-   "slug": "vesovaya-lenta-58x40x400-etiketok-8100206"
+   "slug": "vesovaya-lenta-58x40x400-etiketok-8100206",
+   "imgSource": "yans"
   },
   {
    "id": "y95269",
@@ -86307,7 +87683,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Чековая лента термо 57мм*17м (24шт/уп)",
-   "slug": "chekovaya-lenta-termo-57-mm-17-m-24-sht-up-8100609"
+   "slug": "chekovaya-lenta-termo-57-mm-17-m-24-sht-up-8100609",
+   "imgSource": "yans"
   },
   {
    "id": "y82648",
@@ -86363,7 +87740,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Чековая термолента, 57 мм, 17 м, 20 шт/уп",
-   "slug": "chekovaya-termolenta-57-mm-17-m-20-sht-up-8100607"
+   "slug": "chekovaya-termolenta-57-mm-17-m-20-sht-up-8100607",
+   "imgSource": "yans"
   },
   {
    "id": "y41220",
@@ -86419,7 +87797,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Термоэтикетка для весов, наклейка 58*30 мм, 500 шт/рулон, Verde Vita",
-   "slug": "termoetiketka-dlya-vesov-nakleyka-58x30-mm-500-sht-rulon-verde-vita-8100205"
+   "slug": "termoetiketka-dlya-vesov-nakleyka-58x30-mm-500-sht-rulon-verde-vita-8100205",
+   "imgSource": "yans"
   },
   {
    "id": "y61361",
@@ -86475,7 +87854,8 @@ window.PYRA3 = {
    "hasPhoto": true,
    "variants": [],
    "nameRaw": "Чековая термолента, 57 мм, 17 м",
-   "slug": "chekovaya-termolenta-57-mm-17-m-8100606"
+   "slug": "chekovaya-termolenta-57-mm-17-m-8100606",
+   "imgSource": "yans"
   },
   {
    "id": "bag00000",
@@ -86530,7 +87910,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Шоппер хлопковый плотный 35×40 см, натуральный",
-   "slug": "shopper-khlopkovyy-plotnyy-35x40-sm-naturalnyy-p3-bag-7001"
+   "slug": "shopper-khlopkovyy-plotnyy-35x40-sm-naturalnyy-p3-bag-7001",
+   "imgSource": "none"
   },
   {
    "id": "bag00001",
@@ -86585,7 +87966,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Шоппер спанбонд с длинными ручками 38×42 см, чёрный",
-   "slug": "shopper-spanbond-s-dlinnymi-ruchkami-38x42-sm-chernyy-p3-bag-7002"
+   "slug": "shopper-spanbond-s-dlinnymi-ruchkami-38x42-sm-chernyy-p3-bag-7002",
+   "imgSource": "none"
   },
   {
    "id": "bag00002",
@@ -86640,7 +88022,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Сумка-тоут на молнии с карманом 36×32×12 см, серая",
-   "slug": "sumka-tout-na-molnii-s-karmanom-36x32x12-sm-seraya-p3-bag-7003"
+   "slug": "sumka-tout-na-molnii-s-karmanom-36x32x12-sm-seraya-p3-bag-7003",
+   "imgSource": "none"
   },
   {
    "id": "bag00003",
@@ -86695,7 +88078,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Термосумка складная для доставки 30×25×20 см, синяя",
-   "slug": "termosumka-skladnaya-dlya-dostavki-30x25x20-sm-sinyaya-p3-bag-7004"
+   "slug": "termosumka-skladnaya-dlya-dostavki-30x25x20-sm-sinyaya-p3-bag-7004",
+   "imgSource": "none"
   },
   {
    "id": "bag00004",
@@ -86750,7 +88134,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Сумка хозяйственная клетчатая на молнии 50×40 см",
-   "slug": "sumka-khozyaystvennaya-kletchataya-na-molnii-50x40-sm-p3-bag-7005"
+   "slug": "sumka-khozyaystvennaya-kletchataya-na-molnii-50x40-sm-p3-bag-7005",
+   "imgSource": "none"
   },
   {
    "id": "bag00005",
@@ -86805,7 +88190,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Органайзер дорожный для документов и кабелей, чёрный",
-   "slug": "organayzer-dorozhnyy-dlya-dokumentov-i-kabeley-chernyy-p3-bag-7006"
+   "slug": "organayzer-dorozhnyy-dlya-dokumentov-i-kabeley-chernyy-p3-bag-7006",
+   "imgSource": "none"
   },
   {
    "id": "bag00006",
@@ -86860,7 +88246,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Косметичка дорожная прозрачная на молнии 22×15 см",
-   "slug": "kosmetichka-dorozhnaya-prozrachnaya-na-molnii-22x15-sm-p3-bag-7007"
+   "slug": "kosmetichka-dorozhnaya-prozrachnaya-na-molnii-22x15-sm-p3-bag-7007",
+   "imgSource": "none"
   },
   {
    "id": "bag00007",
@@ -86915,7 +88302,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Рюкзак-мешок спортивный со шнурком 34×42 см, синий",
-   "slug": "ryukzak-meshok-sportivnyy-so-shnurkom-34x42-sm-siniy-p3-bag-7008"
+   "slug": "ryukzak-meshok-sportivnyy-so-shnurkom-34x42-sm-siniy-p3-bag-7008",
+   "imgSource": "none"
   },
   {
    "id": "txt00007",
@@ -86970,7 +88358,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Полотенце махровое гостиничное 50×90 см, 450 г/м², белое",
-   "slug": "polotentse-makhrovoe-gostinichnoe-50x90-sm-450-g-m-beloe-p3-txt-7009"
+   "slug": "polotentse-makhrovoe-gostinichnoe-50x90-sm-450-g-m-beloe-p3-txt-7009",
+   "imgSource": "none"
   },
   {
    "id": "txt00008",
@@ -87025,7 +88414,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Полотенце махровое банное 70×140 см, 500 г/м², белое",
-   "slug": "polotentse-makhrovoe-bannoe-70x140-sm-500-g-m-beloe-p3-txt-7010"
+   "slug": "polotentse-makhrovoe-bannoe-70x140-sm-500-g-m-beloe-p3-txt-7010",
+   "imgSource": "none"
   },
   {
    "id": "txt00009",
@@ -87080,7 +88470,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Полотенце кухонное вафельное 40×60 см, клетка, 10 шт/уп",
-   "slug": "polotentse-kukhonnoe-vafelnoe-40x60-sm-kletka-10-sht-up-p3-txt-7011"
+   "slug": "polotentse-kukhonnoe-vafelnoe-40x60-sm-kletka-10-sht-up-p3-txt-7011",
+   "imgSource": "none"
   },
   {
    "id": "txt0000a",
@@ -87135,7 +88526,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Полотенце для лица 30×50 см, махра, серое, 12 шт/уп",
-   "slug": "polotentse-dlya-litsa-30x50-sm-makhra-seroe-12-sht-up-p3-txt-7012"
+   "slug": "polotentse-dlya-litsa-30x50-sm-makhra-seroe-12-sht-up-p3-txt-7012",
+   "imgSource": "none"
   },
   {
    "id": "txt0000b",
@@ -87190,7 +88582,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Салфетка махровая для рук HoReCa 30×30 см, 20 шт/уп",
-   "slug": "salfetka-makhrovaya-dlya-ruk-horeca-30x30-sm-20-sht-up-p3-txt-7013"
+   "slug": "salfetka-makhrovaya-dlya-ruk-horeca-30x30-sm-20-sht-up-p3-txt-7013",
+   "imgSource": "none"
   },
   {
    "id": "txt0000c",
@@ -87245,7 +88638,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Полотенце из микрофибры быстросохнущее 50×100 см, синее",
-   "slug": "polotentse-iz-mikrofibry-bystrosokhnuschee-50x100-sm-sinee-p3-txt-7014"
+   "slug": "polotentse-iz-mikrofibry-bystrosokhnuschee-50x100-sm-sinee-p3-txt-7014",
+   "imgSource": "none"
   },
   {
    "id": "txt0000d",
@@ -87300,7 +88694,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Набор банный: полотенце 70×140 + 50×90 см, графит",
-   "slug": "nabor-bannyy-polotentse-70x140-50x90-sm-grafit-p3-txt-7015"
+   "slug": "nabor-bannyy-polotentse-70x140-50x90-sm-grafit-p3-txt-7015",
+   "imgSource": "none"
   },
   {
    "id": "txt0000e",
@@ -87355,7 +88750,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Коврик махровый для ног гостиничный 50×70 см, 650 г/м²",
-   "slug": "kovrik-makhrovyy-dlya-nog-gostinichnyy-50x70-sm-650-g-m-p3-txt-7016"
+   "slug": "kovrik-makhrovyy-dlya-nog-gostinichnyy-50x70-sm-650-g-m-p3-txt-7016",
+   "imgSource": "none"
   },
   {
    "id": "txt0000f",
@@ -87410,7 +88806,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Полотенце-тюрбан для сушки волос на пуговице, розовое",
-   "slug": "polotentse-tyurban-dlya-sushki-volos-na-pugovitse-rozovoe-p3-txt-7017"
+   "slug": "polotentse-tyurban-dlya-sushki-volos-na-pugovitse-rozovoe-p3-txt-7017",
+   "imgSource": "none"
   },
   {
    "id": "txt00010",
@@ -87465,7 +88862,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Халат вафельный гостиничный универсальный L/XL, белый",
-   "slug": "khalat-vafelnyy-gostinichnyy-universalnyy-l-xl-belyy-p3-txt-7018"
+   "slug": "khalat-vafelnyy-gostinichnyy-universalnyy-l-xl-belyy-p3-txt-7018",
+   "imgSource": "none"
   },
   {
    "id": "vsh00010",
@@ -87520,7 +88918,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Вешалка-плечики деревянная с перекладиной 44 см, 10 шт",
-   "slug": "veshalka-plechiki-derevyannaya-s-perekladinoy-44-sm-10-sht-p3-vsh-7019"
+   "slug": "veshalka-plechiki-derevyannaya-s-perekladinoy-44-sm-10-sht-p3-vsh-7019",
+   "imgSource": "none"
   },
   {
    "id": "vsh00011",
@@ -87575,7 +88974,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Вешалка металлическая с прищепками для брюк 30 см, 10 шт",
-   "slug": "veshalka-metallicheskaya-s-prischepkami-dlya-bryuk-30-sm-10-sht-p3-vsh-7020"
+   "slug": "veshalka-metallicheskaya-s-prischepkami-dlya-bryuk-30-sm-10-sht-p3-vsh-7020",
+   "imgSource": "none"
   },
   {
    "id": "vsh00012",
@@ -87630,7 +89030,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Чехол для верхней одежды на молнии 60×130 см, прозрачный",
-   "slug": "chekhol-dlya-verkhney-odezhdy-na-molnii-60x130-sm-prozrachnyy-p3-vsh-7021"
+   "slug": "chekhol-dlya-verkhney-odezhdy-na-molnii-60x130-sm-prozrachnyy-p3-vsh-7021",
+   "imgSource": "none"
   },
   {
    "id": "vsh00013",
@@ -87685,7 +89086,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Кофр для хранения вещей с окошком 50×40×30 см, серый",
-   "slug": "kofr-dlya-khraneniya-veschey-s-okoshkom-50x40x30-sm-seryy-p3-vsh-7022"
+   "slug": "kofr-dlya-khraneniya-veschey-s-okoshkom-50x40x30-sm-seryy-p3-vsh-7022",
+   "imgSource": "none"
   },
   {
    "id": "vsh00014",
@@ -87740,7 +89142,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Вакуумный пакет для хранения одежды 70×100 см, 5 шт/уп",
-   "slug": "vakuumnyy-paket-dlya-khraneniya-odezhdy-70x100-sm-5-sht-up-p3-vsh-7023"
+   "slug": "vakuumnyy-paket-dlya-khraneniya-odezhdy-70x100-sm-5-sht-up-p3-vsh-7023",
+   "imgSource": "none"
   },
   {
    "id": "toy00014",
@@ -87795,7 +89198,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Кубик-головоломка скоростной 3×3 классический, 56 мм",
-   "slug": "kubik-golovolomka-skorostnoy-3x3-klassicheskiy-56-mm-p3-toy-7024"
+   "slug": "kubik-golovolomka-skorostnoy-3x3-klassicheskiy-56-mm-p3-toy-7024",
+   "imgSource": "none"
   },
   {
    "id": "toy00015",
@@ -87850,7 +89254,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Пазл картонный 500 элементов «Пейзажи Казахстана»",
-   "slug": "pazl-kartonnyy-500-elementov-peyzazhi-kazakhstana-p3-toy-7025"
+   "slug": "pazl-kartonnyy-500-elementov-peyzazhi-kazakhstana-p3-toy-7025",
+   "imgSource": "none"
   },
   {
    "id": "toy00016",
@@ -87905,7 +89310,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Головоломка деревянная «Тетрис» развивающая, 40 деталей",
-   "slug": "golovolomka-derevyannaya-tetris-razvivayuschaya-40-detaley-p3-toy-7026"
+   "slug": "golovolomka-derevyannaya-tetris-razvivayuschaya-40-detaley-p3-toy-7026",
+   "imgSource": "none"
   },
   {
    "id": "toy00017",
@@ -87960,7 +89366,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Конструктор магнитный 36 деталей в кейсе",
-   "slug": "konstruktor-magnitnyy-36-detaley-v-keyse-p3-toy-7027"
+   "slug": "konstruktor-magnitnyy-36-detaley-v-keyse-p3-toy-7027",
+   "imgSource": "none"
   },
   {
    "id": "toy00018",
@@ -88015,7 +89422,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Настольная игра «Дженга» деревянная башня, 54 бруска",
-   "slug": "nastolnaya-igra-dzhenga-derevyannaya-bashnya-54-bruska-p3-toy-7028"
+   "slug": "nastolnaya-igra-dzhenga-derevyannaya-bashnya-54-bruska-p3-toy-7028",
+   "imgSource": "none"
   },
   {
    "id": "toy00019",
@@ -88070,7 +89478,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Пятнашки классические дорожные, пластик",
-   "slug": "pyatnashki-klassicheskie-dorozhnye-plastik-p3-toy-7029"
+   "slug": "pyatnashki-klassicheskie-dorozhnye-plastik-p3-toy-7029",
+   "imgSource": "none"
   },
   {
    "id": "toy0001a",
@@ -88125,7 +89534,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Металлическая головоломка-змейка набор 6 шт в блистере",
-   "slug": "metallicheskaya-golovolomka-zmeyka-nabor-6-sht-v-blistere-p3-toy-7030"
+   "slug": "metallicheskaya-golovolomka-zmeyka-nabor-6-sht-v-blistere-p3-toy-7030",
+   "imgSource": "none"
   },
   {
    "id": "toy0001b",
@@ -88180,7 +89590,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Календарь-планер настольный магнитный вечный, чёрный",
-   "slug": "kalendar-planer-nastolnyy-magnitnyy-vechnyy-chernyy-p3-toy-7031"
+   "slug": "kalendar-planer-nastolnyy-magnitnyy-vechnyy-chernyy-p3-toy-7031",
+   "imgSource": "none"
   },
   {
    "id": "toy0001c",
@@ -88235,7 +89646,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Мозаика детская 3D с кнопками 120 деталей",
-   "slug": "mozaika-detskaya-3d-s-knopkami-120-detaley-p3-toy-7032"
+   "slug": "mozaika-detskaya-3d-s-knopkami-120-detaley-p3-toy-7032",
+   "imgSource": "none"
   },
   {
    "id": "gft0001c",
@@ -88290,7 +89702,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Набор для творчества «Роспись по дереву», краски + кисти",
-   "slug": "nabor-dlya-tvorchestva-rospis-po-derevu-kraski-kisti-p3-gft-7033"
+   "slug": "nabor-dlya-tvorchestva-rospis-po-derevu-kraski-kisti-p3-gft-7033",
+   "imgSource": "none"
   },
   {
    "id": "gft0001d",
@@ -88345,7 +89758,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Набор фломастеров в чемоданчике 48 цветов",
-   "slug": "nabor-flomasterov-v-chemodanchike-48-tsvetov-p3-gft-7034"
+   "slug": "nabor-flomasterov-v-chemodanchike-48-tsvetov-p3-gft-7034",
+   "imgSource": "none"
   },
   {
    "id": "gft0001e",
@@ -88400,7 +89814,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Скетчбук А5 твёрдый переплёт 80 листов + линеры",
-   "slug": "sketchbuk-a5-tverdyy-pereplet-80-listov-linery-p3-gft-7035"
+   "slug": "sketchbuk-a5-tverdyy-pereplet-80-listov-linery-p3-gft-7035",
+   "imgSource": "none"
   },
   {
    "id": "gft0001f",
@@ -88455,7 +89870,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Набор для лепки: воздушный пластилин 24 цвета + стеки",
-   "slug": "nabor-dlya-lepki-vozdushnyy-plastilin-24-tsveta-steki-p3-gft-7036"
+   "slug": "nabor-dlya-lepki-vozdushnyy-plastilin-24-tsveta-steki-p3-gft-7036",
+   "imgSource": "none"
   },
   {
    "id": "gft00020",
@@ -88510,7 +89926,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Подарочный бокс с антистресс-сквишами, 6 шт",
-   "slug": "podarochnyy-boks-s-antistress-skvishami-6-sht-p3-gft-7037"
+   "slug": "podarochnyy-boks-s-antistress-skvishami-6-sht-p3-gft-7037",
+   "imgSource": "none"
   },
   {
    "id": "gft00021",
@@ -88565,7 +89982,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Набор для создания браслетов из бусин в органайзере",
-   "slug": "nabor-dlya-sozdaniya-brasletov-iz-busin-v-organayzere-p3-gft-7038"
+   "slug": "nabor-dlya-sozdaniya-brasletov-iz-busin-v-organayzere-p3-gft-7038",
+   "imgSource": "none"
   },
   {
    "id": "gft00022",
@@ -88620,7 +90038,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Раскраска-антистресс большая 64 стр + карандаши 12 цв",
-   "slug": "raskraska-antistress-bolshaya-64-str-karandashi-12-tsv-p3-gft-7039"
+   "slug": "raskraska-antistress-bolshaya-64-str-karandashi-12-tsv-p3-gft-7039",
+   "imgSource": "none"
   },
   {
    "id": "gft00023",
@@ -88675,7 +90094,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Картина по номерам 40×50 см на подрамнике с кистями",
-   "slug": "kartina-po-nomeram-40x50-sm-na-podramnike-s-kistyami-p3-gft-7040"
+   "slug": "kartina-po-nomeram-40x50-sm-na-podramnike-s-kistyami-p3-gft-7040",
+   "imgSource": "none"
   },
   {
    "id": "sld00023",
@@ -88730,7 +90150,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Следки хлопковые с силиконовой пяткой р.36–41, чёрные, 10 пар",
-   "slug": "sledki-khlopkovye-s-silikonovoy-pyatkoy-r-36-41-chernye-10-par-p3-sld-7041"
+   "slug": "sledki-khlopkovye-s-silikonovoy-pyatkoy-r-36-41-chernye-10-par-p3-sld-7041",
+   "imgSource": "none"
   },
   {
    "id": "sld00024",
@@ -88785,7 +90206,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Следки хлопковые с силиконовой пяткой р.36–41, белые, 10 пар",
-   "slug": "sledki-khlopkovye-s-silikonovoy-pyatkoy-r-36-41-belye-10-par-p3-sld-7042"
+   "slug": "sledki-khlopkovye-s-silikonovoy-pyatkoy-r-36-41-belye-10-par-p3-sld-7042",
+   "imgSource": "none"
   },
   {
    "id": "sld00025",
@@ -88840,7 +90262,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Следки мужские укороченные невидимки р.41–46, серые, 10 пар",
-   "slug": "sledki-muzhskie-ukorochennye-nevidimki-r-41-46-serye-10-par-p3-sld-7043"
+   "slug": "sledki-muzhskie-ukorochennye-nevidimki-r-41-46-serye-10-par-p3-sld-7043",
+   "imgSource": "none"
   },
   {
    "id": "sld00026",
@@ -88895,7 +90318,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Гольфы спортивные компрессионные р.38–44, чёрные, 6 пар",
-   "slug": "golfy-sportivnye-kompressionnye-r-38-44-chernye-6-par-p3-sld-7044"
+   "slug": "golfy-sportivnye-kompressionnye-r-38-44-chernye-6-par-p3-sld-7044",
+   "imgSource": "none"
   },
   {
    "id": "sld00027",
@@ -88950,7 +90374,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Гольфы женские плотные в рубчик р.36–40, бежевые, 10 пар",
-   "slug": "golfy-zhenskie-plotnye-v-rubchik-r-36-40-bezhevye-10-par-p3-sld-7045"
+   "slug": "golfy-zhenskie-plotnye-v-rubchik-r-36-40-bezhevye-10-par-p3-sld-7045",
+   "imgSource": "none"
   },
   {
    "id": "sld00028",
@@ -89005,7 +90430,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Следки капроновые с хлопковой стопой бежевые, 20 пар/уп",
-   "slug": "sledki-kapronovye-s-khlopkovoy-stopoy-bezhevye-20-par-up-p3-sld-7046"
+   "slug": "sledki-kapronovye-s-khlopkovoy-stopoy-bezhevye-20-par-up-p3-sld-7046",
+   "imgSource": "none"
   },
   {
    "id": "sld00029",
@@ -89060,7 +90486,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Носки-следки бамбуковые антибактериальные р.37–42, 12 пар",
-   "slug": "noski-sledki-bambukovye-antibakterialnye-r-37-42-12-par-p3-sld-7047"
+   "slug": "noski-sledki-bambukovye-antibakterialnye-r-37-42-12-par-p3-sld-7047",
+   "imgSource": "none"
   },
   {
    "id": "sld0002a",
@@ -89115,7 +90542,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Гольфы высокие футбольные с защитой р.39–45, белые, 6 пар",
-   "slug": "golfy-vysokie-futbolnye-s-zaschitoy-r-39-45-belye-6-par-p3-sld-7048"
+   "slug": "golfy-vysokie-futbolnye-s-zaschitoy-r-39-45-belye-6-par-p3-sld-7048",
+   "imgSource": "none"
   },
   {
    "id": "sld0002b",
@@ -89170,7 +90598,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Следки тёплые с начёсом домашние р.36–41, микс, 10 пар",
-   "slug": "sledki-teplye-s-nachesom-domashnie-r-36-41-miks-10-par-p3-sld-7049"
+   "slug": "sledki-teplye-s-nachesom-domashnie-r-36-41-miks-10-par-p3-sld-7049",
+   "imgSource": "none"
   },
   {
    "id": "uhd0002b",
@@ -89225,7 +90654,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Ролик липкий для чистки одежды 60 слоёв + 2 сменных блока",
-   "slug": "rolik-lipkiy-dlya-chistki-odezhdy-60-sloev-2-smennykh-bloka-p3-uhd-7050"
+   "slug": "rolik-lipkiy-dlya-chistki-odezhdy-60-sloev-2-smennykh-bloka-p3-uhd-7050",
+   "imgSource": "none"
   },
   {
    "id": "uhd0002c",
@@ -89280,7 +90710,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Антистатик для одежды спрей 200 мл без запаха",
-   "slug": "antistatik-dlya-odezhdy-sprey-200-ml-bez-zapakha-p3-uhd-7051"
+   "slug": "antistatik-dlya-odezhdy-sprey-200-ml-bez-zapakha-p3-uhd-7051",
+   "imgSource": "none"
   },
   {
    "id": "uhd0002d",
@@ -89335,7 +90766,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Сетка для бережной стирки белья на молнии 40×50 см",
-   "slug": "setka-dlya-berezhnoy-stirki-belya-na-molnii-40x50-sm-p3-uhd-7052"
+   "slug": "setka-dlya-berezhnoy-stirki-belya-na-molnii-40x50-sm-p3-uhd-7052",
+   "imgSource": "none"
   },
   {
    "id": "uhd0002e",
@@ -89390,7 +90822,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Прищепки бельевые пластиковые усиленные, 24 шт/уп, микс",
-   "slug": "prischepki-belevye-plastikovye-usilennye-24-sht-up-miks-p3-uhd-7053"
+   "slug": "prischepki-belevye-plastikovye-usilennye-24-sht-up-miks-p3-uhd-7053",
+   "imgSource": "none"
   },
   {
    "id": "uhd0002f",
@@ -89445,7 +90878,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Щётка для замши и нубука комбинированная с ластиком",
-   "slug": "schetka-dlya-zamshi-i-nubuka-kombinirovannaya-s-lastikom-p3-uhd-7054"
+   "slug": "schetka-dlya-zamshi-i-nubuka-kombinirovannaya-s-lastikom-p3-uhd-7054",
+   "imgSource": "none"
   },
   {
    "id": "uhd00030",
@@ -89500,7 +90934,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Губка-блеск для обуви с дозатором бесцветная",
-   "slug": "gubka-blesk-dlya-obuvi-s-dozatorom-bestsvetnaya-p3-uhd-7055"
+   "slug": "gubka-blesk-dlya-obuvi-s-dozatorom-bestsvetnaya-p3-uhd-7055",
+   "imgSource": "none"
   },
   {
    "id": "uhd00031",
@@ -89555,7 +90990,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Машинка для удаления катышков аккумуляторная USB",
-   "slug": "mashinka-dlya-udaleniya-katyshkov-akkumulyatornaya-usb-p3-uhd-7056"
+   "slug": "mashinka-dlya-udaleniya-katyshkov-akkumulyatornaya-usb-p3-uhd-7056",
+   "imgSource": "none"
   },
   {
    "id": "mch00031",
@@ -89610,7 +91046,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Губки кухонные профильные с жёстким слоем, 10 шт/уп",
-   "slug": "gubki-kukhonnye-profilnye-s-zhestkim-sloem-10-sht-up-p3-mch-7057"
+   "slug": "gubki-kukhonnye-profilnye-s-zhestkim-sloem-10-sht-up-p3-mch-7057",
+   "imgSource": "none"
   },
   {
    "id": "mch00032",
@@ -89665,7 +91102,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Мочалка металлическая спиральная для посуды, 6 шт/уп",
-   "slug": "mochalka-metallicheskaya-spiralnaya-dlya-posudy-6-sht-up-p3-mch-7058"
+   "slug": "mochalka-metallicheskaya-spiralnaya-dlya-posudy-6-sht-up-p3-mch-7058",
+   "imgSource": "none"
   },
   {
    "id": "mch00033",
@@ -89720,7 +91158,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Губка меламиновая для сложных загрязнений 10×6×2 см, 10 шт",
-   "slug": "gubka-melaminovaya-dlya-slozhnykh-zagryazneniy-10x6x2-sm-10-sht-p3-mch-7059"
+   "slug": "gubka-melaminovaya-dlya-slozhnykh-zagryazneniy-10x6x2-sm-10-sht-p3-mch-7059",
+   "imgSource": "none"
   },
   {
    "id": "mch00034",
@@ -89775,7 +91214,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Мочалка банная сетчатая с ручками, цвет ассорти",
-   "slug": "mochalka-bannaya-setchataya-s-ruchkami-tsvet-assorti-p3-mch-7060"
+   "slug": "mochalka-bannaya-setchataya-s-ruchkami-tsvet-assorti-p3-mch-7060",
+   "imgSource": "none"
   },
   {
    "id": "mch00035",
@@ -89830,7 +91270,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Салфетка целлюлозная влаговпитывающая 18×20 см, 5 шт/уп",
-   "slug": "salfetka-tsellyuloznaya-vlagovpityvayuschaya-18x20-sm-5-sht-up-p3-mch-7061"
+   "slug": "salfetka-tsellyuloznaya-vlagovpityvayuschaya-18x20-sm-5-sht-up-p3-mch-7061",
+   "imgSource": "none"
   },
   {
    "id": "mch00036",
@@ -89885,7 +91326,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Щётка утюжок для чистки ковров и мебели, пластик",
-   "slug": "schetka-utyuzhok-dlya-chistki-kovrov-i-mebeli-plastik-p3-mch-7062"
+   "slug": "schetka-utyuzhok-dlya-chistki-kovrov-i-mebeli-plastik-p3-mch-7062",
+   "imgSource": "none"
   },
   {
    "id": "elc00036",
@@ -89940,7 +91382,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Батарейки алкалиновые AA (LR6) 1.5V, блистер 10 шт",
-   "slug": "batareyki-alkalinovye-aa-lr6-1-5v-blister-10-sht-p3-elc-7063"
+   "slug": "batareyki-alkalinovye-aa-lr6-1-5v-blister-10-sht-p3-elc-7063",
+   "imgSource": "none"
   },
   {
    "id": "elc00037",
@@ -89995,7 +91438,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Батарейки алкалиновые AAA (LR03) 1.5V, блистер 10 шт",
-   "slug": "batareyki-alkalinovye-aaa-lr03-1-5v-blister-10-sht-p3-elc-7064"
+   "slug": "batareyki-alkalinovye-aaa-lr03-1-5v-blister-10-sht-p3-elc-7064",
+   "imgSource": "none"
   },
   {
    "id": "elc00038",
@@ -90050,7 +91494,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Сетевой фильтр 5 розеток с выключателем 3 м, белый",
-   "slug": "setevoy-filtr-5-rozetok-s-vyklyuchatelem-3-m-belyy-p3-elc-7065"
+   "slug": "setevoy-filtr-5-rozetok-s-vyklyuchatelem-3-m-belyy-p3-elc-7065",
+   "imgSource": "none"
   },
   {
    "id": "elc00039",
@@ -90105,7 +91550,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Лампа светодиодная LED E27 12W 4000K, нейтральный свет",
-   "slug": "lampa-svetodiodnaya-led-e27-12w-4000k-neytralnyy-svet-p3-elc-7066"
+   "slug": "lampa-svetodiodnaya-led-e27-12w-4000k-neytralnyy-svet-p3-elc-7066",
+   "imgSource": "none"
   },
   {
    "id": "elc0003a",
@@ -90160,7 +91606,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Фонарь ручной светодиодный аккумуляторный с USB-зарядкой",
-   "slug": "fonar-ruchnoy-svetodiodnyy-akkumulyatornyy-s-usb-zaryadkoy-p3-elc-7067"
+   "slug": "fonar-ruchnoy-svetodiodnyy-akkumulyatornyy-s-usb-zaryadkoy-p3-elc-7067",
+   "imgSource": "none"
   },
   {
    "id": "elc0003b",
@@ -90215,7 +91662,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Тройник электрический с заземлением 16A, белый",
-   "slug": "troynik-elektricheskiy-s-zazemleniem-16a-belyy-p3-elc-7068"
+   "slug": "troynik-elektricheskiy-s-zazemleniem-16a-belyy-p3-elc-7068",
+   "imgSource": "none"
   },
   {
    "id": "spr0003b",
@@ -90270,7 +91718,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Наколенники волейбольные эластичные с защитной вставкой, чёрные",
-   "slug": "nakolenniki-voleybolnye-elastichnye-s-zaschitnoy-vstavkoy-chernye-p3-spr-7069"
+   "slug": "nakolenniki-voleybolnye-elastichnye-s-zaschitnoy-vstavkoy-chernye-p3-spr-7069",
+   "imgSource": "none"
   },
   {
    "id": "spr0003c",
@@ -90325,7 +91774,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Бинт эластичный спортивный для запястья с петлёй 8×45 см",
-   "slug": "bint-elastichnyy-sportivnyy-dlya-zapyastya-s-petley-8x45-sm-p3-spr-7070"
+   "slug": "bint-elastichnyy-sportivnyy-dlya-zapyastya-s-petley-8x45-sm-p3-spr-7070",
+   "imgSource": "none"
   },
   {
    "id": "spr0003d",
@@ -90380,7 +91830,8 @@ window.PYRA3 = {
    "hasPhoto": false,
    "variants": [],
    "nameRaw": "Перчатки для фитнеса и турника с фиксацией запястья, L",
-   "slug": "perchatki-dlya-fitnesa-i-turnika-s-fiksatsiey-zapyastya-l-p3-spr-7071"
+   "slug": "perchatki-dlya-fitnesa-i-turnika-s-fiksatsiey-zapyastya-l-p3-spr-7071",
+   "imgSource": "none"
   }
  ]
 };
