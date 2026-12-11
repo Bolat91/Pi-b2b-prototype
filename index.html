@@ -18,94 +18,37 @@
 <a class="skip-link" href="#main">К содержимому</a>
 <div id="chrome-header"></div>
 <main id="main">
+<h1 class="sr-only">Оптовый поставщик упаковки, хозтоваров и сезонного ассортимента в Алматы</h1>
 
-<!-- ------------------------------------------------------------- hero -->
-<div class="hero">
-  <div class="wrap hero-in">
-    <div>
-      <span class="eyebrow">Оптовый поставщик · Алматы</span>
-      <h1>Упаковка и расходники <em>оптом</em>: от 10 упаковок</h1>
-      <p><span id="hero-count">1 500+</span> позиций на складе в Алматы. Три порога цены: от 10, от 20 и от 50 упаковок. Для юрлиц и ИП: заказ списком из Excel, счёт и накладные, доставка по Алматы своим транспортом, по регионам — курьерскими службами.</p>
-      <div class="hero-cta">
-        <a class="btn btn-primary btn-lg" href="pricing.html">Открыть прайс-лист B2B</a>
-        <a class="btn btn-ghost btn-lg" href="catalog.html" id="hero-cat-link">Каталог</a>
-      </div>
-      <div class="hero-stats">
-        <div><b id="hero-sku">1 500+</b><span>SKU на складе</span></div>
-        <div><b>10 / 20 / 50+</b><span>упаковок — пороги цены</span></div>
-        <div><b>от 10 уп</b><span>минимальный опт</span></div>
-        <div><b>Алматы</b><span>своя доставка, регионы — курьером</span></div>
-      </div>
-    </div>
-    <div class="hero-media">
-      <img src="assets/banner-main.jpg" alt="Оптовый склад упаковки и новогоднего ассортимента" />
-      <div class="hero-badge">
-        <b>Минимальный заказ 100 000 ₸</b>
-        Опт от 10 упаковок · оплата по счёту
-      </div>
-    </div>
+<!-- ------------------------------------------------- слайдер (наш стиль) -->
+<section class="hs-stage">
+  <div class="hs-vp">
+    <div class="hs-track" id="hs-track"></div>
+    <button class="hs-arr prev" id="hs-prev" aria-label="Предыдущий слайд">‹</button>
+    <button class="hs-arr next" id="hs-next" aria-label="Следующий слайд">›</button>
   </div>
-</div>
-
-<!-- -------------------------------------------------------- B2B-механики -->
-<section>
-  <div class="wrap">
-    <div class="sec-head"><h2 class="serif">Как мы работаем с оптовиками</h2></div>
-    <p class="sec-sub">Четыре инструмента, которые экономят время закупщика.</p>
-    <div class="tiles">
-      <a class="tile" href="pricing.html">
-        <b>Прайс-лист</b>
-        <span>Все позиции одной таблицей: цены от 10, от 20 и от 50 упаковок, цена за штуку и наличие.</span>
-        <em>Выгрузка в CSV →</em>
-      </a>
-      <a class="tile" href="catalog.html">
-        <b>Заказ списком</b>
-        <span>Загрузите Excel или вставьте артикулы и количество — заказ соберётся сам.</span>
-        <em>Открыть каталог →</em>
-      </a>
-      <a class="tile" href="product.html?id=2d7413b4">
-        <b>Штрихкоды EAN-13</b>
-        <span>Готовый штрихкод у каждой позиции — этикетку можно скачать в SVG и распечатать.</span>
-        <em>Пример карточки →</em>
-      </a>
-      <a class="tile" href="account.html#terms">
-        <b>Своя доставка</b>
-        <span>По Алматы доставляем своим транспортом, в другие города — курьерскими службами.</span>
-        <em>Условия →</em>
-      </a>
-    </div>
-  </div>
+  <div class="hs-dots" id="hs-dots"></div>
 </section>
 
-<!-- ------------------------------------------------------------ категории -->
-<section>
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 class="serif">Категории</h2>
-      <a class="sec-more" href="catalog.html">Весь каталог →</a>
-    </div>
-    <p class="sec-sub">Восемь направлений, 20 подкатегорий. Нажмите на категорию, чтобы открыть отфильтрованный каталог.</p>
-    <div class="tiles" id="cat-tiles"></div>
-  </div>
-</section>
+<!-- ------------------------------------------------------ тело страницы -->
+<div class="hs-sheet">
 
-<!-- --------------------------------------------------------------- Наурыз -->
-<section style="padding-top:0">
   <div class="wrap">
-    <div class="feature">
-      <div class="feature-img"><img src="assets/banner-nauryz.jpg" alt="Новогодний ассортимент к Наурызу" /></div>
-      <div class="feature-body">
-        <span class="eyebrow">Событие · открыто для подключения</span>
-        <h3>Наурыз 2027 — сезонная подборка с ранним доступом</h3>
-        <p>77 позиций новогоднего ассортимента объединены в один заказ с общей скидкой от 3%. Партнёры, подключившиеся до 15 февраля, получают ранний доступ к остаткам и фиксированную цену на весь сезон.</p>
-        <a class="btn btn-primary" href="market.html">Открыть подборку Наурыз</a>
+    <div class="hs-stats" id="hs-stats"></div>
+  </div>
+
+  <section class="hs-sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="serif">Категории опта</h2>
+        <a class="sec-more" href="catalog.html">Весь каталог →</a>
       </div>
+      <p class="sec-sub" id="hs-cats-sub">Направления, по которым закупают чаще всего. Нажмите на категорию — каталог откроется уже отфильтрованным.</p>
+      <div class="tiles" id="hs-cats"></div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ------------------------------------------------------ лента «Обратите внимание» -->
-<section style="padding-top:0" id="feed-sec">
+  <section class="hs-sec" id="feed-sec">
   <div class="wrap">
     <div class="sec-head">
       <h2 class="serif">Обратите внимание</h2>
@@ -123,86 +66,196 @@
   </div>
 </section>
 
-<!-- ------------------------------------------------------- B2B-блок-CTA -->
-<section style="padding-top:0">
-  <div class="wrap">
-    <div class="feature" style="grid-template-columns:1fr 1fr">
-      <div class="feature-body" style="padding:38px 30px 38px 34px">
-        <span class="eyebrow">Для бизнеса</span>
-        <h3>Работаем с юрлицами, ИП и бюджетными организациями</h3>
-        <p>Счёт и закрывающие документы по каждому заказу, участие в тендерах и госзакупках, персональный менеджер по ключевым категориям.</p>
-        <a class="btn btn-primary" href="suppliers.html">Условия для бизнеса</a>
-      </div>
-      <div class="feature-img"><img src="assets/banner-bags.jpg" alt="Упаковка для HoReCa" /></div>
-    </div>
-  </div>
-</section>
-
-<section id="faq">
-  <div class="wrap">
-    <div class="sec-head"><h2 class="serif">Условия и частые вопросы</h2><a class="more" href="suppliers.html#delivery">Все условия →</a></div>
-    <div class="faq-grid">
-      <div class="faq-terms">
-        <div><span>Минимальный заказ</span><b>100 000 ₸</b></div>
-        <div><span>По каждой позиции</span><b>от 10 упаковок</b></div>
-        <div><span>Пороги цены</span><b>10 · 20 · 50+ уп</b></div>
-        <div><span>Оплата</span><b>по счёту, до отгрузки</b></div>
-        <div><span>Доставка</span><b>Алматы — своя, регионы — курьером</b></div>
-        <div><span>Образцы</span><b>платно, по счёту</b></div>
-      </div>
-      <div class="faq-list">
-        <details><summary>Продаёте ли вы поштучно или в розницу?</summary><p>Нет. Только опт для юрлиц и ИП: от 10 упаковок по позиции и от 100 000 ₸ на заказ.</p></details>
-        <details><summary>Как считается цена?</summary><p>Цена указана за упаковку. Чем больше упаковок одной позиции — от 10, от 20, от 50 — тем ниже цена. Цена за штуку показана на карточке.</p></details>
-        <details><summary>Что значит «есть», «мало», «под заказ»?</summary><p>«Есть» — позиция на складе в Алматы. «Мало» — остаток ограничен, менеджер подтвердит количество. «Под заказ» — привозим по запросу, срок уточняет менеджер.</p></details>
-        <details><summary>Как оплатить и получить документы?</summary><p>После заказа менеджер подтверждает наличие и присылает счёт. Отгрузка — после оплаты. Счёт и закрывающие документы — в личном кабинете.</p></details>
-        <details><summary>Как вы доставляете?</summary><p>По Алматы — собственным транспортом. В другие города — курьерскими службами, трек-номер сообщаем после отправки. Самовывоз со склада на ул. Канахина 5.</p></details>
-        <details><summary>Можно ли получить образец?</summary><p>Да, образцы платные: оплата по счёту до отправки. <a href="samples.html">Оставить заявку на образцы</a>.</p></details>
-        <details><summary>Нужна цена на объём выше 50 упаковок или тендер?</summary><p>Напишите в <a href="contacts.html">отдел продаж</a> или в WhatsApp — рассчитаем индивидуально.</p></details>
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head"><h2 class="serif">Условия и частые вопросы</h2><a class="more" href="suppliers.html#delivery">Все условия →</a></div>
+      <div class="faq-grid">
+        <div class="faq-terms">
+          <div><span>Минимальный заказ</span><b>100 000 ₸</b></div>
+          <div><span>По каждой позиции</span><b>от 10 упаковок</b></div>
+          <div><span>Пороги цены</span><b>10 · 20 · 50+ уп</b></div>
+          <div><span>Оплата</span><b>по счёту, до отгрузки</b></div>
+          <div><span>Доставка</span><b>Алматы — своя, регионы — курьером</b></div>
+          <div><span>Образцы</span><b>платно, по счёту</b></div>
+        </div>
+        <div class="faq-list">
+          <details><summary>Продаёте ли вы поштучно или в розницу?</summary><p>Нет. Только опт для юрлиц и ИП: от 10 упаковок по позиции и от 100 000 ₸ на заказ.</p></details>
+          <details><summary>Как считается цена?</summary><p>Цена указана за упаковку. Чем больше упаковок одной позиции — от 10, от 20, от 50 — тем ниже цена. Цена за штуку показана на карточке.</p></details>
+          <details><summary>Что значит «есть», «мало», «под заказ»?</summary><p>«Есть» — позиция на складе в Алматы. «Мало» — остаток ограничен, менеджер подтвердит количество. «Под заказ» — привозим по запросу, срок уточняет менеджер.</p></details>
+          <details><summary>Как оплатить и получить документы?</summary><p>После заказа менеджер подтверждает наличие и присылает счёт. Отгрузка — после оплаты. Счёт и закрывающие документы — в личном кабинете.</p></details>
+          <details><summary>Как вы доставляете?</summary><p>По Алматы — собственным транспортом. В другие города — курьерскими службами, трек-номер сообщаем после отправки. Самовывоз со склада на ул. Канахина 5.</p></details>
+          <details><summary>Можно ли получить образец?</summary><p>Да, образцы платные: оплата по счёту до отправки. <a href="samples.html">Оставить заявку на образцы</a>.</p></details>
+          <details><summary>Нужна цена на объём выше 50 упаковок или тендер?</summary><p>Напишите в <a href="contacts.html">отдел продаж</a> или в WhatsApp — рассчитаем индивидуально.</p></details>
+        </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="seo-block">
+  <section class="hs-sec seo-block">
   <div class="wrap seo-text">
     <h2 class="serif">Оптовые закупки упаковки и хозтоваров в Алматы</h2>
     <p>Пирамида B2B — оптовый склад в Алматы (ул. Канахина 5) для кафе, столовых, магазинов, доставки еды и компаний. В каталоге более 1 500 позиций: <a href="catalog.html?cat=upakovka">упаковка и товары для HoReCa</a>, <a href="catalog.html?cat=hoztovary">хозтовары и уборка</a>, <a href="catalog.html?cat=novyy-god">новогодний декор</a>, <a href="catalog.html?cat=noski">носки и трикотаж</a>, <a href="catalog.html?cat=tekstil">текстиль и хранение</a>, <a href="catalog.html?cat=sport">спорттовары</a>, <a href="catalog.html?cat=igrushki">игрушки и творчество</a> и <a href="catalog.html?cat=sumki">сумки и аксессуары</a>.</p>
     <p>Мы продаем только оптом: от 10 упаковок по каждой позиции и от 100 000 ₸ на заказ. Чем больше упаковок — тем ниже цена: пороги 10, 20 и 50+ упаковок видны прямо в карточке товара. Все цены в тенге, цена за штуку указана рядом с ценой за упаковку. Весь ассортимент одной таблицей — в <a href="pricing.html">прайс-листе</a> с выгрузкой в CSV.</p>
-    <p>Работаем с юридическими лицами и ИП: счёт, накладные и закрывающие документы по каждому заказу. По Алматы доставляем собственным транспортом, в другие города — курьерскими службами. Образцы платные, <a href="samples.html">заявка на образцы</a> — на отдельной странице. Условия и ответы на частые вопросы собраны <a href="#faq">выше</a>, а срочные вопросы можно задать в <a href="contacts.html">отделе продаж</a>.</p>
+    <p>Работаем с юридическими лицами и ИП: счёт, накладные и закрывающие документы по каждому заказу. По Алматы доставляем собственным транспортом, в другие города — курьерскими службами. Образцы платные, <a href="samples.html">заявка на образцы</a> — на отдельной странице. Условия и ответы на частые вопросы собраны <a href="index.html#faq">на главной</a>, а срочные вопросы можно задать в <a href="contacts.html">отделе продаж</a>.</p>
   </div>
 </section>
+
+</div>
 
 </main>
 <div id="chrome-footer"></div>
 
-<script src="data.js"></script>
+<script src="data.js?v=22"></script>
 <script src="app.js?v=31"></script>
 <script>
 (function(){
   var Y = window.PYRA;
   Y.chrome({page:'home'});
 
-  // счётчики — из данных, чтобы не расходились с каталогом
-  var sku = Y.P.length.toLocaleString('ru-RU').replace(/ /g,' ');
-  var elCount = document.getElementById('hero-count');
-  if (elCount) elCount.textContent = sku;
-  var elSku = document.getElementById('hero-sku');
-  if (elSku) elSku.textContent = sku;
-  var elCat = document.getElementById('hero-cat-link');
-  if (elCat) elCat.textContent = 'Каталог ' + sku + ' SKU';
+  var total   = Y.P.length;
+  var fmt     = function(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); };
+  var cats    = Object.values(Y.D.cats).sort(function(a,b){ return b.count - a.count; });
+  var l2count = new Set(Y.P.map(function(p){ return p.l2Slug; })).size;
 
-  // категории
-  var cats = Object.values(Y.D.cats).sort(function(a,b){return b.count-a.count;});
-  document.getElementById('cat-tiles').innerHTML = cats.map(function(c){
-    var subs = Object.values(c.subs).sort(function(a,b){return b.count-a.count;});
-    return '<a class="tile" href="catalog.html?cat=' + c.slug + '">' +
-      '<b>' + Y.esc(c.name) + '</b>' +
-      '<span>' + Y.esc(subs.slice(0,3).map(function(s){return s.name;}).join(' · ')) + '</span>' +
-      '<em>' + c.count + ' SKU →</em></a>';
+  /* ------------------------------------------------------------ слайды */
+  var slides = [
+    {
+      eyebrow: 'Оптовый B2B-поставщик · Казахстан',
+      title:   'Прайс, по которому <em>закупают</em>',
+      text:    fmt(total) + ' позиций на складе, три оптовых порога цены на каждую позицию, штрихкоды EAN-13 и цена за штуку на каждой карточке.',
+      img:     'assets/banner-main.jpg',
+      alt:     'Оптовый склад упаковки и новогоднего ассортимента',
+      cta:     'Каталог ' + fmt(total) + ' SKU',
+      href:    'catalog.html',
+      alt2:    'Прайс-лист B2B',
+      href2:   'pricing.html'
+    },
+    {
+      eyebrow: 'Для HoReCa, доставки и маркетплейсов',
+      title:   'Упаковка, которая <em>не заканчивается</em>',
+      text:    'Пакеты, плёнка, коробки, расходники и посуда — со своей доставкой по Алматы и отправкой по регионам курьерскими службами.',
+      img:     'assets/banner-bags.jpg',
+      alt:     'Упаковка для HoReCa и доставки',
+      cta:     'Открыть упаковку',
+      href:    'catalog.html?cat=upakovka',
+      alt2:    'Условия для бизнеса',
+      href2:   'suppliers.html'
+    },
+    {
+      eyebrow: 'Сезон 2027 · ранний доступ',
+      title:   'Наурыз: <em>сначала для сетей</em>',
+      text:    'Ёлочные украшения, гирлянды и праздничный стол — под заказ с производства, пока товар не разобран к ноябрю.',
+      img:     'assets/banner-nauryz.jpg',
+      alt:     'Новогодний ассортимент',
+      cta:     'Смотреть коллекцию',
+      href:    'market.html',
+      alt2:    'Каталог категории',
+      href2:   'catalog.html?cat=novyy-god'
+    }
+  ];
+
+  var domSlides = [slides[slides.length - 1]].concat(slides, [slides[0]]);
+  document.getElementById('hs-track').innerHTML = domSlides.map(function(s){
+    return '<article class="hs-slide">' +
+      '<img src="' + s.img + '" alt="' + Y.esc(s.alt) + '">' +
+      '<div class="hs-slide-body">' +
+        '<span class="hs-eyebrow">' + Y.esc(s.eyebrow) + '</span>' +
+        '<h2>' + s.title + '</h2>' +
+        '<p>' + Y.esc(s.text) + '</p>' +
+        '<div class="hs-cta">' +
+          '<a class="btn btn-primary" href="' + s.href + '">' + Y.esc(s.cta) + '</a>' +
+          '<a class="btn btn-ghost hs-ghost" href="' + s.href2 + '">' + Y.esc(s.alt2) + '</a>' +
+        '</div>' +
+      '</div>' +
+    '</article>';
   }).join('');
 
+  /* ------------------------------------------------- переключение слайдов */
+  var vp    = document.querySelector('.hs-vp');
+  var track = document.getElementById('hs-track');
+  var dots  = document.getElementById('hs-dots');
+  var n     = slides.length;
+  var pos   = 1;
+
+  dots.innerHTML = slides.map(function(_, i){
+    return '<button type="button" data-slide="' + i + '" aria-label="Слайд ' + (i+1) + '"></button>';
+  }).join('');
+
+  function applyPos(animate){
+    var slideW = track.firstElementChild.offsetWidth;
+    var vpW    = vp.clientWidth;
+    var offset = (vpW - slideW) / 2;
+    var tx     = offset - pos * (slideW + 16);
+    if (!animate) track.style.transition = 'none';
+    track.style.transform = 'translateX(' + tx + 'px)';
+    if (!animate) {
+      track.offsetHeight;
+      track.style.transition = '';
+    }
+    var logical = ((pos - 1) % n + n) % n;
+    Array.prototype.forEach.call(track.children, function(sl, j){ sl.classList.toggle('is-active', j === pos); });
+    Array.prototype.forEach.call(dots.children, function(b, j){
+      b.classList.toggle('is-on', j === logical);
+      b.setAttribute('aria-current', j === logical ? 'true' : 'false');
+    });
+  }
+
+  function go(nextPos){
+    if (nextPos < 0) nextPos = 0;
+    if (nextPos > n + 1) nextPos = n + 1;
+    pos = nextPos;
+    applyPos(true);
+  }
+
+  track.addEventListener('transitionend', function(e){
+    if (e.target !== track || e.propertyName !== 'transform') return;
+    if (pos === 0) { pos = n; applyPos(false); }
+    else if (pos === n + 1) { pos = 1; applyPos(false); }
+  });
+
+  document.getElementById('hs-prev').addEventListener('click', function(){ go(pos - 1); });
+  document.getElementById('hs-next').addEventListener('click', function(){ go(pos + 1); });
+  dots.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-slide]');
+    if (b) go(+b.dataset.slide + 1);
+  });
+
+  var touchX = null;
+  vp.addEventListener('touchstart', function(e){ touchX = e.touches[0].clientX; }, {passive:true});
+  vp.addEventListener('touchend', function(e){
+    if (touchX === null) return;
+    var dx = e.changedTouches[0].clientX - touchX;
+    touchX = null;
+    if (Math.abs(dx) > 40) go(dx < 0 ? pos + 1 : pos - 1);
+  });
+
+  window.addEventListener('resize', function(){ applyPos(false); });
+  applyPos(false);
+
+  /* ----------------------------------------------------------- цифры */
+  document.getElementById('hs-stats').innerHTML =
+    '<div class="hs-stat"><b>' + fmt(total) + '</b><span>SKU на складе</span></div>' +
+    '<div class="hs-stat"><b>10 / 20 / 50+</b><span>упаковок — пороги цены</span></div>' +
+    '<div class="hs-stat"><b>' + cats.length + ' · ' + l2count + '</b><span>разделов и подкатегорий</span></div>' +
+    '<div class="hs-stat"><b>6</b><span>городов отгрузки</span></div>';
+
+  /* ------------------------------------------------------- категории */
+  document.getElementById('hs-cats-sub').textContent =
+    cats.length + ' направлений, ' + l2count + ' подкатегорий, ' + Object.keys(Y.D.brands).length +
+    ' брендов. Нажмите на категорию — каталог откроется уже отфильтрованным.';
+
+  document.getElementById('hs-cats').innerHTML = cats.map(function(c){
+    var subs = Object.values(c.subs).sort(function(a,b){ return b.count - a.count; });
+    return '<a class="tile" href="catalog.html?cat=' + c.slug + '">' +
+      '<b>' + Y.esc(c.name) + '</b>' +
+      '<span>' + Y.esc(subs.slice(0,3).map(function(s){ return s.name; }).join(' · ')) + '</span>' +
+      '<em>' + fmt(c.count) + ' SKU →</em></a>';
+  }).join('');
+
+  /* --------------------------------------------------- товарные полки */
   var ids = Y.assortmentIds();
   var pool = Y.P.filter(function(p){ return ids.indexOf(p.id) >= 0; });
+
   var idx = {}; Y.P.forEach(function(p,i){ idx[p.id] = i; });
   var FEEDS = {
     hits:   { list: function(){ return pool.slice().sort(function(a,b){ return (b.d20-a.d20) || (b.d50-a.d50) || (a.p10-b.p10); }); }, href: 'catalog.html' },
@@ -228,6 +281,8 @@
   });
   more.addEventListener('click', function(){ shown += STEP; renderFeed(); });
   renderFeed();
+
+  Y.renderBadges();
 })();
 </script>
 </body>

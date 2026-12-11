@@ -499,7 +499,7 @@
             '<a href="about.html">О компании</a>' +
             '<a href="suppliers.html#delivery">Доставка и оплата</a>' +
             '<a href="suppliers.html#partners">Стать партнёром</a>' +
-            '<a href="home-sima.html">Главная · слайдер</a>' +
+            '<a href="home-classic.html">Главная · классика</a>' +
             '<a href="samples.html">Образцы</a>' +
             '<a href="contacts.html">Контакты</a>' +
             '<a href="blog.html">Блог</a>' +
@@ -572,7 +572,7 @@
           '<a href="pricing.html">Оптовые закупки · прайс-лист</a>' +
           '<a href="catalog.html?sort=new">Новинки</a>' +
           '<a href="catalog.html?sort=discount">Акции</a>' +
-          '<a href="home-sima.html">Главная со слайдером</a>' +
+          '<a href="home-classic.html">Классическая главная</a>' +
           '<a href="market.html">Наурыз 2027</a>' +
           '<a href="blog.html">Блог B2B</a>' +
           '<a href="about.html">О компании</a>' +
@@ -598,7 +598,7 @@
             '<p class="fmono">ТОО «Пирамида Трейдинг» · демонстрационный прототип: цены и остатки ориентировочные</p></div>' +
           '<div class="fcol"><b>Каталог</b>' + cats.slice(0, 6).map(c => '<a href="catalog.html?cat=' + c.slug + '">' + esc(c.name) + '</a>').join('') + '</div>' +
           '<div class="fcol"><b>Закупщику</b><a href="pricing.html">Прайс-лист B2B</a><a href="catalog.html">Каталог</a><a href="cart.html">Корзина и заказ</a><a href="compare.html">Сравнение позиций</a><a href="account.html">Личный кабинет</a></div>' +
-          '<div class="fcol"><b>Партнёрам</b><a href="about.html">О компании</a><a href="home-sima.html">Главная со слайдером</a><a href="suppliers.html">Поставщикам</a><a href="samples.html">Заказать образцы</a><a href="suppliers.html#tenders">Госзакупки и тендеры</a><a href="market.html">Наурыз 2027</a><a href="blog.html">Блог и гайды</a></div>' +
+          '<div class="fcol"><b>Партнёрам</b><a href="about.html">О компании</a><a href="home-classic.html">Классическая главная</a><a href="suppliers.html">Поставщикам</a><a href="samples.html">Заказать образцы</a><a href="suppliers.html#tenders">Госзакупки и тендеры</a><a href="market.html">Наурыз 2027</a><a href="blog.html">Блог и гайды</a></div>' +
           '<div class="fcol"><b><a href="contacts.html" style="color:inherit">Контакты</a></b><p class="fmono">8 800 555-07-07<br>b2b@piramida.kz</p><p class="fmono">Алматы, ул. Канахина 5<br>Пн–Сб 09:00–19:00</p></div>' +
         '</div>' +
         '<div class="wrap footer-bot"><span>© 2026 ТОО «Пирамида Трейдинг». Прототип интерфейса.</span><span>Цены на сайте не являются публичной офертой.</span></div>' +
