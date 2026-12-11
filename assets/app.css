@@ -1083,3 +1083,56 @@ main{display:block}
 .pconds a:not(.btn){color:var(--accent); font-weight:600}
 @media (max-width:860px){ .pgallery .barcodebox,.pconds{margin-top:14px} }
 .pgallery{position:static}
+
+/* ===== v28: метка «Опт», подсказка по ступеням, меню, поиск с разделом, лента главной ===== */
+.mk-tiers-h{position:relative; display:flex; align-items:center; gap:6px; margin-top:auto; margin-bottom:5px; min-height:20px; white-space:nowrap}
+.mk-tiers{margin-top:0 !important}
+.mk-opt{flex:none; font-size:10.5px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--accent);
+  background:var(--accent-soft); border:1px solid var(--accent-line); border-radius:5px; padding:1px 6px; line-height:16px}
+.mk-tiers-t{font-size:11px; color:var(--muted); overflow:hidden; text-overflow:ellipsis; min-width:0}
+.mk-tip{display:inline-flex; margin-left:auto}
+.mk-info{width:18px; height:18px; border-radius:50%; border:1px solid var(--line); background:var(--card); color:var(--muted);
+  font:italic 700 11px/1 Georgia,serif; cursor:help; padding:0; display:flex; align-items:center; justify-content:center}
+.mk-info:hover,.mk-info:focus-visible{border-color:var(--accent); color:var(--accent); outline:none}
+.mk-tip-box{position:absolute; left:0; right:0; bottom:calc(100% + 6px); z-index:30; display:none; flex-direction:column; gap:3px;
+  background:var(--ink); color:#fff; border-radius:10px; padding:10px 12px; font-size:12px; line-height:1.35; white-space:normal;
+  box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.mk-tip-box b{font-size:12px; margin-bottom:2px}
+.mk-tip-box span{display:flex; justify-content:space-between; gap:10px}
+.mk-tip-box i{font-style:normal; font-weight:700}
+.mk-tip-box em{font-style:normal; color:#B9B5AC; margin-top:3px; font-size:11px}
+.mk-tip:hover .mk-tip-box,.mk-tip:focus-within .mk-tip-box{display:flex}
+
+.cstrip-cat.is-promo{background:var(--accent-soft); border-color:var(--accent-line); color:var(--accent); font-weight:600}
+.cstrip-cat.is-promo:hover{background:var(--accent); color:#fff; border-color:var(--accent)}
+.cstrip-sep{flex:none; width:1px; height:20px; background:var(--line); margin:0 4px}
+
+.searchwrap.has-scope{max-width:620px}
+.search-scope{position:absolute; left:0; top:0; height:42px; width:118px; border:0; border-right:1px solid var(--line);
+  background:var(--paper); color:var(--ink2); font:inherit; font-size:13px; padding:0 8px 0 12px; border-radius:10px 0 0 10px; cursor:pointer; z-index:1; outline:none}
+.searchwrap.has-scope input{padding-left:134px}
+@media(max-width:760px){
+  .search-scope{display:none}
+  .searchwrap.has-scope input{padding-left:16px}
+}
+
+.feed-tabs{display:flex; gap:8px; flex-wrap:wrap; margin:14px 0 18px}
+.feed-tab{border:1px solid var(--line); background:var(--card); color:var(--ink2); border-radius:999px; padding:8px 16px;
+  font:inherit; font-size:14px; font-weight:500; cursor:pointer; transition:.15s}
+.feed-tab:hover{border-color:var(--accent-line); color:var(--accent)}
+.feed-tab[aria-selected="true"]{background:var(--ink); border-color:var(--ink); color:#fff}
+.feed-more{display:flex; justify-content:center; gap:12px; margin-top:22px; flex-wrap:wrap}
+.seo-text{max-width:860px}
+.seo-text h2{margin-bottom:10px}
+.seo-text p{color:var(--ink2); line-height:1.65; margin:0 0 12px}
+.seo-text a{color:var(--accent); text-decoration:underline; text-underline-offset:2px}
+@media(max-width:620px){.feed-tabs{flex-wrap:nowrap; overflow-x:auto; margin-right:-16px; padding-right:16px; scrollbar-width:none}.feed-tab{flex:none}}
+/* лента на главной: цена отдельной строкой, чтобы кнопка «В заказ» не обрезалась */
+#feed .mk-price{flex:1 1 100%; margin-right:0; flex-direction:row; align-items:baseline; gap:8px}
+#feed .mk-price span{font-size:11.5px}
+@media(max-width:620px){
+  /* две колонки на телефоне: степпер и кнопка — каждый на своей строке, текст кнопки не обрезается */
+  .mk-grid .mk-qty,.shelf .mk-qty{flex:1 1 100%; justify-content:space-between}
+  .mk-grid .mk-qty input,.shelf .mk-qty input{flex:1; width:auto; min-width:0}
+  .mk-grid .mk-add,.shelf .mk-add{flex:1 1 100%; min-height:38px}
+}

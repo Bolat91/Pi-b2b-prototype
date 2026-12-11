@@ -347,6 +347,11 @@
         '<div class="mk-code mono">Код товара: ' + esc(item.sku) + '</div>' +
         '<div class="mk-stock"><span class="dot ' + st.cls + '"></span>' + st.text + '</div>' +
         '<div class="mk-specs">' + specs + '</div>' +
+        '<div class="mk-tiers-h"><span class="mk-opt">Опт</span><span class="mk-tiers-t">цена за упаковку</span>' +
+          '<span class="mk-tip"><button type="button" class="mk-info" aria-label="Как считается оптовая цена">i</button>' +
+          '<span class="mk-tip-box" role="tooltip"><b>Цена зависит от количества</b>' +
+          TIERS.map(function(t){ return '<span>' + esc(t.label) + '<i>' + money(tier(item, t.n)) + '</i></span>'; }).join('') +
+          '<em>Минимальный заказ ' + money(MIN_ORDER) + '</em></span></span></div>' +
         '<div class="mk-tiers">' + tierBtns + '</div>' +
         '<div class="mk-buy">' +
           '<div class="mk-price"><b data-price>' + money(item.p10) + '</b>' +
@@ -504,7 +509,9 @@
         '<div class="wrap header-in">' +
           '<a class="logo" href="index.html"><img src="assets/logo-piramida.svg" alt="Пирамида"><span><b>Пирамида</b><i>B2B ОПТ</i></span></a>' +
           '<button class="catbtn" id="catbtn" aria-expanded="false" aria-controls="megamenu" aria-label="Каталог" title="Каталог">' + ICON.grid + '<span>Каталог</span></button>' +
-          '<div class="searchwrap">' +
+          '<div class="searchwrap has-scope">' +
+            '<select id="search-scope" class="search-scope" aria-label="Где искать"><option value="">Везде</option>' +
+              cats.map(c => '<option value="' + c.slug + '">' + esc(c.name) + '</option>').join('') + '</select>' +
             '<input id="global-search" type="search" placeholder="' + (document.documentElement.clientWidth < 640 ? 'Поиск' : 'Название товара или артикул') + '" autocomplete="off">' +
             '<button id="search-go" aria-label="Найти">' + ICON.search + '</button>' +
             '<div id="search-suggest" class="suggest" hidden></div>' +
@@ -538,10 +545,14 @@
       /* полоса категорий */
       '<div class="catstrip">' +
         '<div class="wrap catstrip-in">' +
+          '<a class="cstrip-cat is-promo" href="pricing.html">Оптовые закупки</a>' +
+          '<a class="cstrip-cat is-promo" href="catalog.html?sort=new">Новинки</a>' +
+          '<a class="cstrip-cat is-promo" href="catalog.html?sort=discount">Акции</a>' +
+          '<a class="cstrip-cat is-promo" href="market.html">Наурыз 2027</a>' +
+          '<span class="cstrip-sep" aria-hidden="true"></span>' +
           cats.map(c => '<a class="cstrip-cat' + (c.slug === activeCat ? ' is-active' : '') + '" href="catalog.html?cat=' + c.slug + '">' +
             '<img src="assets/placeholder/category.svg" alt="">' + esc(c.name) + '</a>').join('') +
           '<a class="cstrip-cat is-all" href="catalog.html">Весь каталог</a>' +
-          '<a class="cstrip-cat is-all" href="pricing.html">Прайс-лист</a>' +
         '</div>' +
       '</div>' +
 
@@ -550,7 +561,9 @@
         '<div class="mobmenu-head"><b>Меню</b><button class="icon-btn" id="mobmenu-close" aria-label="Закрыть">' + ICON.close + '</button></div>' +
         '<nav class="mobmenu-nav">' +
           '<a href="catalog.html">Каталог</a>' +
-          '<a href="pricing.html">Прайс-лист B2B</a>' +
+          '<a href="pricing.html">Оптовые закупки · прайс-лист</a>' +
+          '<a href="catalog.html?sort=new">Новинки</a>' +
+          '<a href="catalog.html?sort=discount">Акции</a>' +
           '<a href="home-sima.html">Главная со слайдером</a>' +
           '<a href="market.html">Наурыз 2027</a>' +
           '<a href="blog.html">Блог B2B</a>' +
@@ -624,16 +637,23 @@
       gs.addEventListener('input', () => {
         const q = gs.value.trim().toLowerCase();
         if (!q) { sug.hidden = true; return; }
-        const hit = P.filter(p => p.name.toLowerCase().includes(q) || (p.ean || '').includes(q) || String(p.sku || '').toLowerCase().includes(q)).slice(0, 8);
+        const scope = ($('#search-scope') || {}).value || '';
+        const hit = P.filter(p => (!scope || p.l1Slug === scope) && (p.name.toLowerCase().includes(q) || (p.ean || '').includes(q) || String(p.sku || '').toLowerCase().includes(q))).slice(0, 8);
         sug.hidden = false;
         sug.innerHTML = hit.length ? hit.map(p => '<a href="product.html?id=' + p.id + '"><span>' + esc(p.name.slice(0, 54)) + '</span><i class="mono">' + esc(p.sku) + ' · ' + money(p.p10) + '</i></a>').join('') : '<div class="sug-empty">Ничего не найдено. Проверьте артикул или EAN-13.</div>';
       });
+      const goSearch = () => {
+        const sc = ($('#search-scope') || {}).value || '';
+        location.href = 'catalog.html?q=' + encodeURIComponent(gs.value.trim()) + (sc ? '&cat=' + encodeURIComponent(sc) : '');
+      };
+      const scEl = $('#search-scope');
+      if (scEl) scEl.addEventListener('change', () => { if (gs.value.trim()) gs.dispatchEvent(new Event('input')); gs.focus(); });
       gs.addEventListener('keydown', e => {
-        if (e.key === 'Enter') { location.href = 'catalog.html?q=' + encodeURIComponent(gs.value.trim()); }
+        if (e.key === 'Enter') { goSearch(); }
         if (e.key === 'Escape') sug.hidden = true;
       });
       const go = $('#search-go');
-      if (go) go.addEventListener('click', () => location.href = 'catalog.html?q=' + encodeURIComponent(gs.value.trim()));
+      if (go) go.addEventListener('click', goSearch);
     }
     document.addEventListener('click', e => { if (sug && !e.target.closest('.searchwrap')) sug.hidden = true; });
 

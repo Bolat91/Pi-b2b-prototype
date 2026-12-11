@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/app.css?v=27" />
+<link rel="stylesheet" href="assets/app.css?v=28" />
 </head>
 <body>
 <a class="skip-link" href="#main">К содержимому</a>
@@ -42,6 +42,7 @@
           <label class="cat-sort"><span class="cat-sort-ic"></span>
             <select id="sort" aria-label="Сортировка">
               <option value="popular">Сначала популярные</option>
+              <option value="new">Сначала новинки</option>
               <option value="price-asc">Сначала дешевле</option>
               <option value="price-desc">Сначала дороже</option>
               <option value="discount">Максимальная скидка</option>
@@ -86,7 +87,7 @@
 <div id="chrome-footer"></div>
 
 <script src="data.js"></script>
-<script src="app.js?v=27"></script>
+<script src="app.js?v=28"></script>
 <script>
 (function(){
   var Y = window.PYRA;
@@ -180,11 +181,14 @@
     });
   }
 
+  // «Новинки» пока по порядку загрузки позиций в каталог; в Laravel — по created_at
+  var NEWIDX = {}; Y.P.forEach(function(p,i){ NEWIDX[p.id] = i; });
   function sortRows(rows){
     var r = rows.slice();
     switch(F.sort){
       case 'price-asc': r.sort(function(a,b){return a.p10-b.p10;}); break;
       case 'price-desc': r.sort(function(a,b){return b.p10-a.p10;}); break;
+      case 'new': r.sort(function(a,b){return (NEWIDX[b.id]||0)-(NEWIDX[a.id]||0);}); break;
       case 'discount': r.sort(function(a,b){return b.d50-a.d50;}); break;
       case 'photo': r.sort(function(a,b){return (b.hasPhoto?1:0)-(a.hasPhoto?1:0) || a.p10-b.p10;}); break;
       case 'name': r.sort(function(a,b){return a.name.localeCompare(b.name,'ru');}); break;
