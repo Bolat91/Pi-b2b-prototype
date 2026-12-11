@@ -520,7 +520,7 @@
           '<div class="searchwrap has-scope">' +
             '<select id="search-scope" class="search-scope" aria-label="Где искать"><option value="">Везде</option>' +
               cats.map(c => '<option value="' + c.slug + '">' + esc(c.name) + '</option>').join('') + '</select>' +
-            '<input id="global-search" type="search" placeholder="' + (document.documentElement.clientWidth < 640 ? 'Поиск' : 'Название товара или артикул') + '" autocomplete="off">' +
+            '<input id="global-search" type="search" placeholder="' + (document.documentElement.clientWidth < 640 ? 'Поиск: название или артикул' : 'Название товара или артикул') + '" autocomplete="off">' +
             '<button id="search-go" aria-label="Найти">' + ICON.search + '</button>' +
             '<div id="search-suggest" class="suggest" hidden></div>' +
           '</div>' +
@@ -615,9 +615,18 @@
 
     const el = $('#chrome-header');
     if (el) el.outerHTML = header;
+    let lastY = window.scrollY;
     window.addEventListener('scroll', () => {
       const hdr = $('header.header');
-      if (hdr) hdr.classList.toggle('is-scrolled', window.scrollY > 36);
+      if (!hdr) return;
+      const y = window.scrollY;
+      hdr.classList.toggle('is-scrolled', y > 36);
+      // мобильный экран: вниз — прячем поиск, вверх — показываем (и всегда показываем, если в поле есть фокус)
+      const focused = document.activeElement && document.activeElement.id === 'global-search';
+      if (Math.abs(y - lastY) > 6) {
+        hdr.classList.toggle('search-hide', y > 140 && y > lastY && !focused);
+        lastY = y;
+      }
     }, { passive: true });
     const fl = $('#chrome-footer');
     if (fl) fl.innerHTML = footer;

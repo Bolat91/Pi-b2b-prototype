@@ -1136,3 +1136,23 @@ main{display:block}
   .mk-grid .mk-qty input,.shelf .mk-qty input{flex:1; width:auto; min-width:0}
   .mk-grid .mk-add,.shelf .mk-add{flex:1 1 100%; min-height:38px}
 }
+
+/* ===== v29: мобильная шапка — поиск отдельной строкой на всю ширину ===== */
+@media(max-width:760px){
+  .header-in{flex-wrap:wrap; height:auto; gap:8px 10px; padding-top:8px; padding-bottom:10px}
+  .logo{order:1}
+  .catbtn{order:2}
+  .head-actions{order:3; margin-left:auto}
+  .searchwrap,.searchwrap.has-scope{order:4; flex:1 1 100%; width:100%; max-width:none; min-width:0;
+    max-height:48px; overflow:visible; transition:max-height .2s, opacity .2s, margin .2s}
+  .searchwrap input,.searchwrap.has-scope input{height:44px; font-size:16px; border-radius:12px; padding:0 56px 0 16px}  /* 16px — чтобы iOS не увеличивал страницу */
+  .searchwrap button{width:48px; height:44px; border-radius:0 12px 12px 0}
+  .suggest{max-height:60vh; overflow-y:auto}
+  .suggest a{padding:12px 14px}
+  /* при прокрутке вниз строка поиска убирается, при прокрутке вверх возвращается */
+  .header.search-hide .searchwrap{max-height:0; opacity:0; pointer-events:none; margin-top:-8px; overflow:hidden}
+}
+.header .suggest{color:var(--ink)}
+.header .suggest a{color:var(--ink)}
+.header .suggest i{color:var(--muted)}
+.header .suggest .sug-empty{color:var(--ink2)}
