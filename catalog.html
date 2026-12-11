@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Каталог оптом — Пирамида B2B</title>
+<title>Оптовый каталог упаковки и хозтоваров — Пирамида B2B</title>
+<meta name="description" content="Каталог оптовых товаров: упаковка и HoReCa, хозтовары, текстиль, спорттовары, декор. Цены от 10, 20 и 50 упаковок, наличие на складе в Алматы." />
+<meta property="og:title" content="Оптовый каталог упаковки и хозтоваров — Пирамида B2B" />
+<meta property="og:description" content="Каталог оптовых товаров: упаковка и HoReCa, хозтовары, текстиль, спорттовары, декор. Цены от 10, 20 и 50 упаковок, наличие на складе в Алматы." />
 <link rel="icon" type="image/svg+xml" href="assets/logo-piramida.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -11,7 +14,9 @@
 <link rel="stylesheet" href="assets/app.css?v=27" />
 </head>
 <body>
+<a class="skip-link" href="#main">К содержимому</a>
 <div id="chrome-header"></div>
+<main id="main">
 
 <div class="wrap">
   <div class="breadcrumb" id="crumb-row"><a href="index.html">Главная</a><span>/</span><span>Каталог</span></div>
@@ -77,6 +82,7 @@
   </div>
 </aside>
 
+</main>
 <div id="chrome-footer"></div>
 
 <script src="data.js"></script>
@@ -85,7 +91,17 @@
 (function(){
   var Y = window.PYRA;
   Y.chrome({page:'catalog'});
-  document.title = 'Каталог оптом — ' + Y.P.length.toLocaleString('ru-RU').replace(/ /g,' ') + ' SKU — Пирамида B2B';
+  (function(){
+    var cq = new URLSearchParams(location.search).get('cat');
+    var c = cq && Object.values(Y.D.cats).filter(function(x){ return x.slug === cq; })[0];
+    if (c) {
+      Y.seoSet({ title: c.name + ' оптом в Алматы — каталог Пирамида B2B',
+        description: c.name + ' оптом: ' + c.count + ' позиций, цены от 10, 20 и 50 упаковок, наличие на складе в Алматы. Счёт для юрлиц и ИП.', query: ['cat'] });
+    } else {
+      Y.seoSet({ title: 'Оптовый каталог: ' + Y.P.length.toLocaleString('ru-RU').replace(/ /g,' ') + ' позиций — Пирамида B2B',
+        description: 'Каталог оптовых товаров: упаковка и HoReCa, хозтовары, текстиль, спорттовары, декор. Цены от 10, 20 и 50 упаковок, склад в Алматы.', query: [] });
+    }
+  })();
 
   var q = new URLSearchParams(location.search);
   var F = {

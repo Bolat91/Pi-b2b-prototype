@@ -1,10 +1,12 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-canonical="index.html">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Пирамида B2B — оптовый поставщик: упаковка, трикотаж, новогодний ассортимент</title>
-<meta name="description" content="Демонстрационный прототип оптового B2B-каталога для Казахстана: прайс-матрица с порогами цены, штрихкоды EAN-13, ориентировочные коды ТН ВЭД, заказ списком." />
+<title>Пирамида B2B — оптовый поставщик для бизнеса в Алматы</title>
+<meta name="description" content="Упаковка, хозтовары, текстиль и сезонный ассортимент оптом для юрлиц и ИП. Минимальный заказ 100 000 ₸, цены от 10, 20 и 50 упаковок." />
+<meta property="og:title" content="Пирамида B2B — оптовый поставщик для бизнеса в Алматы" />
+<meta property="og:description" content="Упаковка, хозтовары, текстиль и сезонный ассортимент оптом для юрлиц и ИП. Минимальный заказ 100 000 ₸, цены от 10, 20 и 50 упаковок." />
 <link rel="icon" type="image/svg+xml" href="assets/logo-piramida.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,7 +14,10 @@
 <link rel="stylesheet" href="assets/app.css?v=27" />
 </head>
 <body>
+<a class="skip-link" href="#main">К содержимому</a>
 <div id="chrome-header"></div>
+<main id="main">
+<h1 class="sr-only">Оптовый поставщик упаковки, хозтоваров и сезонного ассортимента в Алматы</h1>
 
 <!-- ------------------------------------------------- слайдер (наш стиль) -->
 <section class="hs-stage">
@@ -48,7 +53,7 @@
         <h2 class="serif">Хиты со скидкой</h2>
         <a class="sec-more" href="catalog.html?sort=discount">Все позиции со скидкой →</a>
       </div>
-      <p class="sec-sub">Позиции с наибольшей разницей между розничной и оптовой ценой. Скидка считается из прайс-матрицы, а не вписана в карточку вручную.</p>
+      <p class="sec-sub">Позиции с наибольшей скидкой при заказе от 50 упаковок.</p>
       <div class="shelf" id="hs-hot"></div>
     </div>
   </section>
@@ -77,6 +82,7 @@
 
 </div>
 
+</main>
 <div id="chrome-footer"></div>
 
 <script src="data.js?v=22"></script>
@@ -134,7 +140,7 @@
       '<img src="' + s.img + '" alt="' + Y.esc(s.alt) + '">' +
       '<div class="hs-slide-body">' +
         '<span class="hs-eyebrow">' + Y.esc(s.eyebrow) + '</span>' +
-        '<h1>' + s.title + '</h1>' +
+        '<h2>' + s.title + '</h2>' +
         '<p>' + Y.esc(s.text) + '</p>' +
         '<div class="hs-cta">' +
           '<a class="btn btn-primary" href="' + s.href + '">' + Y.esc(s.cta) + '</a>' +

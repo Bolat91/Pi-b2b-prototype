@@ -11,11 +11,13 @@
      Приводим данные к одной модели: unit = «уп», perUnitCount = штук в упаковке. */
   P.forEach(it => {
     const m = /(\d+)\s*(шт|пар)\s*\/\s*уп/i.exec(it.name || '');
+    const sp = parseInt((it.specs && it.specs['Количество в упаковке']) || '', 10);
     if (m && +m[1] > 1) { it.perUnitCount = +m[1]; it.perUnitLabel = m[2].toLowerCase(); it.unit = 'уп'; }
+    else if (sp > 1 && it.perUnitCount <= 1) { it.perUnitCount = sp; it.perUnitLabel = 'шт'; it.unit = 'уп'; }   // фасовка из характеристик поставщика
   });
   // цена за штуку: до 10 ₸ показываем с десятыми (1,5 ₸), иначе целым
   const unitPrice = (price, item) => { const v = price / (item.perUnitCount || 1); return v < 10 ? Math.round(v * 10) / 10 : Math.round(v); };
-  const unitLine = (price, item) => (item.perUnitCount > 1 ? item.perUnitCount + ' ' + item.perUnitLabel + ' в уп · ' : '') + unitStr(price, item) + ' ₸ за ' + item.perUnitLabel;
+  const unitLine = (price, item) => item.perUnitCount > 1 ? item.perUnitCount + ' ' + item.perUnitLabel + ' · ' + unitStr(price, item) + ' ₸/' + item.perUnitLabel : unitStr(price, item) + ' ₸ за ' + item.perUnitLabel;
   const unitStr = (price, item) => String(unitPrice(price, item)).replace('.', ',');
 
   /* ---------------------------------------------- ступени цены: 10 / 20 / 50+ */
@@ -313,7 +315,7 @@
       (st.cls === 'low' ? '<span class="mk-badge is-low">Мало</span>' : '') +
       (d50 ? '<span class="mk-badge is-disc">до −' + d50 + '% от 50 уп</span>' : '') +
       (item.l1 === 'newyear' ? '<span class="mk-badge is-ny">Наурыз 2027</span>' : '') +
-      (item.ean ? '<span class="mk-badge is-plain">EAN ' + esc(item.ean) + '</span>' : '');
+      '';
 
     const specs = [
       '<span class="mk-spec">' + esc(item.brand) + '</span>',
@@ -343,8 +345,7 @@
         '<a class="mk-cat" href="catalog.html?cat=' + item.l1Slug + '">' + esc(item.l1Name) + ' · ' + esc(item.l2Name) + '</a>' +
         '<a class="mk-name" href="product.html?id=' + item.id + '">' + esc(item.name) + '</a>' +
         '<div class="mk-code mono">Код товара: ' + esc(item.sku) + '</div>' +
-        '<div class="mk-stock"><span class="dot ' + st.cls + '"></span>' + st.text +
-          ' · отгрузка из ' + esc(cityName(state.city)) + '</div>' +
+        '<div class="mk-stock"><span class="dot ' + st.cls + '"></span>' + st.text + '</div>' +
         '<div class="mk-specs">' + specs + '</div>' +
         '<div class="mk-tiers">' + tierBtns + '</div>' +
         '<div class="mk-buy">' +
@@ -405,8 +406,74 @@
   };
 
   /* ------------------------------------------------------- шапка и подвал */
+
+  /* ------------------------------------------------------------------ SEO
+     INDEXABLE = false: пока это демо с тестовыми ценами, страницы закрыты от индексации.
+     На боевом домене поставить true (и пересобрать sitemap: node build-seo.js https://домен). */
+  const SEO = { indexable: false, siteName: 'Пирамида B2B' };
+  const abs = u => { try { return new URL(u, location.href).href; } catch (e) { return u; } };
+  function metaTag(attr, key, val) {
+    let el = document.head.querySelector('meta[' + attr + '="' + key + '"]');
+    if (!el) { el = document.createElement('meta'); el.setAttribute(attr, key); document.head.appendChild(el); }
+    el.setAttribute('content', val);
+  }
+  function linkTag(rel, href) {
+    let el = document.head.querySelector('link[rel="' + rel + '"]');
+    if (!el) { el = document.createElement('link'); el.rel = rel; document.head.appendChild(el); }
+    el.href = href;
+  }
+  function addJsonLd(obj, id) {
+    let el = id && document.head.querySelector('script[data-ld="' + id + '"]');
+    if (!el) { el = document.createElement('script'); el.type = 'application/ld+json'; if (id) el.dataset.ld = id; document.head.appendChild(el); }
+    el.textContent = JSON.stringify(obj);
+  }
+  /* seoSet({title, description, image, query}) — для динамических страниц (товар, категория, статья) */
+  function seoSet(o) {
+    o = o || {};
+    if (o.title) { document.title = o.title; metaTag('property', 'og:title', o.title); metaTag('name', 'twitter:title', o.title); }
+    if (o.description) { metaTag('name', 'description', o.description); metaTag('property', 'og:description', o.description); metaTag('name', 'twitter:description', o.description); }
+    const url = new URL(location.href); url.hash = '';
+    const keep = o.query || [];
+    [...url.searchParams.keys()].forEach(k => { if (keep.indexOf(k) < 0) url.searchParams.delete(k); });
+    const canon = document.documentElement.dataset.canonical ? abs(document.documentElement.dataset.canonical) : url.href;
+    linkTag('canonical', canon); metaTag('property', 'og:url', canon);
+    const img = abs(o.image || 'assets/banner-main.jpg');
+    metaTag('property', 'og:image', img); metaTag('name', 'twitter:image', img);
+  }
+  function seoInit() {
+    const root = document.documentElement;
+    const noindex = !SEO.indexable || root.hasAttribute('data-noindex');
+    metaTag('name', 'robots', noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large');
+    metaTag('property', 'og:site_name', SEO.siteName);
+    metaTag('property', 'og:locale', 'ru_RU');
+    metaTag('property', 'og:type', 'website');
+    metaTag('name', 'twitter:card', 'summary_large_image');
+    metaTag('name', 'theme-color', '#15171C');
+    const t = document.title, d = (document.head.querySelector('meta[name="description"]') || {}).content || '';
+    seoSet({ title: t, description: d, query: ['cat', 'id', 'slug'] });
+    addJsonLd({
+      '@context': 'https://schema.org', '@type': 'Organization',
+      name: 'ТОО «Пирамида Трейдинг»', alternateName: SEO.siteName, url: abs('index.html'), logo: abs('assets/logo-piramida.svg'),
+      telephone: '+7 800 555-07-07', email: 'b2b@piramida.kz',
+      address: { '@type': 'PostalAddress', streetAddress: 'ул. Канахина 5', addressLocality: 'Алматы', addressCountry: 'KZ' }
+    }, 'org');
+    addJsonLd({
+      '@context': 'https://schema.org', '@type': 'WebSite', name: SEO.siteName, url: abs('index.html'), inLanguage: 'ru-KZ',
+      potentialAction: { '@type': 'SearchAction', target: abs('catalog.html') + '?q={search_term_string}', 'query-input': 'required name=search_term_string' }
+    }, 'site');
+    const bc = document.querySelector('.breadcrumb');
+    if (bc) {
+      const parts = [...bc.children].filter(n => n.tagName === 'A' || n.tagName === 'SPAN' && n.textContent.trim() !== '/');
+      addJsonLd({
+        '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+        itemListElement: parts.map((n, i) => { const it = { '@type': 'ListItem', position: i + 1, name: n.textContent.trim() }; if (n.tagName === 'A') it.item = abs(n.getAttribute('href')); return it; })
+      }, 'bc');
+    }
+  }
+
   function chrome(opts) {
     const o = opts || {};
+    seoInit();
     const cats = Object.values(D.cats).sort((a, b) => b.count - a.count);
     const activeCat = new URLSearchParams(location.search).get('cat') || '';
     const total = cartTotals();
@@ -535,7 +602,7 @@
     if (fl) fl.innerHTML = footer;
     if (!$('#wa-fab')) {
       const wa = document.createElement('a');
-      wa.id = 'wa-fab'; wa.className = 'wa-fab'; wa.href = WA_LINK; wa.target = '_blank'; wa.rel = 'noopener';
+      wa.id = 'wa-fab'; wa.className = 'wa-fab' + (['pricing', 'cart'].indexOf(o.page) >= 0 ? ' wa-high' : ''); wa.href = WA_LINK; wa.target = '_blank'; wa.rel = 'noopener';
       wa.setAttribute('aria-label', 'Написать в WhatsApp');
       wa.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1-1.3-1-2.5s.6-1.8.9-2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.6.8 2 .9 2.1.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.8.9c.3.1.4.2.5.3.1.3.1.8-.1 1.4z"/></svg><span>Написать в WhatsApp</span>';
       document.body.appendChild(wa);
@@ -790,6 +857,6 @@
     cartRows, cartTotals, addToCart, setCartQty, inCart,
     toggleCompare, toggleWish, inCompare, inWish,
     assortment, assortmentIds, chrome, renderBadges,
-    productCard, mkCard, updateCardPrice, plural, ICON, MIN_ORDER, unitPrice, unitStr, unitLine, WA_LINK, openBulkModal
+    productCard: mkCard, mkCard, seoSet, addJsonLd, SEO, updateCardPrice, plural, ICON, MIN_ORDER, unitPrice, unitStr, unitLine, WA_LINK, openBulkModal
   };
 })();

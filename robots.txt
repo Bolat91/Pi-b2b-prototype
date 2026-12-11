@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /cart.html
+Disallow: /account.html
+Disallow: /compare.html
+Disallow: /*?*sort=
+Disallow: /*?*q=
+
+Sitemap: https://bolat91.github.io/Pi-b2b-prototype/sitemap.xml

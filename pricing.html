@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Прайс-лист B2B — оптовые цены — Пирамида</title>
+<title>Прайс-лист оптом: цены от 10, 20 и 50 упаковок — Пирамида B2B</title>
+<meta name="description" content="Полный оптовый прайс-лист в одной таблице: три порога цены, цена за штуку, наличие. Выгрузка в CSV для вашей учётной системы." />
+<meta property="og:title" content="Прайс-лист оптом: цены от 10, 20 и 50 упаковок — Пирамида B2B" />
+<meta property="og:description" content="Полный оптовый прайс-лист в одной таблице: три порога цены, цена за штуку, наличие. Выгрузка в CSV для вашей учётной системы." />
 <link rel="icon" type="image/svg+xml" href="assets/logo-piramida.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -11,7 +14,9 @@
 <link rel="stylesheet" href="assets/app.css?v=27" />
 </head>
 <body>
+<a class="skip-link" href="#main">К содержимому</a>
 <div id="chrome-header"></div>
+<main id="main">
 
 <div class="wrap">
   <div class="breadcrumb"><a href="index.html">Главная</a><span>/</span><span>Прайс-лист B2B</span></div>
@@ -33,7 +38,7 @@
 
     <div class="callout" style="margin:22px 0 26px">
       <b>Три оптовых порога в одной таблице</b>
-      Цена «от 10 упаковок», «от 20 упаковок» и «от 50 упаковок» считается по одному и тому же правилу, поэтому столбцы всегда сходятся с карточкой товара. Наличие показано статусом: в наличии, мало или под заказ.
+      Цена указана за упаковку: от 10, от 20 и от 50 упаковок одной позиции — чем больше, тем ниже. Минимальный заказ — 100 000 ₸. Наличие: в наличии, мало или под заказ.
     </div>
 
     <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:20px" id="pl-controls">
@@ -68,6 +73,7 @@
   </div>
 </section>
 
+</main>
 <div id="chrome-footer"></div>
 
 <script src="data.js"></script>
@@ -112,7 +118,7 @@
     document.getElementById('pl-city').textContent = 'Склад: ' + city;
 
     var head = '<tr>' +
-      '<th>Товар / EAN-13</th><th>Бренд</th><th>Квант</th>' +
+      '<th>Товар / EAN-13</th><th>Бренд</th><th>Ед.</th>' +
       '<th>От 10 уп</th><th>От 20 уп</th><th>От 50 уп</th>' +
       '<th>За 1 ед.</th><th>Наличие</th><th>Кол-во и заказ</th></tr>';
 

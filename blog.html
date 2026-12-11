@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="description" content="Блог Пирамида B2B: практические разборы оптовых закупок, упаковки HoReCa, кодов ТН ВЭД, EAN-13, ЭСФ и сезонного планирования по Казахстану." />
-<title>Блог B2B — Пирамида</title>
+<title>Блог для закупщиков: упаковка, штрихкоды, документы — Пирамида B2B</title>
+<meta name="description" content="Практические материалы для оптовых закупщиков: как оформить первый заказ, штрихкоды EAN-13 и ТН ВЭД, документы, сезонные закупки." />
+<meta property="og:title" content="Блог для закупщиков: упаковка, штрихкоды, документы — Пирамида B2B" />
+<meta property="og:description" content="Практические материалы для оптовых закупщиков: как оформить первый заказ, штрихкоды EAN-13 и ТН ВЭД, документы, сезонные закупки." />
 <link rel="icon" type="image/svg+xml" href="assets/logo-piramida.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,7 +14,9 @@
 <link rel="stylesheet" href="assets/app.css?v=27" />
 </head>
 <body>
+<a class="skip-link" href="#main">К содержимому</a>
 <div id="chrome-header"></div>
+<main id="main">
 
 <div class="wrap">
   <div class="breadcrumb" id="blog-crumb"><a href="index.html">Главная</a><span>/</span><span>Блог</span></div>
@@ -35,6 +39,7 @@
   </div>
 </div>
 
+</main>
 <div id="chrome-footer"></div>
 
 <script src="data.js"></script>
@@ -184,7 +189,7 @@
   }
 
   function renderArticle(post){
-    document.title = post.title + ' — Блог Пирамида B2B';
+    Y.seoSet({ title: post.title.length > 52 ? post.title.slice(0, 50).replace(/\s+\S*$/, '') + '… — Пирамида B2B' : post.title + ' — Пирамида B2B', description: String((post.body && post.body[0]) || post.title).replace(/\s+/g,' ').slice(0,155), query: ['slug'] });
     crumb.innerHTML = '<a href="index.html">Главная</a><span>/</span><a href="blog.html" id="bc-blog">Блог</a><span>/</span><span>' + Y.esc(post.tag) + '</span>';
     document.getElementById('bc-blog').addEventListener('click', function(e){
       e.preventDefault(); activeSlug = ''; setUrl(''); render();
@@ -221,7 +226,7 @@
   }
 
   function renderList(){
-    document.title = 'Блог B2B — Пирамида';
+    Y.seoSet({ title: 'Блог для закупщиков: упаковка, штрихкоды, документы — Пирамида B2B', description: 'Практические материалы для оптовых закупщиков: как оформить первый заказ, штрихкоды EAN-13 и ТН ВЭД, документы, сезонные закупки.', query: [] });
     crumb.innerHTML = '<a href="index.html">Главная</a><span>/</span><span>Блог</span>';
 
     var hero = POSTS[0];

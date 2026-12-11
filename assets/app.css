@@ -1067,3 +1067,11 @@ html,body{max-width:100%; overflow-x:clip}
 .sm-grid{display:grid; grid-template-columns:minmax(0,4fr) minmax(0,7fr); gap:20px; margin-top:16px; align-items:start}
 .sm-steps{margin:6px 0; padding-left:20px; display:flex; flex-direction:column; gap:8px; font-size:14px; color:var(--ink2)}
 @media (max-width:860px){ .sm-grid{grid-template-columns:1fr} }
+
+/* ---- доступность / SEO ---- */
+.sr-only{position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0}
+.skip-link{position:absolute; left:8px; top:-48px; z-index:300; background:var(--ink); color:#fff; padding:10px 14px; border-radius:8px; font-weight:600}
+.skip-link:focus{top:8px}
+main{display:block}
+
+.wa-fab.wa-high{bottom:92px}

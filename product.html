@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Карточка товара — Пирамида B2B</title>
+<title>Товар оптом — Пирамида B2B</title>
+<meta name="description" content="Оптовая цена от 10 упаковок, характеристики и наличие на складе в Алматы." />
+<meta property="og:title" content="Товар оптом — Пирамида B2B" />
+<meta property="og:description" content="Оптовая цена от 10 упаковок, характеристики и наличие на складе в Алматы." />
 <link rel="icon" type="image/svg+xml" href="assets/logo-piramida.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -11,7 +14,9 @@
 <link rel="stylesheet" href="assets/app.css?v=27" />
 </head>
 <body>
+<a class="skip-link" href="#main">К содержимому</a>
 <div id="chrome-header"></div>
+<main id="main">
 
 <div class="wrap">
   <div class="breadcrumb" id="crumb"></div>
@@ -31,6 +36,7 @@
   </div>
 </section>
 
+</main>
 <div id="chrome-footer"></div>
 
 <script src="data.js"></script>
@@ -42,7 +48,37 @@
 
   var id = new URLSearchParams(location.search).get('id');
   var item = Y.byId(id) || Y.P[0];
-  document.title = item.name + ' — Пирамида B2B';
+  var stSeo = Y.stockLabel(item);
+  var nm = item.name.length > 42 ? item.name.slice(0, 42).replace(/[\s,]+\S*$/, '') + '…' : item.name;
+  var perTxt = item.perUnitCount > 1 ? ' (' + item.perUnitCount + ' ' + item.perUnitLabel + ' в упаковке)' : '';
+  var img0 = (item.imgs && item.imgs[0]) || 'assets/banner-main.jpg';
+  Y.seoSet({
+    title: nm + ' — оптом | Пирамида B2B',
+    description: (item.name.length > 70 ? item.name.slice(0, 70).replace(/\s+\S*$/, '') + '…' : item.name) + '. Опт от 10 упаковок: ' + Y.money(item.p10) + ' за упаковку, от 50 — ' + Y.money(item.p50) + '. Артикул ' + item.sku + '. Склад в Алматы.',
+    image: img0, query: ['id']
+  });
+  var abs = function(u){ try { return new URL(u, location.href).href; } catch (e) { return u; } };
+  Y.addJsonLd({
+    '@context': 'https://schema.org', '@type': 'Product',
+    name: item.name, sku: item.sku, brand: { '@type': 'Brand', name: item.brand },
+    category: item.l1Name + ' / ' + item.l2Name, image: (item.imgs || []).map(abs),
+    description: item.name + (perTxt ? perTxt : '') + '. Оптовая продажа от 10 упаковок.',
+    gtin13: (item.ean && /^\d{13}$/.test(item.ean)) ? item.ean : undefined,
+    offers: {
+      '@type': 'AggregateOffer', priceCurrency: 'KZT', lowPrice: item.p50, highPrice: item.p10, offerCount: 3,
+      availability: stSeo.cls === 'out' ? 'https://schema.org/BackOrder' : 'https://schema.org/InStock',
+      itemCondition: 'https://schema.org/NewCondition', seller: { '@type': 'Organization', name: 'ТОО «Пирамида Трейдинг»' },
+      eligibleQuantity: { '@type': 'QuantitativeValue', minValue: 10, unitText: 'упаковок' }
+    }
+  }, 'product');
+  Y.addJsonLd({
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Главная', item: abs('index.html') },
+      { '@type': 'ListItem', position: 2, name: item.l1Name, item: abs('catalog.html?cat=' + item.l1Slug) },
+      { '@type': 'ListItem', position: 3, name: item.name }
+    ]
+  }, 'bc');
 
   var st = Y.stockLabel(item);
   var stock = Y.stockAcross(item);
