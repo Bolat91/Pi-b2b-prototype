@@ -49,6 +49,7 @@
   const state = {
     city: 'almaty',               // склад один — Алматы
     assortment: 'opt',           // переключатель ассортимента убран: продаём только опт
+    dcity: store.get('dcity', 'almaty'),  // город доставки (покупателя)
     cart: store.get('cart', []),        // [{id, qty}]
     compare: store.get('compare', []),  // [id]
     wish: store.get('wish', []),        // [id]
@@ -505,7 +506,7 @@
             '<a href="blog.html">Блог</a>' +
           '</nav>' +
           '<div class="util-right">' +
-            '<span class="tb-city"><b>' + esc(cityName(state.city)) + '</b></span>' +
+            '<button type="button" class="tb-city" id="tb-city" aria-haspopup="dialog" title="Город доставки"><span>Доставка:</span> <b>' + esc(deliveryEta().name) + '</b></button>' +
             '<a href="tel:+78005550707" class="util-phone">8 800 555-07-07</a>' +
             '<span class="tb-lang"><b>RU</b><span>ҚАЗ</span></span>' +
           '</div>' +
@@ -639,6 +640,7 @@
     }
 
     /* обработчики шапки */
+    $$('#tb-city').forEach(b => b.addEventListener('click', openCityPicker));
     const cs = $('#city-select');
     if (cs) cs.addEventListener('change', e => { state.city = e.target.value; save(); toast('Город: ' + cityName(state.city)); document.dispatchEvent(new CustomEvent('pyra:city')); });
 
@@ -883,10 +885,91 @@
     });
   }
 
+
+  /* ------------------------------------------- город доставки и сроки (ДЕМО-данные) */
+  // id, название, срок от/до (дней), свой транспорт. Список городов и сроки — уточнить у заказчика.
+  const DELIVERY = [
+    ['almaty', 'Алматы', 1, 2, 1], ['astana', 'Астана', 4, 6, 0], ['shymkent', 'Шымкент', 3, 5, 0],
+    ['karaganda', 'Караганда', 4, 6, 0], ['aktobe', 'Актобе', 5, 7, 0], ['atyrau', 'Атырау', 6, 8, 0],
+    ['pavlodar', 'Павлодар', 5, 7, 0], ['semey', 'Семей', 5, 7, 0], ['ust-kamenogorsk', 'Усть-Каменогорск', 5, 7, 0],
+    ['kostanay', 'Костанай', 6, 8, 0], ['kyzylorda', 'Кызылорда', 4, 6, 0], ['uralsk', 'Уральск', 6, 8, 0],
+    ['petropavlovsk', 'Петропавловск', 6, 8, 0], ['aktau', 'Актау', 6, 9, 0], ['taraz', 'Тараз', 2, 4, 0],
+    ['temirtau', 'Темиртау', 4, 6, 0], ['turkestan', 'Туркестан', 4, 6, 0], ['kokshetau', 'Кокшетау', 5, 7, 0],
+    ['taldykorgan', 'Талдыкорган', 1, 3, 0]
+  ];
+  if (!DELIVERY.some(c => c[0] === state.dcity)) state.dcity = 'almaty';
+  const MONTHS = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
+  const dayStr = d => d.getDate() + ' ' + MONTHS[d.getMonth()];
+  function deliveryEta(id) {
+    const c = DELIVERY.find(x => x[0] === (id || state.dcity)) || DELIVERY[0];
+    const a = new Date(), b = new Date();
+    a.setDate(a.getDate() + c[2]); b.setDate(b.getDate() + c[3]);
+    const eta = a.getMonth() === b.getMonth() ? a.getDate() + '–' + dayStr(b) : dayStr(a) + ' – ' + dayStr(b);
+    return { id: c[0], name: c[1], own: !!c[4], eta, how: c[4] ? 'собственным транспортом' : 'курьерской службой' };
+  }
+  function setDcity(id) {
+    state.dcity = id; store.set('dcity', id);
+    $$('.tb-city b').forEach(b => { b.textContent = deliveryEta().name; });
+    toast('Город доставки: ' + deliveryEta().name);
+    document.dispatchEvent(new CustomEvent('pyra:dcity'));
+  }
+  function closeCityPicker() {
+    const m = $('#citymodal'); if (m) m.remove();
+    document.removeEventListener('keydown', cityEsc);
+  }
+  function cityEsc(e) { if (e.key === 'Escape') closeCityPicker(); }
+  function openCityPicker() {
+    closeCityPicker();
+    const m = document.createElement('div');
+    m.className = 'citymodal'; m.id = 'citymodal'; m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true'); m.setAttribute('aria-label', 'Город доставки');
+    m.innerHTML = '<div class="citybox"><button type="button" class="citybox-x" aria-label="Закрыть">×</button>' +
+      '<h3>Город доставки</h3><p>Склад — Алматы, ул. Канахина 5. Сроки ориентировочные, точные подтвердит менеджер.</p><div class="citygrid">' +
+      DELIVERY.map(c => '<button type="button" data-dcity="' + c[0] + '" class="' + (c[0] === state.dcity ? 'is-on' : '') + '">' + esc(c[1]) +
+        '<i>' + (c[4] ? 'свой транспорт' : c[2] + '–' + c[3] + ' дн.') + '</i></button>').join('') + '</div></div>';
+    document.body.appendChild(m);
+    m.addEventListener('click', e => {
+      if (e.target === m || e.target.closest('.citybox-x')) return closeCityPicker();
+      const b = e.target.closest('[data-dcity]');
+      if (b) { setDcity(b.dataset.dcity); closeCityPicker(); }
+    });
+    document.addEventListener('keydown', cityEsc);
+    const on = m.querySelector('.is-on'); if (on) on.focus();
+  }
+  const waLink = t => 'https://wa.me/' + WA_PHONE + '?text=' + encodeURIComponent(t);
+
+  /* ------------------------------------- варианты одного товара (размеры, объёмы) */
+  const FAM_U = '(?:мл|л|см|мм|мкм|г\\/м²|г|кг|шт|м)(?![а-яёa-z])';
+  const FAM_RE = new RegExp('\\d+(?:[.,]\\d+)?(?:\\s*[×xх*]\\s*\\d+(?:[.,]\\d+)?)*\\s*' + FAM_U + '\\.?', 'gi');
+  let FAM = null;
+  function buildFamilies() {
+    const g = {};
+    P.forEach(p => {
+      const toks = [];
+      const base = p.name.replace(/,?\s*арт\.?\s*\S+$/i, '').replace(FAM_RE, m => { toks.push(m.replace(/\s+/g, ' ').trim()); return '#'; });
+      const key = [p.l2Slug, p.brand, base.replace(/[\s,;]+/g, ' ').trim().toLowerCase()].join('|');
+      (g[key] = g[key] || []).push({ p, toks });
+    });
+    FAM = {};
+    Object.values(g).forEach(a => {
+      if (a.length < 2 || a.some(x => !x.toks.length)) return;
+      const n = a[0].toks.length;
+      const same = a.every(x => x.toks.length === n);
+      // оставляем только те части подписи, которые различаются между вариантами
+      const vary = same ? a[0].toks.map((_, i) => a.some(x => x.toks[i] !== a[0].toks[i])) : null;
+      const rows = a.map(x => ({ p: x.p, label: (same && vary.some(Boolean) ? x.toks.filter((_, i) => vary[i]) : x.toks).join(', ') }));
+      if (new Set(rows.map(r => r.label)).size !== rows.length) return;
+      const area = l => (l.match(/\d+(?:[.,]\d+)?/g) || ['0']).reduce((a, n) => a * parseFloat(n.replace(',', '.')), 1);
+      rows.sort((x, y) => area(x.label) - area(y.label));
+      rows.forEach(r => { FAM[r.p.id] = rows; });
+    });
+  }
+  const family = item => { if (!FAM) buildFamilies(); return FAM[item.id] || null; };
+
   /* --------------------------------------------------------- публичный API */
   window.PYRA = {
     D, P, state, save,
     $, $$, esc, money, byId, cityName, currentCity,
+    DELIVERY, deliveryEta, setDcity, openCityPicker, waLink, family,
     toast, tier, tierLabel, perPiece, discountOf, packQty, MIN_PACKS,
     stockOf, stockLabel, stockAcross,
     ean13Svg, ean13Bits, downloadEanLabel, exportCsv,

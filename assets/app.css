@@ -1244,3 +1244,41 @@ main{display:block}
 .cf-reset{display:block; margin-top:14px}
 .cf-group .cf-link.is-extra{display:none}
 .cf-group.is-expanded .cf-link.is-extra{display:flex}
+
+/* ===== v33: город доставки, варианты товара, запрос цены ===== */
+button.tb-city{background:none; border:0; padding:0; font:inherit; color:inherit; cursor:pointer}
+button.tb-city span{opacity:.7; font-weight:400}
+button.tb-city b{border-bottom:1px dashed currentColor}
+button.tb-city:hover b{color:var(--accent)}
+.citymodal{position:fixed; inset:0; background:rgba(20,16,12,.55); z-index:300; display:flex; align-items:center; justify-content:center; padding:16px}
+.citybox{background:var(--paper,#fff); color:var(--ink); border-radius:16px; width:min(640px,100%); max-height:calc(100vh - 32px); overflow:auto; padding:24px; position:relative; box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.citybox h3{font-family:'DM Serif Display',serif; font-size:24px; margin:0 0 6px; font-weight:400}
+.citybox p{font-size:13px; color:var(--muted); margin:0 0 16px}
+.citybox-x{position:absolute; right:12px; top:10px; width:36px; height:36px; border:0; background:none; font-size:26px; line-height:1; cursor:pointer; color:var(--muted)}
+.citygrid{display:grid; grid-template-columns:repeat(3,1fr); gap:8px}
+.citygrid button{display:flex; flex-direction:column; align-items:flex-start; gap:2px; text-align:left; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:#fff; font:inherit; font-size:14px; font-weight:600; cursor:pointer; color:var(--ink)}
+.citygrid button i{font-style:normal; font-weight:400; font-size:11.5px; color:var(--muted)}
+.citygrid button:hover{border-color:var(--accent-line)}
+.citygrid button.is-on{border-color:var(--accent); background:var(--accent-soft)}
+@media(max-width:560px){.citygrid{grid-template-columns:repeat(2,1fr)}}
+.vsel{margin:14px 0 4px}
+.vsel-h{font-size:13px; font-weight:600; margin-bottom:8px}
+.vsel-h span{color:var(--muted); font-weight:400}
+.vsel-list{display:flex; flex-wrap:wrap; gap:8px}
+.vsel-list a,.vsel-more{display:inline-flex; align-items:center; padding:7px 12px; border:1px solid var(--line); border-radius:10px; font-size:13px; color:var(--ink); background:#fff; cursor:pointer; font-family:inherit}
+.vsel-list a:hover,.vsel-more:hover{border-color:var(--accent-line); color:var(--accent)}
+.vsel-list a.is-on{border-color:var(--accent); background:var(--accent-soft); font-weight:600}
+.vsel-list a.is-extra{display:none}
+.vsel-list.is-open a.is-extra{display:inline-flex}
+.deliv{display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin:14px 0 4px; padding:12px 14px; border:1px solid var(--line); border-radius:12px; background:var(--card,#fff)}
+.deliv > div{flex:1 1 220px; font-size:13.5px}
+.deliv b{display:block}
+.deliv span:not(.deliv-ic){display:block; font-size:12px; color:var(--muted); margin-top:2px}
+.deliv-ic svg{width:22px; height:22px}
+.reqprice{font-size:13px; color:var(--muted); margin-top:10px}
+.reqprice a{color:var(--accent); font-weight:600}
+.alsoq{margin-top:26px}
+.alsoq-h{font-size:12px; font-weight:700; letter-spacing:.09em; text-transform:uppercase; margin-bottom:10px}
+.alsoq-l{display:flex; flex-wrap:wrap; gap:8px}
+.alsoq-l a{padding:6px 12px; border-radius:999px; background:var(--accent-soft); font-size:12.5px; color:var(--ink)}
+.alsoq-l a:hover{color:var(--accent)}

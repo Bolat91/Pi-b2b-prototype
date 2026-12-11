@@ -11,8 +11,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/app.css?v=32" />
-<script src="assets/theme.js?v=32"></script>
+<link rel="stylesheet" href="assets/app.css?v=33" />
+<script src="assets/theme.js?v=33"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">К содержимому</a>
@@ -41,7 +41,7 @@
 <div id="chrome-footer"></div>
 
 <script src="data.js"></script>
-<script src="app.js?v=32"></script>
+<script src="app.js?v=33"></script>
 <script>
 (function(){
   var Y = window.PYRA;
@@ -112,6 +112,18 @@
       '<span>Бренд: '+Y.esc(item.brand)+'</span>' +
     '</div>';
 
+  /* варианты (размеры / объёмы) */
+  var fam = Y.family(item);
+  if (fam){
+    var VMAX = 8;
+    html += '<div class="vsel"><div class="vsel-h">Вариант <span>(' + fam.length + ')</span></div><div class="vsel-list" id="vsel-list">' +
+      fam.map(function(v, i){
+        return '<a href="product.html?id=' + encodeURIComponent(v.p.id) + '" class="' + (v.p.id === item.id ? 'is-on' : '') + (i >= VMAX && v.p.id !== item.id ? ' is-extra' : '') + '">' + Y.esc(v.label) + '</a>';
+      }).join('') +
+      (fam.length > VMAX ? '<button type="button" class="vsel-more" id="vsel-more">+' + (fam.length - VMAX) + '</button>' : '') +
+      '</div></div>';
+  }
+
   /* шкала цен — пороги кликабельны */
   html += '<div class="priceladder" id="pladder">' +
       pl(10, item.p10, 'от 10 упаковок', Y.unitStr(item.p10,item)+' ₸ за '+item.perUnitLabel, false) +
@@ -124,6 +136,9 @@
   /* наличие */
   html += '<div class="stockline"><span class="dot '+st.cls+'"></span><b>'+st.text+(st.cls==='out'?' · срок уточняет менеджер':'')+'</b><span style="color:var(--muted)">· отгрузка из '+Y.esc(Y.cityName(Y.currentCity()))+'</span></div>';
 
+  /* доставка в город покупателя */
+  html += '<div class="deliv" id="deliv"></div>';
+
   /* в заказ */
   html += '<div class="qtyrow">' +
       '<input id="qty" type="number" min="10" step="5" value="10" aria-label="Количество упаковок">' +
@@ -133,6 +148,7 @@
       '<button class="icon-btn'+(Y.inWish(item.id)?' is-on':'')+'" id="wish-btn" title="В избранное">'+Y.ICON.heart+'</button>' +
     '</div>';
  html += '<div style="font-size:13px;margin-top:8px"><a href="samples.html?sku='+encodeURIComponent(item.sku)+'" style="color:var(--accent);font-weight:600">Заказать образец →</a> <span style="color:var(--muted)">платно, по счёту</span></div>';
+  html += '<div class="reqprice">Нужен объём больше 50 упаковок или особая цена? <a href="'+Y.waLink('Здравствуйте! Нужна цена на объём: '+item.name+' (арт. '+item.sku+')')+'" target="_blank" rel="noopener">Запросить цену в WhatsApp</a></div>';
   html += '<div id="qty-sum" style="font-size:13.5px;color:var(--ink2);margin-top:10px"></div>';
 
   /* штрихкод */
@@ -162,6 +178,20 @@
     html += '<div class="callout warn" style="margin-top:20px"><b>Объединено с дубликатами по EAN-13</b>' +
       item.variants.map(function(v){ return Y.esc(v.name); }).join('<br>') + '</div>';
   }
+
+  /* частые запросы — внутренняя перелинковка (в Laravel это страницы категорий, брендов и городов) */
+  (function(){
+    var w = item.name.replace(/,?\s*арт\.?\s*\S+$/i,'').split(/[\s,]+/).slice(0,2).join(' ');
+    var chips = [
+      [item.l2Name + ' оптом', 'catalog.html?cat=' + item.l1Slug + '&sub=' + item.l2Slug],
+      [item.l2Name + ' ' + item.brand, 'catalog.html?cat=' + item.l1Slug + '&sub=' + item.l2Slug + '&brands=' + encodeURIComponent(item.brand)],
+      [item.l1Name + ' оптом в Алматы', 'catalog.html?cat=' + item.l1Slug],
+      [w + ' оптом', 'catalog.html?q=' + encodeURIComponent(w)],
+      ['Доставка по Казахстану', 'suppliers.html#delivery']
+    ];
+    html += '<div class="alsoq"><div class="alsoq-h">С этим товаром ищут</div><div class="alsoq-l">' +
+      chips.map(function(c){ return '<a href="' + c[1] + '">' + Y.esc(c[0]) + '</a>'; }).join('') + '</div></div>';
+  })();
 
   html += '</div>';
   document.getElementById('playout').innerHTML = html;
@@ -200,6 +230,19 @@
       t.classList.add('is-active');
     });
   });
+
+  /* доставка в выбранный город */
+  function renderDeliv(){
+    var d = Y.deliveryEta(), el = document.getElementById('deliv');
+    el.innerHTML = '<span class="deliv-ic" aria-hidden="true">' + (Y.ICON.truck || '🚚') + '</span><div><b>Доставка в ' + Y.esc(d.name) + ': ' + d.eta + '</b>' +
+      '<span>' + (d.own ? 'собственным транспортом' : 'курьерской службой') + ' · ориентировочно, точный срок и стоимость подтвердит менеджер</span></div>' +
+      '<button type="button" class="btn btn-ghost btn-sm" id="deliv-change">Изменить город</button>';
+    document.getElementById('deliv-change').addEventListener('click', Y.openCityPicker);
+  }
+  renderDeliv();
+  document.addEventListener('pyra:dcity', renderDeliv);
+  var vm = document.getElementById('vsel-more');
+  if (vm) vm.addEventListener('click', function(){ document.getElementById('vsel-list').classList.add('is-open'); vm.remove(); });
 
   /* шкала / сумма */
   var qty = document.getElementById('qty');
