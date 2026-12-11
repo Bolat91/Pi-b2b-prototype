@@ -47,38 +47,32 @@
     </div>
   </section>
 
-  <section class="hs-sec">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2 class="serif">Хиты со скидкой</h2>
-        <a class="sec-more" href="catalog.html?sort=discount">Все позиции со скидкой →</a>
-      </div>
-      <p class="sec-sub">Позиции с наибольшей скидкой при заказе от 50 упаковок.</p>
-      <div class="shelf" id="hs-hot"></div>
+  <section class="hs-sec" id="feed-sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="serif">Обратите внимание</h2>
+      <a class="sec-more" href="catalog.html">Весь каталог →</a>
     </div>
-  </section>
+    <div class="feed-tabs" role="tablist" aria-label="Подборки товаров">
+      <button class="feed-tab" role="tab" data-feed="hits" aria-selected="true">Хиты</button>
+      <button class="feed-tab" role="tab" data-feed="new" aria-selected="false">Новинки</button>
+      <button class="feed-tab" role="tab" data-feed="hot" aria-selected="false">Горящие цены</button>
+      <button class="feed-tab" role="tab" data-feed="ny" aria-selected="false">Новый год и декор</button>
+      <button class="feed-tab" role="tab" data-feed="horeca" aria-selected="false">Для HoReCa</button>
+    </div>
+    <div class="mk-grid" id="feed" role="tabpanel"></div>
+    <div class="feed-more"><button class="btn btn-ghost" id="feed-more" type="button">Показать ещё</button><a class="btn btn-ghost" id="feed-all" href="catalog.html">Все позиции подборки →</a></div>
+  </div>
+</section>
 
-  <section class="hs-sec">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2 class="serif">Упаковка и расходники</h2>
-        <a class="sec-more" href="catalog.html?cat=upakovka">Вся упаковка →</a>
-      </div>
-      <p class="sec-sub">Пакеты, плёнка, коробки и расходники для HoReCa, доставки и маркетплейсов — то, что закупают пачками.</p>
-      <div class="shelf" id="hs-pack"></div>
-    </div>
-  </section>
-
-  <section class="hs-sec">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2 class="serif">Новый год и декор</h2>
-        <a class="sec-more" href="catalog.html?cat=novyy-god">Вся категория →</a>
-      </div>
-      <p class="sec-sub">Гирлянды, ёлочные украшения, праздничный стол и мелочи — всё, что закупают к сезону оптом.</p>
-      <div class="shelf" id="hs-ny"></div>
-    </div>
-  </section>
+  <section class="hs-sec seo-block">
+  <div class="wrap seo-text">
+    <h2 class="serif">Оптовые закупки упаковки и хозтоваров в Алматы</h2>
+    <p>Пирамида B2B — оптовый склад в Алматы (ул. Канахина 5) для кафе, столовых, магазинов, доставки еды и компаний. В каталоге более 1 500 позиций: <a href="catalog.html?cat=upakovka">упаковка и товары для HoReCa</a>, <a href="catalog.html?cat=hoztovary">хозтовары и уборка</a>, <a href="catalog.html?cat=novyy-god">новогодний декор</a>, <a href="catalog.html?cat=noski">носки и трикотаж</a>, <a href="catalog.html?cat=tekstil">текстиль и хранение</a>, <a href="catalog.html?cat=sport">спорттовары</a>, <a href="catalog.html?cat=igrushki">игрушки и творчество</a> и <a href="catalog.html?cat=sumki">сумки и аксессуары</a>.</p>
+    <p>Мы продаем только оптом: от 10 упаковок по каждой позиции и от 100 000 ₸ на заказ. Чем больше упаковок — тем ниже цена: пороги 10, 20 и 50+ упаковок видны прямо в карточке товара. Все цены в тенге, цена за штуку указана рядом с ценой за упаковку. Весь ассортимент одной таблицей — в <a href="pricing.html">прайс-листе</a> с выгрузкой в CSV.</p>
+    <p>Работаем с юридическими лицами и ИП: счёт, накладные и закрывающие документы по каждому заказу. По Алматы доставляем собственным транспортом, в другие города — курьерскими службами. Образцы платные, <a href="samples.html">заявка на образцы</a> — на отдельной странице. Условия и ответы на частые вопросы собраны <a href="index.html#faq">на главной</a>, а срочные вопросы можно задать в <a href="contacts.html">отделе продаж</a>.</p>
+  </div>
+</section>
 
 </div>
 
@@ -102,7 +96,7 @@
     {
       eyebrow: 'Оптовый B2B-поставщик · Казахстан',
       title:   'Прайс, по которому <em>закупают</em>',
-      text:    fmt(total) + ' позиций на складе, три оптовых порога цены на каждую позицию, штрихкоды EAN-13 и ориентировочные коды ТН ВЭД.',
+      text:    fmt(total) + ' позиций на складе, три оптовых порога цены на каждую позицию, штрихкоды EAN-13 и цена за штуку на каждой карточке.',
       img:     'assets/banner-main.jpg',
       alt:     'Оптовый склад упаковки и новогоднего ассортимента',
       cta:     'Каталог ' + fmt(total) + ' SKU',
@@ -236,15 +230,31 @@
   var ids = Y.assortmentIds();
   var pool = Y.P.filter(function(p){ return ids.indexOf(p.id) >= 0; });
 
-  function shelf(id, list){
-    document.getElementById(id).innerHTML = list.map(function(p){ return Y.mkCard(p); }).join('');
+  var idx = {}; Y.P.forEach(function(p,i){ idx[p.id] = i; });
+  var FEEDS = {
+    hits:   { list: function(){ return pool.slice().sort(function(a,b){ return (b.d20-a.d20) || (b.d50-a.d50) || (a.p10-b.p10); }); }, href: 'catalog.html' },
+    'new':  { list: function(){ return pool.slice().sort(function(a,b){ return idx[b.id]-idx[a.id]; }); }, href: 'catalog.html?sort=new' },
+    hot:    { list: function(){ return pool.slice().sort(function(a,b){ return b.d50 - a.d50; }); }, href: 'catalog.html?sort=discount' },
+    ny:     { list: function(){ return pool.filter(function(p){ return p.l1 === 'newyear'; }); }, href: 'catalog.html?cat=novyy-god' },
+    horeca: { list: function(){ return pool.filter(function(p){ return p.l1 === 'packaging' || p.l1 === 'home'; }); }, href: 'catalog.html?cat=upakovka' }
+  };
+  var STEP = 8, MAX = 24, cur = 'hits', shown = STEP, cache = {};
+  var grid = document.getElementById('feed'), more = document.getElementById('feed-more'), all = document.getElementById('feed-all');
+  function renderFeed(){
+    var list = cache[cur] || (cache[cur] = FEEDS[cur].list().slice(0, MAX));
+    grid.innerHTML = list.slice(0, shown).map(function(p){ return Y.productCard(p); }).join('');
+    more.hidden = shown >= list.length;
+    all.href = FEEDS[cur].href;
   }
-
-  shelf('hs-hot',   pool.slice().sort(function(a,b){ return b.d50 - a.d50; }).slice(0,8));
-  shelf('hs-pack',  pool.filter(function(p){ return p.l1Slug === 'upakovka'; })
-                        .sort(function(a,b){ return b.d50 - a.d50; }).slice(0,8));
-  shelf('hs-ny',    pool.filter(function(p){ return p.l1Slug === 'novyy-god'; })
-                        .sort(function(a,b){ return b.d50 - a.d50; }).slice(0,8));
+  document.querySelectorAll('.feed-tab').forEach(function(b){
+    b.addEventListener('click', function(){
+      cur = b.dataset.feed; shown = STEP;
+      document.querySelectorAll('.feed-tab').forEach(function(x){ x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+      renderFeed();
+    });
+  });
+  more.addEventListener('click', function(){ shown += STEP; renderFeed(); });
+  renderFeed();
 
   Y.renderBadges();
 })();

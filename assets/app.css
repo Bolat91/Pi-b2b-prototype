@@ -1122,7 +1122,7 @@ main{display:block}
 .feed-tab:hover{border-color:var(--accent-line); color:var(--accent)}
 .feed-tab[aria-selected="true"]{background:var(--ink); border-color:var(--ink); color:#fff}
 .feed-more{display:flex; justify-content:center; gap:12px; margin-top:22px; flex-wrap:wrap}
-.seo-text{max-width:860px}
+.seo-text > *{max-width:860px}
 .seo-text h2{margin-bottom:10px}
 .seo-text p{color:var(--ink2); line-height:1.65; margin:0 0 12px}
 .seo-text a{color:var(--accent); text-decoration:underline; text-underline-offset:2px}
