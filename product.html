@@ -77,12 +77,12 @@
 
   /* шкала цен — пороги кликабельны */
   html += '<div class="priceladder" id="pladder">' +
-      pl(10, item.p10, 'от 10 упаковок', Math.round(item.p10/item.perUnitCount)+' ₸ за '+item.perUnitLabel, false) +
-      pl(20, item.p20, 'от 20 упаковок', '−'+item.d20+'% · '+Math.round(item.p20/item.perUnitCount)+' ₸ за '+item.perUnitLabel, false) +
-      pl(50, item.p50, 'от 50 упаковок', '−'+item.d50+'% · '+Math.round(item.p50/item.perUnitCount)+' ₸ за '+item.perUnitLabel, true) +
+      pl(10, item.p10, 'от 10 упаковок', Y.unitStr(item.p10,item)+' ₸ за '+item.perUnitLabel, false) +
+      pl(20, item.p20, 'от 20 упаковок', '−'+item.d20+'% · '+Y.unitStr(item.p20,item)+' ₸ за '+item.perUnitLabel, false) +
+      pl(50, item.p50, 'от 50 упаковок', '−'+item.d50+'% · '+Y.unitStr(item.p50,item)+' ₸ за '+item.perUnitLabel, true) +
     '</div>';
 
-  html += '<p style="font-size:12.5px;color:var(--muted);margin-top:9px">Цены указаны за '+Y.esc(item.unit)+'. При заказе '+item.perUnitCount+' '+item.perUnitLabel+' в упаковке.</p>';
+  html += '<p style="font-size:12.5px;color:var(--muted);margin-top:9px">Цены указаны за '+(item.perUnitCount>1?'упаковку: '+item.perUnitCount+' '+item.perUnitLabel+' в упаковке.':'штуку.')+' Минимальная партия — 10 упаковок.</p>';
 
   /* наличие */
   html += '<div class="stockline"><span class="dot '+st.cls+'"></span><b>'+st.text+(st.cls==='out'?' · срок уточняет менеджер':'')+'</b><span style="color:var(--muted)">· отгрузка из '+Y.esc(Y.cityName(Y.currentCity()))+'</span></div>';
@@ -90,11 +90,12 @@
   /* в заказ */
   html += '<div class="qtyrow">' +
       '<input id="qty" type="number" min="10" value="10" aria-label="Количество упаковок">' +
-      '<span style="font-size:13px;color:var(--muted)">уп · '+item.perUnitCount+' '+item.perUnitLabel+' в упаковке</span>' +
+      '<span style="font-size:13px;color:var(--muted)">уп · '+(item.perUnitCount>1?item.perUnitCount+' '+item.perUnitLabel+' в упаковке':'поштучно')+'</span>' +
       '<button class="btn btn-primary" id="add-btn">В заказ</button>' +
       '<button class="icon-btn'+(Y.inCompare(item.id)?' is-on':'')+'" id="cmp-btn" title="Сравнить">'+Y.ICON.compare+'</button>' +
       '<button class="icon-btn'+(Y.inWish(item.id)?' is-on':'')+'" id="wish-btn" title="В избранное">'+Y.ICON.heart+'</button>' +
     '</div>';
+ html += '<div style="font-size:13px;margin-top:8px"><a href="samples.html?sku='+encodeURIComponent(item.sku)+'" style="color:var(--accent);font-weight:600">Заказать образец →</a> <span style="color:var(--muted)">платно, по счёту</span></div>';
   html += '<div id="qty-sum" style="font-size:13.5px;color:var(--ink2);margin-top:10px"></div>';
 
   /* Готовность к выгрузке */

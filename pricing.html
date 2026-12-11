@@ -127,10 +127,10 @@
           '</div></div></td>' +
         '<td>'+Y.esc(p.brand)+'</td>' +
         '<td>'+Y.esc(p.unit)+'</td>' +
-        '<td class="tier"><b>'+Y.money(p.p10)+'</b><i>'+Math.round(p.p10/p.perUnitCount)+' ₸/ед</i></td>' +
+        '<td class="tier"><b>'+Y.money(p.p10)+'</b><i>'+Y.unitStr(p.p10,p)+' ₸/ед</i></td>' +
         '<td class="tier"><b>'+Y.money(p.p20)+'</b><i>−'+p.d20+'%</i></td>' +
         '<td class="tier best"><b>'+Y.money(p.p50)+'</b><i>−'+p.d50+'%</i></td>' +
-        '<td class="tier">'+Math.round(p.p50/p.perUnitCount)+' ₸</td>' +
+        '<td class="tier">'+Y.unitStr(p.p50,p)+' ₸</td>' +
         '<td><span class="dot '+st.cls+'"></span> '+st.text+'</td>' +
         '<td><div class="qty"><input data-qty="'+p.id+'" type="number" min="10" value="10"><button class="btn btn-sm" data-add="'+p.id+'">+</button></div></td>' +
       '</tr>';
@@ -147,7 +147,7 @@
       'Скидка 20 уп, %','Скидка 50 уп, %','Наличие']];
     (list || rows()).forEach(function(p){
       r.push([p.sku,p.name,p.brand,p.l1Name,p.l2Name,p.unit,p.ean||'нет данных',(p.tnved?p.tnved+(p.tnvedEstimated?' (оценка)':''):'не задан'),
-        p.p10,p.p20,p.p50,Math.round(p.p50/p.perUnitCount),p.d20,p.d50,Y.stockLabel(p).text]);
+        p.p10,p.p20,p.p50,Y.unitPrice(p.p50,p),p.d20,p.d50,Y.stockLabel(p).text]);
     });
     Y.exportCsv(r, name);
   }

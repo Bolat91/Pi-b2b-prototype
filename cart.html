@@ -76,7 +76,7 @@
     h += '<div>';
     h += t.rows.map(function(r){
       var item = r.item, price = Y.tier(item, r.qty);
-      var per = Math.round(price / item.perUnitCount);
+      var per = Y.unitStr(price,item);
       return '<div class="cartrow">' +
         '<a href="product.html?id='+item.id+'"><img src="'+item.imgs[0]+'" alt=""></a>' +
         '<div><a href="product.html?id='+item.id+'"><h4>'+Y.esc(item.name)+'</h4></a>' +
@@ -103,8 +103,7 @@
     h += '<div class="minibar'+(left===0?' done':'')+'"><i style="width:'+prog+'%"></i></div>';
     h += '<div style="font-size:12.5px;color:'+(left===0?'var(--ok)':'var(--muted)')+'">' +
         (left===0 ? 'Минимальный заказ ' + Y.money(Y.MIN_ORDER) + ' — выполнен' : 'До минимального заказа ' + Y.money(Y.MIN_ORDER) + ' не хватает ' + Y.money(left)) + '</div>';
-    h += '<div style="font-size:12.5px;color:var(--muted);margin-top:6px">' +
-        (t.sum >= Y.FREE_SHIP ? 'Доставка по Казахстану бесплатна' : 'До бесплатной доставки не хватает ' + Y.money(Y.FREE_SHIP - t.sum)) + '</div>';
+    h += '<div style="font-size:12.5px;color:var(--muted);margin-top:6px">Доставка по Алматы — своим транспортом, в другие города — курьерской службой</div>';
 
     h += '<div style="margin-top:18px;padding-top:16px;border-top:1px solid var(--line)">';
     h += '<div style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px">Юрлицо</div>';
@@ -174,6 +173,7 @@
         inn: document.getElementById('inn').value.replace(/\D/g,''),
         name: document.getElementById('name').value.trim()
       };
+      if (Y.cartTotals().sum < Y.MIN_ORDER){ Y.toast('Минимальный заказ — ' + Y.money(Y.MIN_ORDER), 'err'); return; }
       if (c.bin.length !== 12){ Y.toast('Укажите БИН — 12 цифр', 'err'); return; }
       if (!c.name){ Y.toast('Укажите название компании', 'err'); return; }
       company = c; saveCo();

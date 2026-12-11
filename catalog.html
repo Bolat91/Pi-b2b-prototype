@@ -331,7 +331,7 @@
       '<div class="mk-priceline">' +
         '<b data-price>' + Y.money(p.p10) + '</b>' +
         '<s data-price-old></s>' +
-        '<span data-price-unit>' + Math.round(p.p10 / p.perUnitCount) + ' ₸ за ' + p.unit + '</span>' +
+        '<span data-price-unit>' + Y.unitLine(p.p10,p) + '</span>' +
       '</div>' +
       '<a class="mk-name" href="product.html?id=' + p.id + '">' + Y.esc(p.name) + '</a>' +
       '<div class="mk-meta">' +
@@ -370,7 +370,7 @@
         '</div>' +
         '<div class="mk-buy mk-buy-row">' +
           '<div class="mk-price"><b data-price>' + Y.money(p.p10) + '</b>' +
-            '<span data-price-unit>' + Math.round(p.p10 / p.perUnitCount) + ' ₸ за ' + p.perUnitLabel + '</span></div>' +
+            '<span data-price-unit>' + Y.unitLine(p.p10,p) + '</span></div>' +
           '<div class="mk-qty">' +
             '<button type="button" data-step="-1" data-id="' + p.id + '" aria-label="Меньше">−</button>' +
             '<input type="number" min="10" value="10" data-qty="' + p.id + '" aria-label="Количество упаковок">' +
@@ -390,7 +390,7 @@
         '<td><div class="pname"><img src="'+p.imgs[0]+'" alt="" width="600" height="600"><div><b>'+Y.esc(p.name)+'</b>' +
           '<span class="mono">'+Y.esc(p.sku)+' · EAN '+(p.ean||'нет данных')+'</span></div></div></td>' +
         '<td>'+Y.esc(p.unit)+'</td>' +
-        '<td class="tier"><b>'+Y.money(p.p10)+'</b><i>'+Math.round(p.p10/p.perUnitCount)+' ₸/ед</i></td>' +
+        '<td class="tier"><b>'+Y.money(p.p10)+'</b><i>'+Y.unitStr(p.p10,p)+' ₸/ед</i></td>' +
         '<td class="tier"><b>'+Y.money(p.p20)+'</b><i>−'+p.d20+'%</i></td>' +
         '<td class="tier best"><b>'+Y.money(p.p50)+'</b><i>−'+p.d50+'%</i></td>' +
         '<td><span class="dot '+st.cls+'"></span> '+st.text+'</td>' +
@@ -459,7 +459,7 @@
         var rowsCsv = [['Артикул','Наименование','Бренд','Категория','Единица','EAN-13','ТН ВД','Цена от 10 уп','Цена от 20 уп','Цена от 50 уп','Цена за единицу','Наличие']];
         sortRows(pool()).forEach(function(p){
           rowsCsv.push([p.sku,p.name,p.brand,p.l1Name+' / '+p.l2Name,p.unit,p.ean||'нет данных',(p.tnved?p.tnved+(p.tnvedEstimated?' (оценка)':''):'не задан'),
-            p.p10,p.p20,p.p50,Math.round(p.p50/p.perUnitCount),Y.stockLabel(p).text]);
+            p.p10,p.p20,p.p50,Y.unitPrice(p.p50,p),Y.stockLabel(p).text]);
         });
         Y.exportCsv(rowsCsv, 'piramida-price-' + Y.cityName(Y.currentCity()) + '.csv');
       });

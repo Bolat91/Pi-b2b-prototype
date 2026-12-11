@@ -61,7 +61,7 @@
       {label:'Цена от 10 упаковок', cells: items.map(function(p){ return '<b style="font-size:16px">'+Y.money(p.p10)+'</b>'; })},
       {label:'Цена от 20 упаковок', cells: items.map(function(p){ return '<b style="font-size:16px;color:var(--ok)">'+Y.money(p.p20)+'</b><br><span style="font-size:11.5px;color:var(--muted)">−'+p.d20+'%</span>'; })},
       {label:'Цена от 50 упаковок', cells: items.map(function(p){ return '<b style="font-size:16px;color:var(--accent)">'+Y.money(p.p50)+'</b><br><span style="font-size:11.5px;color:var(--muted)">−'+p.d50+'%</span>'; })},
-      {label:'Цена за единицу', cells: items.map(function(p){ return Math.round(p.p50/p.perUnitCount)+' ₸ / '+p.perUnitLabel; })},
+      {label:'Цена за единицу', cells: items.map(function(p){ return Y.unitStr(p.p50,p)+' ₸ / '+p.perUnitLabel; })},
       {label:'Единица поставки', cells: items.map(function(p){ return Y.esc(p.unit); })},
       {label:'Наличие в '+Y.esc(Y.cityName(Y.currentCity())), cells: items.map(function(p){
         var st = Y.stockLabel(p);

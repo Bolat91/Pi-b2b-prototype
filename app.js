@@ -7,12 +7,25 @@
   D.cities = D.cities.filter(c => c.id === 'almaty');   // склад один — Алматы
   const P = D.products;
 
+  /* Фасовка: «100 шт/уп» в названии — значит цена за упаковку из 100 штук.
+     Приводим данные к одной модели: unit = «уп», perUnitCount = штук в упаковке. */
+  P.forEach(it => {
+    const m = /(\d+)\s*(шт|пар)\s*\/\s*уп/i.exec(it.name || '');
+    if (m && +m[1] > 1) { it.perUnitCount = +m[1]; it.perUnitLabel = m[2].toLowerCase(); it.unit = 'уп'; }
+  });
+  // цена за штуку: до 10 ₸ показываем с десятыми (1,5 ₸), иначе целым
+  const unitPrice = (price, item) => { const v = price / (item.perUnitCount || 1); return v < 10 ? Math.round(v * 10) / 10 : Math.round(v); };
+  const unitLine = (price, item) => (item.perUnitCount > 1 ? item.perUnitCount + ' ' + item.perUnitLabel + ' в уп · ' : '') + unitStr(price, item) + ' ₸ за ' + item.perUnitLabel;
+  const unitStr = (price, item) => String(unitPrice(price, item)).replace('.', ',');
+
   /* ---------------------------------------------- ступени цены: 10 / 20 / 50+ */
   // Опт только от 10 упаковок. data.js хранит старые ступени 1/10/50; здесь они
   // приводятся к модели 10 / 20 / 50+: p10 — базовая цена, p20 — ДЕМО-интерполяция
   // между p10 и p50 (в Laravel заменяется реальной ценой из price_tiers),
   // d20 / d50 — скидка относительно базовой цены «от 10 уп».
   const MIN_PACKS = 10;
+  const WA_PHONE = '77000000000';   // TODO: реальный номер WhatsApp Business
+  const WA_LINK = 'https://wa.me/' + WA_PHONE + '?text=' + encodeURIComponent('Здравствуйте! Вопрос по оптовому заказу на сайте Пирамида B2B.');
   P.forEach(it => {
     if (it.p20 != null) return;
     const base = it.p10, top = it.p50;
@@ -168,8 +181,7 @@
   }
 
   /* ---------------------------------------------------------- корзина */
-  const MIN_ORDER = 30000;
-  const FREE_SHIP = 100000;
+  const MIN_ORDER = 100000;   // минимальная сумма заказа, ₸
 
   function cartRows() {
     return state.cart.map(c => ({ item: byId(c.id), qty: c.qty })).filter(r => r.item);
@@ -179,7 +191,7 @@
     const sum = rows.reduce((a, r) => a + tier(r.item, r.qty) * r.qty, 0);
     const units = rows.reduce((a, r) => a + r.qty * r.item.perUnitCount, 0);
     const saved = rows.reduce((a, r) => a + (r.item.p10 - tier(r.item, r.qty)) * r.qty, 0);
-    return { rows, sum, units, saved, count: rows.reduce((a, r) => a + r.qty, 0), minOrder: MIN_ORDER, freeShip: FREE_SHIP };
+    return { rows, sum, units, saved, count: rows.reduce((a, r) => a + r.qty, 0), minOrder: MIN_ORDER };
   }
   function addToCart(id, packs) {
     const item = byId(id); if (!item) return;
@@ -191,7 +203,7 @@
   }
   function setCartQty(id, qty) {
     const line = state.cart.find(c => c.id === id); if (!line) return;
-    line.qty = Math.max(0, qty);
+    line.qty = qty <= 0 ? 0 : Math.max(MIN_PACKS, qty);   // ниже 10 упаковок нельзя — только удалить
     state.cart = state.cart.filter(c => c.qty > 0);
     save(); renderBadges();
   }
@@ -255,7 +267,7 @@
         '<a class="card-title" href="product.html?id=' + item.id + '">' + esc(item.name) + '</a>' +
         '<div class="card-meta"><span class="mono">' + esc(item.sku) + '</span>' + (item.ean ? '<span class="mono dim">EAN ' + item.ean + '</span>' : '<span class="mono dim warn">EAN нет</span>') + '</div>' +
         '<div class="card-price"><b>' + money(item.p10) + '</b><span>' + esc(item.unit) + '</span>' +
-          '<em>' + Math.round(item.p10 / item.perUnitCount) + ' ₸/ед</em></div>' +
+          '<em>' + unitStr(item.p10, item) + ' ₸/ед</em></div>' +
         '<div class="card-steps">' +
           '<span class="step"><b>' + money(item.p10) + '</b><i>от 10 уп</i></span>' +
           '<span class="step"><b>' + money(item.p20) + '</b><i>от 20 уп</i></span>' +
@@ -305,8 +317,7 @@
 
     const specs = [
       '<span class="mk-spec">' + esc(item.brand) + '</span>',
-      '<span class="mk-spec">' + esc(item.unit) + '</span>',
-      '<span class="mk-spec">' + item.perUnitCount + ' ' + esc(item.perUnitLabel) + ' в упаковке</span>',
+            '<span class="mk-spec">' + (item.perUnitCount > 1 ? 'В упаковке ' + item.perUnitCount + ' ' + esc(item.perUnitLabel) : 'Продаётся поштучно') + '</span>',
       '<span class="mk-spec">ТН ВД: ' + (item.tnved ? esc(item.tnved) + (item.tnvedEstimated ? ' (оценка)' : '') : 'не задан') + '</span>'
     ].join('');
 
@@ -338,7 +349,7 @@
         '<div class="mk-tiers">' + tierBtns + '</div>' +
         '<div class="mk-buy">' +
           '<div class="mk-price"><b data-price>' + money(item.p10) + '</b>' +
-            '<span data-price-unit>' + Math.round(item.p10 / item.perUnitCount) + ' ₸ за ' + esc(item.unit) + '</span></div>' +
+            '<span data-price-unit>' + unitLine(item.p10, item) + '</span></div>' +
           '<div class="mk-qty">' +
             '<button type="button" data-step="-1" data-id="' + item.id + '" aria-label="Меньше">−</button>' +
             '<input type="number" min="' + MIN_PACKS + '" value="' + MIN_PACKS + '" data-qty="' + item.id + '" aria-label="Количество упаковок">' +
@@ -362,7 +373,7 @@
     const old = card.querySelector('[data-price-old]');
     if (old) old.textContent = price < item.p10 ? money(item.p10) : '';
     const u = card.querySelector('[data-price-unit]');
-    if (u) u.textContent = Math.round(price / item.perUnitCount) + ' ₸ за ' + item.unit;
+    if (u) u.textContent = unitLine(price, item);
     const disc = discountOf(item, packs);
     card.querySelectorAll('.mk-tier').forEach(function(b){
       const on = +b.dataset.tier === packs;
@@ -409,6 +420,7 @@
             '<a href="suppliers.html#delivery">Доставка и оплата</a>' +
             '<a href="suppliers.html#partners">Стать партнёром</a>' +
             '<a href="home-sima.html">Главная · слайдер</a>' +
+            '<a href="samples.html">Образцы</a>' +
             '<a href="contacts.html">Контакты</a>' +
             '<a href="blog.html">Блог</a>' +
           '</nav>' +
@@ -480,7 +492,7 @@
           '<a href="compare.html">Сравнение позиций</a>' +
           '<a href="cart.html">Корзина и заказ</a>' +
           '<a href="account.html">Личный кабинет</a>' +
-          '<a href="suppliers.html">Поставщикам</a>' +
+          '<a href="suppliers.html">Поставщикам</a><a href="samples.html">Заказать образцы</a>' +
           '<a href="suppliers.html#tenders">Госзакупки и тендеры</a>' +
         '</nav>' +
         '<div class="mobmenu-foot">' +
@@ -498,7 +510,7 @@
             '<p class="fmono">ТОО «Пирамида Трейдинг» · демонстрационный прототип: цены, остатки и коды ТН ВЭД ориентировочные</p></div>' +
           '<div class="fcol"><b>Каталог</b>' + cats.slice(0, 6).map(c => '<a href="catalog.html?cat=' + c.slug + '">' + esc(c.name) + '</a>').join('') + '</div>' +
           '<div class="fcol"><b>Закупщику</b><a href="pricing.html">Прайс-лист B2B</a><a href="catalog.html">Каталог</a><a href="cart.html">Корзина и заказ</a><a href="compare.html">Сравнение позиций</a><a href="account.html">Личный кабинет</a></div>' +
-          '<div class="fcol"><b>Партнёрам</b><a href="about.html">О компании</a><a href="home-sima.html">Главная со слайдером</a><a href="suppliers.html">Поставщикам</a><a href="suppliers.html#tenders">Госзакупки и тендеры</a><a href="market.html">Наурыз 2027</a><a href="blog.html">Блог и гайды</a></div>' +
+          '<div class="fcol"><b>Партнёрам</b><a href="about.html">О компании</a><a href="home-sima.html">Главная со слайдером</a><a href="suppliers.html">Поставщикам</a><a href="samples.html">Заказать образцы</a><a href="suppliers.html#tenders">Госзакупки и тендеры</a><a href="market.html">Наурыз 2027</a><a href="blog.html">Блог и гайды</a></div>' +
           '<div class="fcol"><b><a href="contacts.html" style="color:inherit">Контакты</a></b><p class="fmono">8 800 555-07-07<br>b2b@piramida.kz</p><p class="fmono">Алматы, ул. Канахина 5<br>Пн–Сб 09:00–19:00</p></div>' +
         '</div>' +
         '<div class="wrap footer-bot"><span>© 2026 ТОО «Пирамида Трейдинг». Прототип интерфейса.</span><span>Цены на сайте не являются публичной офертой.</span></div>' +
@@ -521,6 +533,13 @@
     }, { passive: true });
     const fl = $('#chrome-footer');
     if (fl) fl.innerHTML = footer;
+    if (!$('#wa-fab')) {
+      const wa = document.createElement('a');
+      wa.id = 'wa-fab'; wa.className = 'wa-fab'; wa.href = WA_LINK; wa.target = '_blank'; wa.rel = 'noopener';
+      wa.setAttribute('aria-label', 'Написать в WhatsApp');
+      wa.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1-1.3-1-2.5s.6-1.8.9-2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.6.8 2 .9 2.1.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.8.9c.3.1.4.2.5.3.1.3.1.8-.1 1.4z"/></svg><span>Написать в WhatsApp</span>';
+      document.body.appendChild(wa);
+    }
 
     /* обработчики шапки */
     const cs = $('#city-select');
@@ -771,6 +790,6 @@
     cartRows, cartTotals, addToCart, setCartQty, inCart,
     toggleCompare, toggleWish, inCompare, inWish,
     assortment, assortmentIds, chrome, renderBadges,
-    productCard, mkCard, updateCardPrice, plural, ICON, MIN_ORDER, FREE_SHIP, openBulkModal
+    productCard, mkCard, updateCardPrice, plural, ICON, MIN_ORDER, unitPrice, unitStr, unitLine, WA_LINK, openBulkModal
   };
 })();

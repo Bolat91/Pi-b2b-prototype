@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Заказать образцы товаров для оптовых покупателей. Образцы платные, оплата по счёту." />
+<title>Образцы — Пирамида B2B</title>
+<link rel="icon" type="image/svg+xml" href="assets/logo-piramida.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css?v=27" />
+</head>
+<body>
+<div id="chrome-header"></div>
+
+<div class="wrap">
+  <div class="breadcrumb"><a href="index.html">Главная</a><span>/</span><span>Образцы</span></div>
+</div>
+
+<section style="padding:10px 0 40px">
+  <div class="wrap">
+    <h1 class="cat-h1">Образцы товаров</h1>
+    <div class="cat-sub">Посмотрите и проверьте товар до крупного заказа. Образцы платные.</div>
+
+    <div class="sm-grid">
+      <div class="ct-card">
+        <small>Как это работает</small>
+        <ol class="sm-steps">
+          <li>Укажите позиции (артикулы или названия) и компанию.</li>
+          <li>Менеджер рассчитает стоимость образцов и пришлёт счёт.</li>
+          <li>После оплаты отправим образцы: по Алматы — нашей доставкой, в другие города — курьерской службой.</li>
+        </ol>
+        <span>Образец оплачивается по счёту до отправки. Условия и стоимость уточняет менеджер.</span>
+      </div>
+
+      <form class="ct-form" id="sm-form">
+        <div class="ct-form-row">
+          <label>Компания или ИП *<input type="text" id="sm-company" required placeholder="ТОО / ИП"></label>
+          <label>БИН / ИИН<input type="text" id="sm-bin" maxlength="12" inputmode="numeric" placeholder="12 цифр"></label>
+        </div>
+        <div class="ct-form-row">
+          <label>Телефон (WhatsApp) *<input type="tel" id="sm-phone" required placeholder="+7 (7__) ___-__-__"></label>
+          <label>Город доставки<input type="text" id="sm-city" value="Алматы"></label>
+        </div>
+        <label>Какие образцы нужны *<textarea id="sm-items" rows="4" required placeholder="Артикулы или названия, по одной позиции в строке"></textarea></label>
+        <div><button type="submit" class="btn btn-primary">Отправить заявку</button></div>
+        <div style="font-size:12.5px;color:var(--muted)">Заявка не обязывает к покупке. Счёт придёт после подтверждения.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<div id="chrome-footer"></div>
+
+<script src="data.js"></script>
+<script src="app.js?v=27"></script>
+<script>
+(function(){
+  var Y = window.PYRA;
+  Y.chrome({page:'samples'});
+
+  var sku = new URLSearchParams(location.search).get('sku');
+  if (sku) document.getElementById('sm-items').value = sku + '\n';
+
+  document.getElementById('sm-bin').addEventListener('input', function(){ this.value = this.value.replace(/\D/g,'').slice(0,12); });
+
+  document.getElementById('sm-form').addEventListener('submit', function(e){
+    e.preventDefault();
+    var bin = document.getElementById('sm-bin').value;
+    if (bin && bin.length !== 12){ Y.toast('БИН — 12 цифр', 'err'); return; }
+    var list = [];
+    try { list = JSON.parse(localStorage.getItem('pyra3.samples') || '[]'); } catch(_){}
+    list.unshift({
+      date: new Date().toISOString().slice(0,10),
+      company: document.getElementById('sm-company').value.trim(),
+      bin: bin,
+      phone: document.getElementById('sm-phone').value.trim(),
+      city: document.getElementById('sm-city').value.trim(),
+      items: document.getElementById('sm-items').value.trim()
+    });
+    try { localStorage.setItem('pyra3.samples', JSON.stringify(list)); } catch(_){}
+    Y.toast('Заявка принята. Менеджер рассчитает стоимость и пришлёт счёт.', 'ok');
+    e.target.reset();
+    document.getElementById('sm-city').value = 'Алматы';
+  });
+})();
+</script>
+</body>
+</html>
